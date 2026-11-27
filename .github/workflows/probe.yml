@@ -52,7 +52,7 @@ jobs:
           sudo dpkg --add-architecture i386 || true
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends \
-            xvfb x11-utils xdotool imagemagick openbox cabextract \
+            xvfb x11-utils xdotool xclip imagemagick openbox cabextract \
             libfreetype6 libfreetype6:i386 fontconfig fonts-liberation \
             libgl1 libgnutls30 libx11-6 libxext6 libxrender1 libxi6 \
             libxcursor1 libxrandr2 libxcomposite1 libxfixes3 libxinerama1 || true
@@ -142,11 +142,14 @@ jobs:
               xdotool windowactivate --sync "$w" 2>/dev/null
               sleep 1
               # MT5 takes neither the ini Password nor /password:; type it like a human.
-              # field positions come from the captured 525x214 layout
+              # Paste via the X clipboard: xdotool type can mistranslate characters
+              # when the X keymap does not match the password's symbols.
               xdotool mousemove --window "$w" 175 135 click 1 2>/dev/null
               sleep 1
               xdotool key --clearmodifiers ctrl+a 2>/dev/null
-              xdotool type --delay 40 --file /tmp/mt5pw 2>/dev/null
+              xclip -selection clipboard -i /tmp/mt5pw 2>/dev/null
+              sleep 1
+              xdotool key --clearmodifiers ctrl+v 2>/dev/null
               sleep 1
               xdotool key --clearmodifiers Return 2>/dev/null
               sleep 2
