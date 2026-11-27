@@ -15,16 +15,22 @@ import time
 
 import MetaTrader5 as mt5
 
+import exits
+import ta
+
 RISK_PER_TRADE = float(os.environ.get("RISK_PER_TRADE", "0.05"))
 DAILY_STOP = float(os.environ.get("DAILY_STOP", "0.16"))
 EXECUTE = os.environ.get("EXECUTE", "0") == "1"
 MAGIC = 20261127
 MAX_SPREAD_POINTS = float(os.environ.get("MAX_SPREAD_POINTS", "60"))
 MAX_STRETCH = float(os.environ.get("MAX_STRETCH", "2.0"))
+MIN_SCORE = float(os.environ.get("MIN_SCORE", "0.35"))
+MAX_TRADES = int(os.environ.get("MAX_TRADES_PER_DAY", "3"))
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 STATE_PATH = os.environ.get("STATE_PATH") or os.path.join(ROOT, "state", "risk.json")
 LOG_PATH = os.environ.get("LOG_PATH") or os.path.join(ROOT, "reports", "decisions.jsonl")
+META_PATH = os.environ.get("META_PATH") or os.path.join(ROOT, "state", "positions.json")
 
 # liquid instruments worth scanning on this account (Exness 'm' suffix)
 CANDIDATES = [
@@ -100,6 +106,59 @@ def score_symbol(name):
     }
 
 
+def ta_view(name, tf, n=BARS):
+    """Bars -> structured technical view, or None when there is not enough data."""
+    rates = mt5.copy_rates_from_pos(name, tf, 0, n)
+    if rates is None or len(rates) < 60:
+        return None
+    bars = [{"open": r["open"], "high": r["high"], "low": r["low"], "close": r["close"]}
+            for r in rates]
+    return ta.analyse(bars)
+
+
+def _bars(sym, tf, n):
+    r = mt5.copy_rates_from_pos(sym, tf, 0, n)
+    if r is None:
+        return []
+    return [{"open": x["open"], "high": x["high"], "low": x["low"], "close": x["close"]}
+            for x in r]
+
+
+def pick_setup(name):
+    """Entry timing from M5, direction confirmed on H1. Both must agree."""
+    if not mt5.symbol_select(name, True):
+        return None
+    time.sleep(0.4)
+    si = mt5.symbol_info(name)
+    tk = mt5.symbol_info_tick(name)
+    if not si or not tk or tk.bid <= 0 or tk.ask <= 0:
+        return None
+    if si.spread and si.spread > MAX_SPREAD_POINTS:
+        return None
+    m5 = ta_view(name, mt5.TIMEFRAME_M5)
+    h1 = ta_view(name, mt5.TIMEFRAME_H1, 300)
+    if not m5 or not h1:
+        return None
+    if m5["score"] * h1["score"] <= 0:
+        return None                      # timeframes disagree: stand aside
+    if abs(m5["score"]) < MIN_SCORE or abs(h1["score"]) < MIN_SCORE:
+        return None
+    if abs(m5["dist_ema20_atr"] or 0) > MAX_STRETCH:
+        return None                      # too extended to enter late
+    return {
+        "symbol": name, "bid": tk.bid, "ask": tk.ask, "digits": si.digits,
+        "point": si.point, "spread": si.spread, "atr": m5["atr"],
+        "trend": m5["score"], "htf": h1["score"],
+        "stretch": m5["dist_ema20_atr"] or 0.0, "rsi": m5["rsi"],
+        "tick_value": si.trade_tick_value, "tick_size": si.trade_tick_size,
+        "volume_min": si.volume_min, "volume_max": si.volume_max,
+        "volume_step": si.volume_step, "filling": si.filling_mode,
+        "trade_mode": si.trade_mode, "stops_level": si.trade_stops_level,
+        "m5": {"score": m5["score"], "rsi": m5["rsi"], "atr": m5["atr"]},
+        "h1": {"score": h1["score"], "rsi": h1["rsi"], "atr": h1["atr"]},
+    }
+
+
 def size_position(info, side, sl_distance):
     """volume so that (sl_distance) costs exactly RISK_PER_TRADE of equity."""
     tick_value = info["tick_value"]
@@ -166,6 +225,15 @@ def main():
     out["positions"] = [_d(p) for p in (mt5.positions_get() or [])]
     out["orders"] = [_d(o) for o in (mt5.orders_get() or [])][:10]
 
+    # manage what is already open before considering anything new
+    out["exit_actions"] = exits.manage(mt5, META_PATH, mt5.TIMEFRAME_M5,
+                                       lambda s, tf, n: _bars(s, tf, n),
+                                       dry_run=not EXECUTE)
+    if out["exit_actions"]:
+        acct = mt5.account_info()
+        equity = acct.equity
+        out["account"]["equity"] = equity
+
     # hard daily stop
     dd = 1 - (equity / state["day_start_equity"]) if state["day_start_equity"] else 0
     out["day_drawdown"] = round(dd, 4)
@@ -177,18 +245,24 @@ def main():
         out["stage"] = "blocked: trading not allowed by terminal"
         return out
 
+    if state.get("trades_today", 0) >= MAX_TRADES:
+        out["stage"] = "blocked: daily trade limit reached"
+        out["blocked"] = {"trades_today": state.get("trades_today"), "limit": MAX_TRADES}
+        return out
+
     ranked = []
     for name in CANDIDATES:
-        info = score_symbol(name)
+        info = pick_setup(name)
         if info:
             ranked.append(info)
     if not ranked:
-        out["stage"] = "no tradable symbol (no quotes or spread too wide)"
+        out["stage"] = "no setup: nothing passed the multi-timeframe filter"
         return out
-    ranked.sort(key=lambda i: abs(i["trend"]), reverse=True)
+    ranked.sort(key=lambda i: abs(i["trend"]) * (0.5 + abs(i["htf"])), reverse=True)
     best = ranked[0]
-    out["scanned"] = [{"symbol": r["symbol"], "trend": round(r["trend"], 2),
-                       "stretch": round(r["stretch"], 2), "spread": r["spread"]}
+    out["scanned"] = [{"symbol": r["symbol"], "m5": round(r["trend"], 2),
+                       "h1": round(r["htf"], 2), "stretch": round(r["stretch"], 2),
+                       "rsi": round(r["rsi"] or 0, 1), "spread": r["spread"]}
                       for r in ranked]
     out["chosen"] = {k: (round(v, 6) if isinstance(v, float) else v)
                      for k, v in best.items()}
@@ -220,6 +294,23 @@ def main():
         ok = bool(res and res.get("retcode") == mt5.TRADE_RETCODE_DONE)
         decision["filled"] = ok
         state["trades_today"] = state.get("trades_today", 0) + (1 if ok else 0)
+        if ok:
+            # remember the R distance so the exit manager can measure progress
+            try:
+                meta = json.load(open(META_PATH))
+            except Exception:
+                meta = {}
+            rec = {"symbol": best["symbol"], "side": side, "entry": entry,
+                   "r_distance": sl_distance, "opened_at": time.time(),
+                   "sl0": sl, "tp0": tp}
+            for key in (res.get("order"), res.get("deal")):
+                if key:
+                    meta[str(key)] = rec
+            try:
+                os.makedirs(os.path.dirname(META_PATH) or ".", exist_ok=True)
+                json.dump(meta, open(META_PATH, "w"), indent=2)
+            except Exception as e:
+                decision["meta_write_error"] = str(e)
         out["stage"] = "executed" if ok else "order rejected"
     else:
         out["stage"] = "dry run (EXECUTE=0), no order sent"
