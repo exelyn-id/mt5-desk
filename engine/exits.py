@@ -34,6 +34,13 @@ def _d(o):
         return {}
 
 
+def _num(x):
+    try:
+        return float(x or 0)
+    except Exception:
+        return 0.0
+
+
 def _load(path):
     try:
         with open(path) as f:
@@ -101,6 +108,7 @@ def manage(mt5, meta_path, atr_tf, bars_fn, dry_run=False):
         p = _d(pos) or {"ticket": pos.ticket, "symbol": pos.symbol, "type": pos.type,
                         "volume": pos.volume, "price_open": pos.price_open,
                         "price_current": getattr(pos, "price_current", None),
+                        "time": getattr(pos, "time", None),
                         "magic": getattr(pos, "magic", 0),
                         "sl": pos.sl, "tp": pos.tp, "profit": pos.profit}
         if p.get("magic") not in (MAGIC, None) and p.get("magic") != 0:
@@ -129,8 +137,14 @@ def manage(mt5, meta_path, atr_tf, bars_fn, dry_run=False):
         from ta import atr as _atr
         a = _atr(bars) if bars else None
 
-        # 1) time stop for a trade that never worked
-        age_min = (now - m.get("opened_at", now)) / 60.0
+        # 1) time stop for a trade that never worked. Age from the LATER of the
+        # recorded stamp and the broker's own position time: a pending order can
+        # rest for hours before it fills, and when the meta record is missing the
+        # old code fell back to `now`, so the time stop was silently dead.
+        opened_at = max(_num(m.get("opened_at")), _num(p.get("time"))) or now
+        age_min = (now - opened_at) / 60.0
+        if not (0 <= age_min < 60 * 24 * 14):
+            age_min = 0.0
         if age_min >= MAX_MINUTES and r_now < STALE_AT:
             if dry_run:
                 info.update({"action": "would_close_stale", "age_min": round(age_min, 1)})
@@ -172,8 +186,18 @@ def manage(mt5, meta_path, atr_tf, bars_fn, dry_run=False):
                 actions.append(info)
 
     open_tickets = {str(x.ticket) for x in (mt5.positions_get() or [])}
+    try:
+        live_orders = {str(x.ticket) for x in (mt5.orders_get() or [])}
+    except Exception:
+        live_orders = set()
     for k in list(meta.keys()):
-        if k not in open_tickets:
+        if k in open_tickets or k in live_orders:
+            continue
+        # An armed pending order is not a position yet, and a run that saw no
+        # positions at all (terminal mid-restart) must not erase the record of a
+        # live trade. Drop a record only when it is neither, and a day old.
+        stamp = _num((meta.get(k) or {}).get("opened_at"))
+        if stamp and (now - stamp) > 86400:
             meta.pop(k, None)
     _save(meta_path, meta)
     return actions
