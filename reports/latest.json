@@ -2,57 +2,57 @@
   "terminal_found": true,
   "terminal_path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/terminal64.exe",
   "log_dirs": [
-    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/windows/logs",
     "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs",
+    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/MQL5/logs",
     "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/Tester/logs",
-    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/MQL5/logs"
+    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/windows/logs"
   ],
   "all_log_files": [
     {
       "path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs/20261127.log",
-      "size": 3336
+      "size": 3328
     },
     {
       "path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs/metaeditor.log",
-      "size": 66624
+      "size": 66620
     }
   ],
   "terminal_log": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs/20261127.log",
   "journal_found": true,
   "journal": [
-    "FP\t0\t02:38:44.133\tTerminal\tshutdown with 0",
-    "OQ\t0\t02:39:00.310\tTerminal\tupdating C:\\Program Files\\MetaTrader 5\\MQL5 folder",
-    "FG\t0\t02:39:00.310\tTerminal\t453 files updated",
-    "GL\t0\t02:39:00.398\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
-    "QS\t0\t02:39:00.521\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
-    "OK\t0\t02:39:00.522\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1020-azure, 2 x AMD EPYC 9V74 80-Core, AVX2, 6 / 7 Gb memory, 8 / 71 Gb disk, GMT+0",
-    "KL\t0\t02:39:00.522\tTerminal\tC:\\Program Files\\MetaTrader 5",
-    "JG\t0\t02:39:00.522\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
-    "EN\t0\t02:39:00.535\tMCP\tstarted on 127.0.0.1:22346",
-    "HH\t0\t02:39:00.564\tCompiler\tfull recompilation has been started",
-    "FR\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 2: 10 gbit\" found",
-    "NG\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 1: 10 gbit\" found",
-    "NQ\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 2: 10 gbit\" found",
-    "MS\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 2: 10 gbit\" found",
-    "KF\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 1: 1 gbit\" found",
-    "OS\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 3: 10 gbit\" found",
-    "OI\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 1: 10 gbit\" found",
-    "JD\t0\t02:39:55.475\tCompiler\tfull recompilation has been finished:  131 file(s) compiled",
-    "PR\t0\t02:40:00.654\tLiveUpdate\tnew version build 6230 (IDE: 6230, Tester: 6230) is available",
-    "GS\t0\t02:40:03.592\tLiveUpdate\t'mt5onnx64' downloaded and updated (71373 kb)",
-    "QK\t0\t02:40:03.597\tLiveUpdate\tdownloaded successfully"
+    "PP\t0\t02:45:48.922\tTerminal\tshutdown with 0",
+    "HQ\t0\t02:46:04.520\tTerminal\tupdating C:\\Program Files\\MetaTrader 5\\MQL5 folder",
+    "MG\t0\t02:46:04.520\tTerminal\t453 files updated",
+    "PL\t0\t02:46:04.546\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "MS\t0\t02:46:04.619\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
+    "JE\t0\t02:46:04.619\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1018-aws, 2 x Intel Xeon 6975P-C, AVX2, 6 / 7 Gb memory, 12 / 71 Gb disk, GMT+0",
+    "JM\t0\t02:46:04.619\tTerminal\tC:\\Program Files\\MetaTrader 5",
+    "KD\t0\t02:46:04.619\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "FM\t0\t02:46:04.622\tMCP\tstarted on 127.0.0.1:22346",
+    "OG\t0\t02:46:04.648\tCompiler\tfull recompilation has been started",
+    "DM\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 2: 10 gbit\" found",
+    "LD\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 1: 10 gbit\" found",
+    "LQ\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 2: 10 gbit\" found",
+    "KP\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 2: 10 gbit\" found",
+    "MF\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 1: 1 gbit\" found",
+    "QS\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 3: 10 gbit\" found",
+    "QI\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 1: 10 gbit\" found",
+    "DD\t0\t02:47:03.367\tCompiler\tfull recompilation has been finished:  131 file(s) compiled",
+    "DR\t0\t02:47:05.265\tLiveUpdate\tnew version build 6230 (IDE: 6230, Tester: 6230) is available",
+    "DD\t0\t02:47:07.110\tLiveUpdate\t'mt5onnx64' downloaded and updated (71373 kb)",
+    "OK\t0\t02:47:07.112\tLiveUpdate\tdownloaded successfully"
   ],
   "hits": [
-    "GL\t0\t02:39:00.398\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
-    "JG\t0\t02:39:00.522\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
-    "FR\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 2: 10 gbit\" found",
-    "NG\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 1: 10 gbit\" found",
-    "NQ\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 2: 10 gbit\" found",
-    "MS\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 2: 10 gbit\" found",
-    "KF\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 1: 1 gbit\" found",
-    "OS\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 3: 10 gbit\" found",
-    "OI\t0\t02:39:34.273\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 1: 10 gbit\" found"
+    "PL\t0\t02:46:04.546\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "KD\t0\t02:46:04.619\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "DM\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 2: 10 gbit\" found",
+    "LD\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 1: 10 gbit\" found",
+    "LQ\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 2: 10 gbit\" found",
+    "KP\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 2: 10 gbit\" found",
+    "MF\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 1: 1 gbit\" found",
+    "QS\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 3: 10 gbit\" found",
+    "QI\t0\t02:46:37.304\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 1: 10 gbit\" found"
   ],
-  "utc": "2026-11-27T02:41:33.136963+00:00",
+  "utc": "2026-11-27T02:48:34.075595+00:00",
   "password_secret_present": true
 }
