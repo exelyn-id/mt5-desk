@@ -1,0 +1,79 @@
+{
+ "stage": "retuned",
+ "symbol": "USTECm",
+ "volume_before": 1.6600000000000001,
+ "entry": 26570.16,
+ "sl_before": 26545.0,
+ "tp_before": 26800.0,
+ "keep": 0.47,
+ "new_sl": 26480.0,
+ "digits": 2,
+ "trim": {
+  "volume": 1.19,
+  "request": {
+   "action": 1,
+   "symbol": "USTECm",
+   "position": 5517623490,
+   "volume": 1.19,
+   "type": 1,
+   "price": 26610.79,
+   "deviation": 40,
+   "magic": 20261127,
+   "comment": "hermes-trim",
+   "type_time": 0
+  },
+  "result": {
+   "retcode": 10009,
+   "deal": 4772346830,
+   "order": 5517683799,
+   "volume": 1.19,
+   "price": 26610.79,
+   "bid": 26610.79,
+   "ask": 26611.91,
+   "comment": "ok",
+   "request_id": 4130255141,
+   "retcode_external": 0,
+   "request": [
+    1,
+    20261127,
+    0,
+    "USTECm",
+    1.19,
+    26610.79,
+    0.0,
+    0.0,
+    0.0,
+    40,
+    1,
+    1,
+    0,
+    0,
+    "hermes-trim",
+    5517623490,
+    0
+   ]
+  },
+  "retcode": 10009
+ },
+ "sltp": {
+  "request": {
+   "action": 6,
+   "symbol": "USTECm",
+   "position": 5517623490,
+   "sl": 26480.0,
+   "tp": 26800.0
+  },
+  "retcode": 10009,
+  "comment": "ok"
+ },
+ "position": {
+  "ticket": 5517623490,
+  "volume": 0.47,
+  "entry": 26570.16,
+  "sl": 26480.0,
+  "tp": 26800.0,
+  "price": 26612.04,
+  "profit": 19.68,
+  "risk_usd_at_sl": 42.38
+ }
+}
