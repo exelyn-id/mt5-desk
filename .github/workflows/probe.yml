@@ -2,8 +2,8 @@ name: MT5 connectivity probe
 
 # Milestone 1: prove the whole chain works in GitHub's cloud.
 #   Wine -> MetaTrader 5 -> login to the broker -> read the terminal journal.
-# Commits reports/latest.json back into the repo so the result is readable
-# without any personal access token.
+# Commits reports/latest.json and uploads desktop screenshots so a blocked
+# modal dialog is visible instead of guessed at.
 
 on:
   workflow_dispatch:
@@ -34,8 +34,8 @@ jobs:
           sudo dpkg --add-architecture i386 || true
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends \
-            xvfb cabextract libfreetype6 libgl1 libgnutls30 libx11-6 \
-            libxext6 libxrender1 libxi6 libxcursor1 libxrandr2 \
+            xvfb x11-utils imagemagick cabextract libfreetype6 libgl1 libgnutls30 \
+            libx11-6 libxext6 libxrender1 libxi6 libxcursor1 libxrandr2 \
             libxcomposite1 libxfixes3 libxinerama1 || true
 
       - name: Fetch Wine (GE-Proton) + MT5 installer
@@ -76,7 +76,7 @@ jobs:
         run: |
           T="$(find "$WINEPREFIX/drive_c" -iname terminal64.exe | head -1)"
           echo "TERMINAL=$T" >> "$GITHUB_ENV"
-          printf '[Common]\nLogin=%s\nPassword=%s\nServer=%s\n\n[Experts]\nAllowLiveTrading=1\nEnabled=1\n\n[StartUp]\nSymbol=EURUSD\nPeriod=H1\n' \
+          printf '[Common]\nLogin=%s\nPassword=%s\nServer=%s\nKeepPrivate=0\n\n[Experts]\nAllowLiveTrading=1\nEnabled=1\n\n[StartUp]\nSymbol=EURUSD\nPeriod=H1\n' \
             "${MT5_LOGIN:-414594378}" "${MT5_PASSWORD}" "${MT5_SERVER:-Exness-MT5Trial6}" > "$PWD/mt5login.ini"
           # the bundle ships no winepath: build the Z: path by hand
           WINCONFIG="Z:$(printf '%s' "$PWD/mt5login.ini" | tr '/' '\\')"
@@ -84,7 +84,7 @@ jobs:
           echo "windows config path: $WINCONFIG"
           sed 's/^Password=.*/Password=***/' "$PWD/mt5login.ini"
 
-      - name: Launch terminal and let it connect
+      - name: Launch terminal, screenshot the desktop, capture journal
         run: |
           set +e
           export WINE="$PWD/tools/${GE_TAG}-x86_64/files/bin/wine"
@@ -93,22 +93,50 @@ jobs:
           WS="$PWD/tools/${GE_TAG}-x86_64/files/bin/wineserver"
           if [ -z "$TERMINAL" ]; then echo "FATAL: terminal64.exe was not installed"; exit 0; fi
           "$WS" -k 2>/dev/null; sleep 2
-          xvfb-run -a "$WINE" "$TERMINAL" "/config:${WINCONFIG}" &
-          sleep 180
-          echo "== is the terminal actually running? =="
+
+          # our own X server, so screenshots show the display the terminal draws on
+          Xvfb :99 -screen 0 1400x1000x24 >/tmp/xvfb.log 2>&1 &
+          sleep 3
+          export DISPLAY=:99
+
+          # two routes at once: the ini carries the password, the switches name the account
+          "$WINE" "$TERMINAL" "/config:${WINCONFIG}" \
+              "/login:${MT5_LOGIN}" "/server:${MT5_SERVER}" >/tmp/term.log 2>&1 &
+          sleep 75
+          mkdir -p shots
+          import -window root shots/t1_75s.png 2>/dev/null || xwd -root -out shots/t1_75s.xwd 2>/dev/null
+          echo "== X windows at 75s =="
+          xwininfo -root -children 2>/dev/null | head -25
+          sleep 75
+          import -window root shots/t2_150s.png 2>/dev/null || xwd -root -out shots/t2_150s.xwd 2>/dev/null
+          echo "== X windows at 150s =="
+          xwininfo -root -children 2>/dev/null | head -25
+          echo "== terminal process =="
           pgrep -a -f terminal64 || echo "terminal64 NOT running"
-          echo "== program dir =="
-          ls -la "$(dirname "$TERMINAL")" | head -25
+          echo "== wine stderr tail =="
+          tail -20 /tmp/term.log
+
           "$WS" -k 2>/dev/null; sleep 3
+          echo "== terminal config dir =="
+          find "$WINEPREFIX/drive_c/Program Files/MetaTrader 5/config" -type f -printf '%s %p\n' 2>/dev/null | head -20
           echo "== terminal journal =="
           python3 scripts/mt5log.py "$WINEPREFIX" 140
+          ls -la shots/
+
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: desktop-shots
+          path: shots/
+          if-no-files-found: ignore
 
       - name: Build report and commit it
         if: always()
         run: |
           set +e
           mkdir -p reports
-          python3 scripts/mt5log.py "$WINEPREFIX" 160 --json > reports/latest.json 2>/dev/null \
+          python3 scripts/mt5log.py "$WINEPREFIX" 200 --json > reports/latest.json 2>/dev/null \
             || echo '{"error":"log reader failed"}' > reports/latest.json
           python3 - <<'PY'
           import datetime, json, os
