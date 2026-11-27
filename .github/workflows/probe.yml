@@ -84,7 +84,7 @@ jobs:
           echo "windows config path: $WINCONFIG"
           sed 's/^Password=.*/Password=***/' "$PWD/mt5login.ini"
 
-      - name: Launch terminal, screenshot the desktop, capture journal
+      - name: Launch terminal repeatedly until LiveUpdate clears and login happens
         run: |
           set +e
           export WINE="$PWD/tools/${GE_TAG}-x86_64/files/bin/wine"
@@ -92,52 +92,59 @@ jobs:
           export WINEDEBUG=-all
           WS="$PWD/tools/${GE_TAG}-x86_64/files/bin/wineserver"
           if [ -z "$TERMINAL" ]; then echo "FATAL: terminal64.exe was not installed"; exit 0; fi
-          "$WS" -k 2>/dev/null; sleep 2
 
-          # our own X server, so screenshots show the display the terminal draws on
+          # own X server so screenshots show the display the terminal draws on
           Xvfb :99 -screen 0 1400x1000x24 >/tmp/xvfb.log 2>&1 &
           sleep 3
           export DISPLAY=:99
-
-          # two routes at once: the ini carries the password, the switches name the account
-          "$WINE" "$TERMINAL" "/config:${WINCONFIG}" \
-              "/login:${MT5_LOGIN}" "/server:${MT5_SERVER}" >/tmp/term.log 2>&1 &
           mkdir -p shots
 
-          # Build 6333 throws a modal "Welcome to LiveUpdate" dialog that blocks the
-          # login completely. Nothing dismisses it for us, so press its button.
           LJ="$WINEPREFIX/drive_c/Program Files/MetaTrader 5/logs"
-          for i in $(seq 1 20); do
-            sleep 5
+          journal_hit() {
+            TL="$(ls "$LJ"/*.log 2>/dev/null | grep -v metaeditor | head -1)"
+            [ -n "$TL" ] && grep -qsiE "login on|authorized|invalid account|no connection|access point" "$TL"
+          }
+          dismiss_dialogs() {
             for w in $(xdotool search --name "LiveUpdate" 2>/dev/null); do
-              echo "t=$((i*5))s dialog $w: $(xdotool getwindowname "$w" 2>/dev/null)"
+              echo "  dismissing dialog $w: $(xdotool getwindowname "$w" 2>/dev/null)"
               xdotool windowactivate "$w" 2>/dev/null
               xdotool key --window "$w" Return 2>/dev/null
-              sleep 1
-              xdotool key --window "$w" Escape 2>/dev/null
             done
-            TL="$(ls "$LJ"/*.log 2>/dev/null | grep -v metaeditor | head -1)"
-            if [ -n "$TL" ] && grep -qsiE "login on|authorized|invalid account|no connection|access point" "$TL"; then
-              echo "login activity visible at t=$((i*5))s"; break
-            fi
+          }
+
+          # Build 6333 raises a modal "Welcome to LiveUpdate" dialog that blocks the
+          # login, and applying that update restarts the terminal. So launch, clear
+          # the dialog, let the update land, then launch again and try to log in.
+          for phase in 1 2 3; do
+            echo "===== launch phase $phase ====="
+            "$WS" -k 2>/dev/null; sleep 3
+            "$WINE" "$TERMINAL" "/config:${WINCONFIG}" \
+                "/login:${MT5_LOGIN}" "/server:${MT5_SERVER}" >>/tmp/term.log 2>&1 &
+            for i in $(seq 1 24); do
+              sleep 5
+              dismiss_dialogs
+              if journal_hit; then
+                echo "login activity visible at phase $phase, t=$((i*5))s"
+                break 2
+              fi
+              pgrep -f terminal64 >/dev/null || { echo "  terminal exited at t=$((i*5))s"; break; }
+            done
+            import -window root "shots/phase${phase}.png" 2>/dev/null || true
+            echo "  windows:"
+            xwininfo -root -children 2>/dev/null | grep '"' | head -8
+            "$WS" -k 2>/dev/null; sleep 3
           done
-          import -window root shots/t1_after_dismiss.png 2>/dev/null || true
-          echo "== X windows now =="
-          xwininfo -root -children 2>/dev/null | head -25
-          sleep 45
-          import -window root shots/t2_final.png 2>/dev/null || true
-          echo "== X windows final =="
-          xwininfo -root -children 2>/dev/null | head -20
+
           echo "== terminal process =="
           pgrep -a -f terminal64 || echo "terminal64 NOT running"
           echo "== wine stderr tail =="
           tail -20 /tmp/term.log
-
-          "$WS" -k 2>/dev/null; sleep 3
-          echo "== terminal config dir =="
-          find "$WINEPREFIX/drive_c/Program Files/MetaTrader 5/config" -type f -printf '%s %p\n' 2>/dev/null | head -20
+          echo "== MT5 data dir under AppData =="
+          find "$WINEPREFIX/drive_c/users" -ipath "*MetaQuotes*" -maxdepth 9 -type d 2>/dev/null | head -8
+          echo "== config files =="
+          find "$WINEPREFIX/drive_c/users" -ipath "*MetaQuotes*" \( -name "*.ini" -o -name "*.dat" \) -printf '%s %p\n' 2>/dev/null | head -20
           echo "== terminal journal =="
-          python3 scripts/mt5log.py "$WINEPREFIX" 140
+          python3 scripts/mt5log.py "$WINEPREFIX" 160
           ls -la shots/
 
       - name: Upload screenshots
