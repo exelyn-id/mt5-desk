@@ -13,6 +13,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import MetaTrader5 as mt5
 
+import guard
+
 MAGIC = 20261127
 HERE = os.path.dirname(os.path.abspath(__file__))
 META = os.environ.get("META_PATH") or os.path.join(HERE, "..", "state", "positions.json")
@@ -64,6 +66,12 @@ def main():
             out["stage"] = "already have a position on this symbol"
             out["existing"] = {"ticket": p.ticket, "volume": p.volume, "profit": p.profit}
             return out
+
+    ok, why, gstats = guard.check(mt5)
+    out["daily"] = gstats
+    if not ok:
+        out["stage"] = "blocked: " + why
+        return out
 
     per_unit = si.trade_tick_value / si.trade_tick_size if si.trade_tick_size else None
     dist = abs(price - sl)
