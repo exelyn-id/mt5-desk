@@ -1,4 +1,96 @@
 {
-  "stage": "exception",
-  "traceback": "Traceback (most recent call last):\n  File \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\engine\\trader.py\", line 356, in <module>\n    print(json.dumps(main(), indent=2, default=str))\n                     ^^^^^^\n  File \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\engine\\trader.py\", line 269, in main\n    open_syms = {p.get(\"symbol\") for p in out[\"positions\"]}\n                 ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n"
+  "stage": "no setup: nothing passed the multi-timeframe filter",
+  "execute": false,
+  "decisions": [],
+  "account": {
+    "login": 414594378,
+    "equity": 852.82,
+    "balance": 865.3,
+    "currency": "USD",
+    "leverage": 2000,
+    "trade_allowed": true
+  },
+  "state": {
+    "day": "2026-11-27",
+    "day_start_equity": 906.58,
+    "trades_today": 1,
+    "day_baseline_source": "run_start"
+  },
+  "positions": [
+    {
+      "ticket": 5519741155,
+      "time": 1795794475,
+      "time_msc": 1795794475825,
+      "time_update": 1795794475,
+      "time_update_msc": 1795794475825,
+      "type": 1,
+      "magic": 20261127,
+      "identifier": 5519741155,
+      "reason": 0,
+      "volume": 0.39,
+      "price_open": 1.09355,
+      "sl": 1.09473,
+      "tp": 1.09095,
+      "price_current": 1.09387,
+      "swap": 0.0,
+      "profit": -12.48,
+      "symbol": "EURUSDm",
+      "comment": "hermes-break",
+      "external_id": ""
+    }
+  ],
+  "orders": [
+    {
+      "ticket": 5520761759,
+      "time_setup": 1795799778,
+      "time_setup_msc": 1795799778489,
+      "time_done": 0,
+      "time_done_msc": 0,
+      "time_expiration": 1795810560,
+      "type": 4,
+      "type_time": 2,
+      "type_filling": 2,
+      "state": 1,
+      "magic": 20261127,
+      "position_id": 0,
+      "position_by_id": 0,
+      "reason": 3,
+      "volume_initial": 0.83,
+      "volume_current": 0.83,
+      "price_open": 159.599,
+      "sl": 159.516,
+      "tp": 159.78,
+      "price_current": 159.521,
+      "price_stoplimit": 0.0,
+      "symbol": "USDJPYm",
+      "comment": "hermes-break",
+      "external_id": ""
+    }
+  ],
+  "exit_actions": [
+    {
+      "ticket": "5519741155",
+      "symbol": "EURUSDm",
+      "r": -0.27,
+      "sl": 1.09473,
+      "tp": 1.09095,
+      "profit": -12.48,
+      "action": "would_close_stale",
+      "age_min": 98.5
+    }
+  ],
+  "daily": {
+    "entries_today": 4,
+    "closed_today": 0,
+    "results_today": [],
+    "loss_streak": 0,
+    "wins": 0,
+    "losses": 0,
+    "net_today": 0,
+    "open_positions": 1,
+    "pending_orders": 1,
+    "last_entry_age_min": 98.5,
+    "server_offset_min": -0.0
+  },
+  "day_drawdown": 0.0593
 }
