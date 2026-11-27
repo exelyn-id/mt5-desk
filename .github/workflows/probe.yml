@@ -141,20 +141,22 @@ jobs:
               import -window "$w" "shots/logindlg_${w}.png" 2>/dev/null || true
               xdotool windowactivate --sync "$w" 2>/dev/null
               sleep 1
-              # MT5 takes neither the ini Password nor /password:; type it like a human.
-              # Paste via the X clipboard: xdotool type can mistranslate characters
-              # when the X keymap does not match the password's symbols.
-              xdotool mousemove --window "$w" 175 135 click 1 2>/dev/null
+              # field geometry from the captured 525x214 dialog: the password row sits near
+              # y=110-126. Clicking y=135 lands on the server row instead, which is
+              # why earlier attempts changed nothing.
+              xdotool mousemove --window "$w" 170 115 click 1 2>/dev/null
               sleep 1
               xdotool key --clearmodifiers ctrl+a 2>/dev/null
               xclip -selection clipboard -i /tmp/mt5pw 2>/dev/null
               sleep 1
               xdotool key --clearmodifiers ctrl+v 2>/dev/null
               sleep 1
+              # closed-loop check: capture the dialog so the filled field is visible
+              import -window "$w" "shots/logindlg_after_${w}.png" 2>/dev/null || true
               xdotool key --clearmodifiers Return 2>/dev/null
               sleep 2
-              # fallback: click the default OK button
-              xdotool mousemove --window "$w" 230 195 click 1 2>/dev/null
+              # OK button centre, scaled from the dialog layout
+              xdotool mousemove --window "$w" 215 200 click 1 2>/dev/null
             done
           }
 
