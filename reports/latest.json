@@ -2,15 +2,15 @@
   "terminal_found": true,
   "terminal_path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/terminal64.exe",
   "log_dirs": [
-    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/windows/logs",
     "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs",
+    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/MQL5/logs",
     "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/Tester/logs",
-    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/MQL5/logs"
+    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/windows/logs"
   ],
   "all_log_files": [
     {
       "path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs/20261127.log",
-      "size": 8840
+      "size": 6560
     },
     {
       "path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs/metaeditor.log",
@@ -52,24 +52,12 @@
     "OE\t0\t04:30:27.816\tTerminal\tC:\\Program Files\\MetaTrader 5",
     "NL\t0\t04:30:27.816\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
     "IE\t0\t04:30:27.832\tMCP\tstarted on 127.0.0.1:22346",
-    "JR\t0\t07:25:29.608\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
-    "KM\t0\t07:25:29.788\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
-    "MG\t0\t07:25:29.788\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1020-azure, 2 x AMD EPYC 7763 64-Core, AVX2, 6 / 7 Gb memory, 8 / 71 Gb disk, GMT+0",
-    "PN\t0\t07:25:29.788\tTerminal\tC:\\Program Files\\MetaTrader 5",
-    "ME\t0\t07:25:29.788\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
-    "ML\t0\t07:25:29.804\tMCP\tstarted on 127.0.0.1:22346",
-    "KK\t0\t07:27:44.181\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
-    "EF\t0\t07:27:44.361\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
-    "FN\t0\t07:27:44.362\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1020-azure, 2 x AMD EPYC 7763 64-Core, AVX2, 6 / 7 Gb memory, 8 / 71 Gb disk, GMT+0",
-    "GG\t0\t07:27:44.362\tTerminal\tC:\\Program Files\\MetaTrader 5",
-    "FJ\t0\t07:27:44.362\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
-    "OK\t0\t07:27:44.377\tMCP\tstarted on 127.0.0.1:22346",
-    "MP\t0\t07:29:59.091\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
-    "DO\t0\t07:29:59.270\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
-    "FI\t0\t07:29:59.270\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1020-azure, 2 x AMD EPYC 7763 64-Core, AVX2, 6 / 7 Gb memory, 8 / 71 Gb disk, GMT+0",
-    "GH\t0\t07:29:59.270\tTerminal\tC:\\Program Files\\MetaTrader 5",
-    "FS\t0\t07:29:59.270\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
-    "DR\t0\t07:29:59.286\tMCP\tstarted on 127.0.0.1:22346"
+    "JR\t0\t07:36:47.325\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "IM\t0\t07:36:47.416\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
+    "KG\t0\t07:36:47.416\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1018-aws, 2 x Intel Xeon 6975P-C, AVX2, 6 / 7 Gb memory, 11 / 71 Gb disk, GMT+0",
+    "NO\t0\t07:36:47.416\tTerminal\tC:\\Program Files\\MetaTrader 5",
+    "OE\t0\t07:36:47.416\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "KS\t0\t07:36:47.419\tMCP\tstarted on 127.0.0.1:22346"
   ],
   "hits": [
     "PL\t0\t04:26:08.038\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
@@ -85,13 +73,9 @@
     "RG\t0\t04:28:17.133\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
     "DE\t0\t04:30:27.634\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
     "NL\t0\t04:30:27.816\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
-    "JR\t0\t07:25:29.608\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
-    "ME\t0\t07:25:29.788\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
-    "KK\t0\t07:27:44.181\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
-    "FJ\t0\t07:27:44.362\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
-    "MP\t0\t07:29:59.091\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
-    "FS\t0\t07:29:59.270\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini"
+    "JR\t0\t07:36:47.325\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "OE\t0\t07:36:47.416\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini"
   ],
-  "utc": "2026-11-27T07:32:15.111938+00:00",
+  "utc": "2026-11-27T08:25:03.248525+00:00",
   "password_secret_present": true
 }
