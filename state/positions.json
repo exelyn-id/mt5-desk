@@ -1,13 +1,1 @@
-{
-  "5519741155": {
-    "symbol": "EURUSDm",
-    "side": "SELL",
-    "entry": 1.09355,
-    "r_distance": 0.0011799999999999589,
-    "opened_at": 1795792348.9473581,
-    "sl0": 1.09473,
-    "tp0": 1.09095,
-    "source": "breakout_pending",
-    "pending_order": 5519741155
-  }
-}
+{}
