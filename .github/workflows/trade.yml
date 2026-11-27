@@ -14,7 +14,7 @@ on:
       mode:
         description: "analyze = market read only, trade = risk engine"
         type: choice
-        options: [analyze, detail, manual, picks, retune, scan, trade]
+        options: [analyze, detail, manual, pending, picks, retune, scan, trade]
         default: trade
       symbols:
         description: "comma separated, used by detail mode"
@@ -44,6 +44,18 @@ on:
         description: "retune mode: target lots after trimming"
         type: string
         default: "0"
+      trigger:
+        description: "pending mode: level that arms the order"
+        type: string
+        default: "0"
+      expiry_min:
+        description: "pending mode: minutes until the order expires"
+        type: string
+        default: "180"
+      kind:
+        description: "pending mode: auto, stop or limit"
+        type: string
+        default: "auto"
   schedule:
     # London + New York sessions, six passes a day. GitHub's free minutes are
     # the binding constraint here, not the strategy: ~6 min per run.
@@ -225,9 +237,11 @@ jobs:
           if [ "${{ inputs.mode }}" = "retune" ]; then SCRIPT=retune.py; OUT=reports/retune.json; fi
           if [ "${{ inputs.mode }}" = "scan" ]; then SCRIPT=scan.py; OUT=reports/scan.json; fi
           if [ "${{ inputs.mode }}" = "picks" ]; then SCRIPT=picks.py; OUT=reports/picks.json; fi
+          if [ "${{ inputs.mode }}" = "pending" ]; then SCRIPT=pending.py; OUT=reports/pending.json; fi
           export SYMBOLS="${{ inputs.symbols }}"
           export SYMBOL="${{ inputs.symbol }}" SIDE="${{ inputs.side }}" SL="${{ inputs.sl }}" TP="${{ inputs.tp }}" VOLUME="${{ inputs.volume }}"
           export KEEP="${{ inputs.keep }}"
+          export TRIGGER="${{ inputs.trigger }}" EXPIRY_MIN="${{ inputs.expiry_min }}" KIND="${{ inputs.kind }}"
           WINSCRIPT="Z:$(printf '%s' "$PWD/engine/$SCRIPT" | tr '/' '\\')"
           EXECUTE="${{ (inputs.execute == true || github.event_name == 'schedule') && '1' || '0' }}" \
             timeout 420 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > "$OUT" 2>/tmp/probe_err.log
