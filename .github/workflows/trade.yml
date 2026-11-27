@@ -14,7 +14,7 @@ on:
       mode:
         description: "analyze = market read only, trade = risk engine"
         type: choice
-        options: [analyze, arm, detail, manual, pending, picks, retune, scan, trade]
+        options: [analyze, arm, detail, manual, pending, picks, retune, scan, session, trade]
         default: trade
       symbols:
         description: "comma separated, used by detail mode"
@@ -64,10 +64,6 @@ on:
         description: "arm mode: stop distance in M15 ATR"
         type: string
         default: "1.5"
-  schedule:
-    # London + New York sessions, six passes a day. GitHub's free minutes are
-    # the binding constraint here, not the strategy: ~6 min per run.
-    - cron: "0 7,9,11,13,15,17 * * 1-5"
   push:
     branches: [main]
     paths:
@@ -247,6 +243,7 @@ jobs:
           if [ "${{ inputs.mode }}" = "picks" ]; then SCRIPT=picks.py; OUT=reports/picks.json; fi
           if [ "${{ inputs.mode }}" = "pending" ]; then SCRIPT=pending.py; OUT=reports/pending.json; fi
           if [ "${{ inputs.mode }}" = "arm" ]; then SCRIPT=arm.py; OUT=reports/arm.json; fi
+          if [ "${{ inputs.mode }}" = "session" ]; then SCRIPT=trader.py; OUT=reports/engine_probe.json; export EXITS_ONLY=1; fi
           export SYMBOLS="${{ inputs.symbols }}"
           export SYMBOL="${{ inputs.symbol }}" SIDE="${{ inputs.side }}" SL="${{ inputs.sl }}" TP="${{ inputs.tp }}" VOLUME="${{ inputs.volume }}"
           export KEEP="${{ inputs.keep }}"
@@ -257,6 +254,12 @@ jobs:
             timeout 420 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > "$OUT" 2>/tmp/probe_err.log
           echo "probe exit=$?"
           head -60 "$OUT"
+          if [ "${{ inputs.mode }}" = "session" ]; then
+            echo "== session scan =="
+            unset EXITS_ONLY
+            timeout 300 "$WINE" 'C:\Py312\python.exe' "Z:$(printf '%s' "$PWD/engine/scan.py" | tr '/' '\\')" > reports/scan.json 2>/tmp/scan_err.log
+            echo "scan exit=$?"; tail -5 /tmp/scan_err.log
+          fi
           echo "--- stderr ---"; tail -10 /tmp/probe_err.log
 
           echo "== journal tail =="
