@@ -1,10 +1,10 @@
 {
-  "stage": "dry run (EXECUTE=0), no order sent",
+  "stage": "blocked: last entry 3 min ago (need 20)",
   "execute": false,
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 913.26,
+    "equity": 896.34,
     "balance": 913.26,
     "currency": "USD",
     "leverage": 2000,
@@ -16,77 +16,38 @@
     "trades_today": 1,
     "day_baseline_source": "run_start"
   },
-  "positions": [],
+  "positions": [
+    "TradePosition(ticket=5518458306, time=1795793781, time_msc=1795793781957, time_update=1795793781, time_update_msc=1795793781957, type=0, magic=20261127, identifier=5518458306, reason=3, volume=0.9, price_open=159.586, sl=159.501, tp=159.773, price_current=159.556, swap=0.0, profit=-16.92, symbol='USDJPYm', comment='hermes-break', external_id='')"
+  ],
   "orders": [
-    "TradeOrder(ticket=5518458306, time_setup=1795785970, time_setup_msc=1795785970022, time_done=0, time_done_msc=0, time_expiration=1795794960, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.9, volume_current=0.9, price_open=159.586, sl=159.501, tp=159.773, price_current=159.515, price_stoplimit=0.0, symbol='USDJPYm', comment='hermes-break', external_id='')",
-    "TradeOrder(ticket=5519741155, time_setup=1795792348, time_setup_msc=1795792348835, time_done=0, time_done_msc=0, time_expiration=1795803120, type=5, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.39, volume_current=0.39, price_open=1.09355, sl=1.09473, tp=1.09095, price_current=1.09428, price_stoplimit=0.0, symbol='EURUSDm', comment='hermes-break', external_id='')"
+    "TradeOrder(ticket=5519741155, time_setup=1795792348, time_setup_msc=1795792348835, time_done=0, time_done_msc=0, time_expiration=1795803120, type=5, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.39, volume_current=0.39, price_open=1.09355, sl=1.09473, tp=1.09095, price_current=1.09404, price_stoplimit=0.0, symbol='EURUSDm', comment='hermes-break', external_id='')"
   ],
   "exit_actions": [],
   "daily": {
-    "entries_today": 2,
+    "entries_today": 3,
     "closed_today": 0,
     "results_today": [],
     "loss_streak": 0,
     "wins": 0,
     "losses": 0,
     "net_today": 0,
-    "open_positions": 0,
-    "pending_orders": 2,
-    "last_entry_age_min": 218.2
+    "open_positions": 1,
+    "pending_orders": 1,
+    "last_entry_age_min": 3.3,
+    "server_offset_min": -0.0
   },
-  "day_drawdown": -0.0074,
-  "scanned": [
-    {
-      "symbol": "EURUSDm",
-      "m5": -0.4,
-      "h1": -0.7,
-      "stretch": -0.9,
-      "rsi": 45.6,
-      "spread": 8
-    }
-  ],
-  "chosen": {
-    "symbol": "EURUSDm",
-    "bid": 1.09421,
-    "ask": 1.09429,
-    "digits": 5,
-    "point": 1e-05,
-    "spread": 8,
-    "atr": 0.000436,
-    "trend": -0.4,
-    "htf": -0.7,
-    "stretch": -0.896545,
-    "rsi": 45.614035,
-    "tick_value": 1.0,
-    "tick_size": 1e-05,
-    "volume_min": 0.01,
-    "volume_max": 200.0,
-    "volume_step": 0.01,
-    "filling": 3,
-    "trade_mode": 4,
-    "stops_level": 0,
-    "m5": {
-      "score": -0.4,
-      "rsi": 45.61403508771752,
-      "atr": 0.00043571428571430115
-    },
-    "h1": {
-      "score": -0.7,
-      "rsi": 29.201101928375266,
-      "atr": 0.001199285714285736
-    }
-  },
-  "decision": {
-    "symbol": "EURUSDm",
-    "side": "SELL",
-    "entry": 1.09421,
-    "sl": 1.09486,
-    "tp": 1.0929,
-    "sl_distance": 0.000654,
-    "atr": 0.000436,
-    "volume": 0.7,
-    "risk_money": 45.66,
-    "size_error": null,
-    "ts": "2026-11-27 15:30:03"
+  "day_drawdown": 0.0113,
+  "blocked": {
+    "entries_today": 3,
+    "closed_today": 0,
+    "results_today": [],
+    "loss_streak": 0,
+    "wins": 0,
+    "losses": 0,
+    "net_today": 0,
+    "open_positions": 1,
+    "pending_orders": 1,
+    "last_entry_age_min": 3.3,
+    "server_offset_min": -0.0
   }
 }
