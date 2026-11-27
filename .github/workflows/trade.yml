@@ -14,7 +14,7 @@ on:
       mode:
         description: "analyze = market read only, trade = risk engine"
         type: choice
-        options: [analyze, detail, manual, trade]
+        options: [analyze, detail, manual, retune, trade]
         default: trade
       symbols:
         description: "comma separated, used by detail mode"
@@ -40,6 +40,10 @@ on:
         description: "manual mode: lots, empty sizes from risk"
         type: string
         default: ""
+      keep:
+        description: "retune mode: target lots after trimming"
+        type: string
+        default: "0"
   schedule:
     # London + New York sessions, six passes a day. GitHub's free minutes are
     # the binding constraint here, not the strategy: ~6 min per run.
@@ -218,8 +222,10 @@ jobs:
           if [ "${{ inputs.mode }}" = "analyze" ]; then SCRIPT=analyze.py; OUT=reports/analysis.json; fi
           if [ "${{ inputs.mode }}" = "detail" ]; then SCRIPT=detail.py; OUT=reports/detail.json; fi
           if [ "${{ inputs.mode }}" = "manual" ]; then SCRIPT=manual.py; OUT=reports/manual.json; fi
+          if [ "${{ inputs.mode }}" = "retune" ]; then SCRIPT=retune.py; OUT=reports/retune.json; fi
           export SYMBOLS="${{ inputs.symbols }}"
           export SYMBOL="${{ inputs.symbol }}" SIDE="${{ inputs.side }}" SL="${{ inputs.sl }}" TP="${{ inputs.tp }}" VOLUME="${{ inputs.volume }}"
+          export KEEP="${{ inputs.keep }}"
           WINSCRIPT="Z:$(printf '%s' "$PWD/engine/$SCRIPT" | tr '/' '\\')"
           EXECUTE="${{ (inputs.execute == true || github.event_name == 'schedule') && '1' || '0' }}" \
             timeout 300 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > "$OUT" 2>/tmp/probe_err.log
