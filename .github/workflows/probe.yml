@@ -130,7 +130,7 @@ jobs:
             echo "===== launch phase $phase ====="
             "$WS" -k 2>/dev/null; sleep 3
             "$WINE" "$TERMINAL" "/config:${WINCONFIG}" \
-                "/login:${MT5_LOGIN}" "/server:${MT5_SERVER}" >>/tmp/term.log 2>&1 &
+                "/login:${MT5_LOGIN}" "/password:${MT5_PASSWORD}" "/server:${MT5_SERVER}" >>/tmp/term.log 2>&1 &
             for i in $(seq 1 24); do
               sleep 5
               dismiss_dialogs
