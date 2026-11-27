@@ -121,10 +121,20 @@ jobs:
             [ -n "$TL" ] && grep -qsiE "login on|authorized|invalid account|no connection" "$TL"
           }
           poke() {
+            # 1) the LiveUpdate modal blocks everything on first launch
             for w in $(xdotool search --name "LiveUpdate" 2>/dev/null); do
               echo "  dismiss LiveUpdate $w"; xdotool windowactivate --sync "$w" 2>/dev/null
               xdotool key --window "$w" Return 2>/dev/null
             done
+            # 2) first-run wizard. Exness' own guide says: cancel "Open an account"
+            #    before you can log in. This is the window that parks the terminal.
+            for w in $(xdotool search --name "Open an [Aa]ccount" 2>/dev/null) \
+                     $(xdotool search --name "Open [Aa]ccount" 2>/dev/null); do
+              echo "  cancel wizard $w: $(xdotool getwindowname "$w" 2>/dev/null)"
+              xdotool windowactivate --sync "$w" 2>/dev/null
+              xdotool key --window "$w" Escape 2>/dev/null
+            done
+            # 3) the login dialog itself
             for w in $(xdotool search --name "Login" 2>/dev/null); do
               echo "  login window $w [$(xdotool getwindowgeometry "$w" 2>/dev/null | tr '\n' ' ')]"
               xdotool windowactivate --sync "$w" 2>/dev/null
@@ -144,7 +154,8 @@ jobs:
               pgrep -f terminal64 >/dev/null || { echo "  terminal exited t=$((i*5))s"; break; }
             done
             import -window root "shots/phase${phase}.png" 2>/dev/null || true
-            echo "  windows:"; xwininfo -root -children 2>/dev/null | grep '"' | head -6
+            echo "  window names:"
+            xwininfo -root -children 2>/dev/null | grep -oE '"[^"]+"' | sort -u | tr '\n' ' '; echo
             "$WS" -k 2>/dev/null; sleep 3
           done
 
