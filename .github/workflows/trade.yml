@@ -11,6 +11,10 @@ on:
         description: "Send real orders to the demo account"
         type: boolean
         default: false
+  schedule:
+    # London + New York sessions, six passes a day. GitHub's free minutes are
+    # the binding constraint here, not the strategy: ~6 min per run.
+    - cron: "0 7,9,11,13,15,17 * * 1-5"
   push:
     branches: [main]
     paths:
@@ -181,7 +185,7 @@ jobs:
           echo "== risk engine =="
           mkdir -p reports state
           WINSCRIPT="Z:$(printf '%s' "$PWD/engine/trader.py" | tr '/' '\\')"
-          EXECUTE="${{ inputs.execute == true && '1' || '0' }}" \
+          EXECUTE="${{ (inputs.execute == true || github.event_name == 'schedule') && '1' || '0' }}" \
             timeout 240 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > reports/engine_probe.json 2>/tmp/probe_err.log
           echo "probe exit=$?"
           head -40 reports/engine_probe.json
