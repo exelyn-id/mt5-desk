@@ -1,6 +1,6 @@
 {
-  "stage": "dry run (EXECUTE=0), no order sent",
-  "execute": false,
+  "stage": "executed",
+  "execute": true,
   "decisions": [],
   "account": {
     "login": 414594378,
@@ -13,61 +13,55 @@
   "state": {
     "day": "2026-11-27",
     "day_start_equity": 906.58,
-    "trades_today": 0,
+    "trades_today": 1,
     "day_baseline_source": "run_start"
   },
   "day_drawdown": 0.0,
   "scanned": [
     {
       "symbol": "USDJPYm",
-      "trend": 3.41,
-      "stretch": 3.0,
+      "trend": 3.29,
+      "stretch": 1.57,
       "spread": 10
     },
     {
       "symbol": "EURUSDm",
-      "trend": -2.05,
-      "stretch": -0.6,
+      "trend": -2.13,
+      "stretch": -0.79,
       "spread": 8
     },
     {
       "symbol": "US500m",
-      "trend": 1.62,
-      "stretch": -2.11,
+      "trend": 1.6,
+      "stretch": -1.41,
       "spread": 40
     },
     {
-      "symbol": "XAGUSDm",
-      "trend": 1.1,
-      "stretch": -2.52,
-      "spread": 17
-    },
-    {
       "symbol": "USOILm",
-      "trend": -0.87,
-      "stretch": 0.22,
+      "trend": -0.86,
+      "stretch": 0.25,
       "spread": 14
     },
     {
       "symbol": "GBPUSDm",
-      "trend": 0.02,
-      "stretch": 0.29,
+      "trend": 0.1,
+      "stretch": 0.24,
       "spread": 10
     }
   ],
   "chosen": {
     "symbol": "USDJPYm",
-    "bid": 159.542,
-    "ask": 159.552,
+    "bid": 159.515,
+    "ask": 159.525,
     "digits": 3,
     "point": 0.001,
     "spread": 10,
-    "atr": 0.023643,
-    "sma20": 159.476,
-    "sma50": 159.39526,
-    "trend": 3.414985,
-    "stretch": 3.003021,
-    "tick_value": 0.626755,
+    "atr": 0.024857,
+    "sma20": 159.4809,
+    "sma50": 159.3992,
+    "trend": 3.286782,
+    "stretch": 1.572989,
+    "tick_value": 0.626861,
     "tick_size": 0.001,
     "volume_min": 0.01,
     "volume_max": 300.0,
@@ -79,14 +73,60 @@
   "decision": {
     "symbol": "USDJPYm",
     "side": "BUY",
-    "entry": 159.552,
-    "sl": 159.517,
-    "tp": 159.623,
-    "sl_distance": 0.035464,
-    "atr": 0.023643,
-    "volume": 2.04,
+    "entry": 159.525,
+    "sl": 159.488,
+    "tp": 159.6,
+    "sl_distance": 0.037286,
+    "atr": 0.024857,
+    "volume": 1.94,
     "risk_money": 45.33,
     "size_error": null,
-    "ts": "2026-11-27 10:13:49"
+    "ts": "2026-11-27 10:18:59",
+    "request": {
+      "action": 1,
+      "symbol": "USDJPYm",
+      "volume": 1.94,
+      "type": 0,
+      "price": 159.524,
+      "sl": 159.488,
+      "tp": 159.6,
+      "deviation": 30,
+      "magic": 20261127,
+      "comment": "hermes-m2",
+      "type_time": 0,
+      "type_filling": 1
+    },
+    "result": {
+      "retcode": 10009,
+      "deal": 4771799848,
+      "order": 5517088188,
+      "volume": 1.94,
+      "price": 159.524,
+      "bid": 159.514,
+      "ask": 159.524,
+      "comment": "ok",
+      "request_id": 1381155471,
+      "retcode_external": 0,
+      "request": [
+        1,
+        20261127,
+        0,
+        "USDJPYm",
+        1.94,
+        159.524,
+        0.0,
+        159.488,
+        159.6,
+        30,
+        0,
+        1,
+        0,
+        0,
+        "hermes-m2",
+        0,
+        0
+      ]
+    },
+    "filled": true
   }
 }
