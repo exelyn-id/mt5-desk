@@ -119,11 +119,14 @@ jobs:
           LJ="$WINEPREFIX/drive_c/Program Files/MetaTrader 5/logs"
           journal_hit() {
             TL="$(ls "$LJ"/*.log 2>/dev/null | grep -v metaeditor | head -1)"
-            [ -n "$TL" ] && grep -qsiE "login on|authorized|invalid account|no connection" "$TL"
+            [ -n "$TL" ] || return 1
+            # the journal is UTF-16; plain grep on it can never match ASCII patterns
+            python3 -c 'import re,sys; raw=open(sys.argv[1],"rb").read(); t=raw.decode("utf-16-le","ignore") if raw.count(b"\x00")>len(raw)//8 else raw.decode("utf-8","ignore"); sys.exit(0 if re.search(r"login on|authorized|invalid account|no connection|access point", t, re.I) else 1)' "$TL"
           }
           # only terminal64's own sockets count; the runner has its own connections
           connected() { ss -tnp 2>/dev/null | grep -i "terminal64" | grep -q "ESTAB"; }
 
+          LOGIN_DONE=""
           poke() {
             for w in $(xdotool search --name "LiveUpdate" 2>/dev/null); do
               echo "  dismiss LiveUpdate $w"; xdotool windowactivate --sync "$w" 2>/dev/null
@@ -136,6 +139,8 @@ jobs:
               xdotool key --clearmodifiers Escape 2>/dev/null
             done
             for w in $(xdotool search --name "Login" 2>/dev/null); do
+              [ "$LOGIN_DONE" = "1" ] && continue
+              LOGIN_DONE=1
               echo "  login dialog $w [$(xdotool getwindowgeometry "$w" 2>/dev/null | tr '\n' ' ')]"
               # capture the dialog itself at native resolution so the layout is visible
               import -window "$w" "shots/logindlg_${w}.png" 2>/dev/null || true
@@ -168,13 +173,14 @@ jobs:
             done
           }
 
-          for phase in 1 2 3; do
+          for phase in 1 2; do
             echo "===== launch phase $phase ====="
+            LOGIN_DONE=""
             "$WS" -k 2>/dev/null; sleep 3
             "$WINE" "$TERMINAL" "/config:${WINCONFIG}" \
                 "/login:${MT5_LOGIN}" "/password:${MT5_PASSWORD}" "/server:${MT5_SERVER}" >>/tmp/term.log 2>&1 &
-            for i in $(seq 1 24); do
-              sleep 5
+            for i in $(seq 1 14); do
+              sleep 8
               poke
               if journal_hit; then echo "journal shows login activity at phase $phase t=$((i*5))s"; break 2; fi
               pgrep -f terminal64 >/dev/null || { echo "  terminal exited t=$((i*5))s"; break; }
