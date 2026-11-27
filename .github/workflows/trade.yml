@@ -14,7 +14,7 @@ on:
       mode:
         description: "analyze = market read only, trade = risk engine"
         type: choice
-        options: [analyze, detail, manual, retune, trade]
+        options: [analyze, detail, manual, retune, scan, trade]
         default: trade
       symbols:
         description: "comma separated, used by detail mode"
@@ -223,12 +223,13 @@ jobs:
           if [ "${{ inputs.mode }}" = "detail" ]; then SCRIPT=detail.py; OUT=reports/detail.json; fi
           if [ "${{ inputs.mode }}" = "manual" ]; then SCRIPT=manual.py; OUT=reports/manual.json; fi
           if [ "${{ inputs.mode }}" = "retune" ]; then SCRIPT=retune.py; OUT=reports/retune.json; fi
+          if [ "${{ inputs.mode }}" = "scan" ]; then SCRIPT=scan.py; OUT=reports/scan.json; fi
           export SYMBOLS="${{ inputs.symbols }}"
           export SYMBOL="${{ inputs.symbol }}" SIDE="${{ inputs.side }}" SL="${{ inputs.sl }}" TP="${{ inputs.tp }}" VOLUME="${{ inputs.volume }}"
           export KEEP="${{ inputs.keep }}"
           WINSCRIPT="Z:$(printf '%s' "$PWD/engine/$SCRIPT" | tr '/' '\\')"
           EXECUTE="${{ (inputs.execute == true || github.event_name == 'schedule') && '1' || '0' }}" \
-            timeout 300 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > "$OUT" 2>/tmp/probe_err.log
+            timeout 420 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > "$OUT" 2>/tmp/probe_err.log
           echo "probe exit=$?"
           head -60 "$OUT"
           echo "--- stderr ---"; tail -10 /tmp/probe_err.log
