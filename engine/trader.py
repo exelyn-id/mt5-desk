@@ -20,6 +20,7 @@ DAILY_STOP = float(os.environ.get("DAILY_STOP", "0.16"))
 EXECUTE = os.environ.get("EXECUTE", "0") == "1"
 MAGIC = 20261127
 MAX_SPREAD_POINTS = float(os.environ.get("MAX_SPREAD_POINTS", "60"))
+MAX_STRETCH = float(os.environ.get("MAX_STRETCH", "2.0"))
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 STATE_PATH = os.environ.get("STATE_PATH") or os.path.join(ROOT, "state", "risk.json")
@@ -73,7 +74,7 @@ def score_symbol(name):
     if si.spread and si.spread > MAX_SPREAD_POINTS:
         return None
     rates = mt5.copy_rates_from_pos(name, TF, 0, BARS)
-    if rates is None or len(rates) < 40:
+    if rates is None or len(rates) < 60:
         return None
     a = atr(rates)
     if not a or a <= 0:
@@ -84,6 +85,10 @@ def score_symbol(name):
     mid = (tk.bid + tk.ask) / 2
     trend = (sma20 - sma50) / a
     stretch = (mid - sma20) / a
+    # do not chase: entering 2+ ATR away from the mean with a 1.5 ATR stop is
+    # how a good trend becomes a bad trade
+    if abs(stretch) > MAX_STRETCH:
+        return None
     return {
         "symbol": name, "bid": tk.bid, "ask": tk.ask, "digits": si.digits,
         "point": si.point, "spread": si.spread, "atr": a,
