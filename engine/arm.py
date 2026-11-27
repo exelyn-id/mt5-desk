@@ -16,6 +16,8 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import MetaTrader5 as mt5
+
+import guard
 import ta
 
 MAGIC = 20261127
@@ -103,6 +105,12 @@ def main():
         return out
     if side == "SELL" and trig >= tk.bid:
         out["stage"] = "trigger would fire immediately"
+        return out
+
+    ok, why, gstats = guard.check(mt5)
+    out["daily"] = gstats
+    if not ok:
+        out["stage"] = "blocked: " + why
         return out
 
     per_unit = si.trade_tick_value / si.trade_tick_size if si.trade_tick_size else None
