@@ -25,6 +25,11 @@ def stats(mt5):
     now = dt.datetime.now(dt.UTC)
     start = now.replace(hour=0, minute=0, second=0, microsecond=0)
     try:
+        # A freshly booted terminal answers a narrow range from a cold cache and
+        # can omit the closing deals of positions that exited earlier today,
+        # which silently zeroes the loss streak. Read the whole range once so the
+        # terminal loads its deal history, then the narrow query is complete.
+        mt5.history_deals_get(dt.datetime(2000, 1, 1, tzinfo=dt.UTC), now)
         deals = mt5.history_deals_get(start, now) or []
     except Exception:
         deals = []
@@ -35,14 +40,19 @@ def stats(mt5):
         pending = 0
 
     per_pos, close_time, entries, last_entry = {}, {}, 0, 0
+    # positions opened under our magic: a closing deal can be booked with magic 0
+    # (broker-side SL/TP), so results are attributed by position id, otherwise a
+    # real loss is invisible to the streak and the daily stop never trips
+    ours = {getattr(d, "position", 0) for d in deals
+            if getattr(d, "magic", 0) == MAGIC and getattr(d, "position", 0)}
     for d in deals:
-        if getattr(d, "magic", 0) != MAGIC:
-            continue
         pos = getattr(d, "position", 0)
+        if getattr(d, "magic", 0) != MAGIC and pos not in ours:
+            continue
         if pos:
             per_pos[pos] = per_pos.get(pos, 0.0) + (d.profit + d.swap + d.commission)
             close_time[pos] = max(close_time.get(pos, 0), d.time)
-        if getattr(d, "entry", None) == 0:          # DEAL_ENTRY_IN
+        if getattr(d, "magic", 0) == MAGIC and getattr(d, "entry", None) == 0:   # DEAL_ENTRY_IN
             entries += 1
             last_entry = max(last_entry, d.time)
 
