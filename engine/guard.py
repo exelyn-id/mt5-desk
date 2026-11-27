@@ -13,6 +13,7 @@ pacing, not about counting opportunities.
 """
 import datetime as dt
 import os
+import time
 
 MAGIC = 20261127
 MAX_LOSS_STREAK = int(os.environ.get("MAX_LOSS_STREAK", "3"))
@@ -20,17 +21,39 @@ MAX_CONCURRENT = int(os.environ.get("MAX_CONCURRENT", "3"))
 MIN_ENTRY_GAP_MIN = int(os.environ.get("MIN_ENTRY_GAP_MIN", "20"))
 
 
+def _server_offset(mt5):
+    """Seconds the broker's server clock runs ahead of UTC.
+
+    MT5 stamps deals and ticks in server time, not UTC. A window built from UTC
+    midnight therefore cuts off every deal booked after UTC-midnight plus the
+    offset - i.e. most of the trading day on a GMT+2/+3 server - so the closed
+    list reads empty and the loss-streak stop never trips.
+    """
+    for sym in ("EURUSDm", "USDJPYm", "XAUUSDm", "GBPUSDm"):
+        try:
+            tk = mt5.symbol_info_tick(sym)
+        except Exception:
+            tk = None
+        if tk and getattr(tk, "time", 0):
+            off = tk.time - time.time()
+            if abs(off) < 14 * 3600:
+                return off
+    return 0.0
+
+
 def stats(mt5):
     """Today's own trading, as the terminal recorded it."""
     now = dt.datetime.now(dt.UTC)
-    start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    off = _server_offset(mt5)
+    srv_now_ts = now.timestamp() + off
+    day_start_ts = (srv_now_ts // 86400) * 86400            # midnight, server clock
     try:
-        # A freshly booted terminal answers a narrow range from a cold cache and
-        # can omit the closing deals of positions that exited earlier today,
-        # which silently zeroes the loss streak. Read the whole range once so the
-        # terminal loads its deal history, then the narrow query is complete.
-        mt5.history_deals_get(dt.datetime(2000, 1, 1, tzinfo=dt.UTC), now)
-        deals = mt5.history_deals_get(start, now) or []
+        # wide server-time window: a cold cache or a clock offset must not hide
+        # the closing deals of positions that exited today
+        q_from = dt.datetime.fromtimestamp(day_start_ts - 8 * 3600, dt.UTC)
+        q_to = dt.datetime.fromtimestamp(srv_now_ts + 8 * 3600, dt.UTC)
+        deals = [d for d in (mt5.history_deals_get(q_from, q_to) or [])
+                 if d.time >= day_start_ts]
     except Exception:
         deals = []
     open_tickets = {p.ticket for p in (mt5.positions_get() or [])}
@@ -76,7 +99,8 @@ def stats(mt5):
         "net_today": round(sum(results), 2),
         "open_positions": len(open_tickets),
         "pending_orders": pending,
-        "last_entry_age_min": round((now.timestamp() - last_entry) / 60.0, 1) if last_entry else None,
+        "last_entry_age_min": round((srv_now_ts - last_entry) / 60.0, 1) if last_entry else None,
+        "server_offset_min": round(off / 60.0, 0),
     }
 
 
