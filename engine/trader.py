@@ -13,6 +13,10 @@ import os
 import sys
 import time
 
+# the embeddable Python ships a ._pth file, which isolates sys.path and does
+# NOT add the script's own directory - do it explicitly or sibling imports fail
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 import MetaTrader5 as mt5
 
 import exits
