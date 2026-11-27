@@ -34,7 +34,7 @@ jobs:
           sudo dpkg --add-architecture i386 || true
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends \
-            xvfb x11-utils xdotool imagemagick cabextract libfreetype6 libgl1 libgnutls30 \
+            xvfb x11-utils xdotool imagemagick openbox cabextract libfreetype6 libgl1 libgnutls30 \
             libx11-6 libxext6 libxrender1 libxi6 libxcursor1 libxrandr2 \
             libxcomposite1 libxfixes3 libxinerama1 || true
 
@@ -97,6 +97,10 @@ jobs:
           Xvfb :99 -screen 0 1400x1000x24 >/tmp/xvfb.log 2>&1 &
           sleep 3
           export DISPLAY=:99
+          # A window manager is NOT optional: without one Wine places MT5 windows at
+          # degenerate geometry (525x1 at y=-5390) and the Login dialog can never be used.
+          openbox >/tmp/wm.log 2>&1 &
+          sleep 2
           mkdir -p shots
 
           LJ="$WINEPREFIX/drive_c/Program Files/MetaTrader 5/logs"
@@ -107,7 +111,14 @@ jobs:
           dismiss_dialogs() {
             for w in $(xdotool search --name "LiveUpdate" 2>/dev/null); do
               echo "  dismissing dialog $w: $(xdotool getwindowname "$w" 2>/dev/null)"
-              xdotool windowactivate "$w" 2>/dev/null
+              xdotool windowactivate --sync "$w" 2>/dev/null
+              xdotool key --window "$w" Return 2>/dev/null
+            done
+            # the Login dialog: confirm it so the terminal actually authenticates
+            for w in $(xdotool search --name "^Login$" 2>/dev/null); do
+              geo=$(xdotool getwindowgeometry "$w" 2>/dev/null | tr '\n' ' ')
+              echo "  login dialog $w [$geo] -> confirming"
+              xdotool windowactivate --sync "$w" 2>/dev/null
               xdotool key --window "$w" Return 2>/dev/null
             done
           }
