@@ -1,11 +1,11 @@
 {
-  "stage": "no setup: nothing passed the multi-timeframe filter",
-  "execute": false,
+  "stage": "exits managed, entries skipped (EXITS_ONLY)",
+  "execute": true,
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 862.79,
-    "balance": 862.79,
+    "equity": 957.61,
+    "balance": 911.14,
     "currency": "USD",
     "leverage": 2000,
     "trade_allowed": true
@@ -16,8 +16,54 @@
     "trades_today": 1,
     "day_baseline_source": "run_start"
   },
-  "positions": [],
-  "orders": [],
-  "exit_actions": [],
-  "day_drawdown": 0.0483
+  "positions": [
+    "TradePosition(ticket=5517623490, time=1795780303, time_msc=1795780303853, time_update=1795780688, time_update_msc=1795780688297, type=0, magic=20261127, identifier=5517623490, reason=3, volume=0.47, price_open=26570.16, sl=26480.0, tp=26800.0, price_current=26668.04, swap=0.0, profit=46.0, symbol='USTECm', comment='hermes-trim', external_id='')"
+  ],
+  "orders": [
+    "TradeOrder(ticket=5518458306, time_setup=1795785970, time_setup_msc=1795785970022, time_done=0, time_done_msc=0, time_expiration=1795794960, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.9, volume_current=0.9, price_open=159.586, sl=159.501, tp=159.773, price_current=159.571, price_stoplimit=0.0, symbol='USDJPYm', comment='hermes-break', external_id='')"
+  ],
+  "exit_actions": [
+    {
+      "ticket": "5517623490",
+      "symbol": "USTECm",
+      "r": 1.09,
+      "sl": 26480.0,
+      "tp": 26800.0,
+      "profit": 46.0,
+      "action": "breakeven",
+      "new_sl": 26574.668,
+      "result": {
+        "retcode": 10009,
+        "deal": 0,
+        "order": 0,
+        "volume": 0.47,
+        "price": 26669.04,
+        "bid": 26669.04,
+        "ask": 26670.16,
+        "comment": "ok",
+        "request_id": 1132627728,
+        "retcode_external": 0,
+        "request": [
+          6,
+          20261127,
+          0,
+          "USTECm",
+          0.0,
+          0.0,
+          0.0,
+          26574.668,
+          26800.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          "hermes-be",
+          5517623490,
+          0
+        ]
+      }
+    }
+  ],
+  "exits_only": true
 }
