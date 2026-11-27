@@ -254,8 +254,11 @@ def main():
         out["blocked"] = {"trades_today": state.get("trades_today"), "limit": MAX_TRADES}
         return out
 
+    open_syms = {p.get("symbol") for p in out["positions"]}
     ranked = []
     for name in CANDIDATES:
+        if name in open_syms:
+            continue          # already exposed to this symbol: no doubling up
         info = pick_setup(name)
         if info:
             ranked.append(info)
