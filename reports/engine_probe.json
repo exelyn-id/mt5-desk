@@ -1,10 +1,10 @@
 {
-  "stage": "no setup: nothing passed the multi-timeframe filter",
-  "execute": false,
+  "stage": "exits managed, entries skipped (EXITS_ONLY)",
+  "execute": true,
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 852.82,
+    "equity": 845.02,
     "balance": 865.3,
     "currency": "USD",
     "leverage": 2000,
@@ -31,9 +31,9 @@
       "price_open": 1.09355,
       "sl": 1.09473,
       "tp": 1.09095,
-      "price_current": 1.09387,
+      "price_current": 1.09407,
       "swap": 0.0,
-      "profit": -12.48,
+      "profit": -20.28,
       "symbol": "EURUSDm",
       "comment": "hermes-break",
       "external_id": ""
@@ -60,7 +60,7 @@
       "price_open": 159.599,
       "sl": 159.516,
       "tp": 159.78,
-      "price_current": 159.521,
+      "price_current": 159.496,
       "price_stoplimit": 0.0,
       "symbol": "USDJPYm",
       "comment": "hermes-break",
@@ -71,12 +71,43 @@
     {
       "ticket": "5519741155",
       "symbol": "EURUSDm",
-      "r": -0.27,
+      "r": -0.44,
       "sl": 1.09473,
       "tp": 1.09095,
-      "profit": -12.48,
-      "action": "would_close_stale",
-      "age_min": 98.5
+      "profit": -20.28,
+      "action": "close_stale",
+      "age_min": 101.7,
+      "result": {
+        "retcode": 10009,
+        "deal": 4775186286,
+        "order": 5520832143,
+        "volume": 0.39,
+        "price": 1.09407,
+        "bid": 1.09399,
+        "ask": 1.09407,
+        "comment": "ok",
+        "request_id": 102027240,
+        "retcode_external": 0,
+        "request": [
+          1,
+          20261127,
+          0,
+          "EURUSDm",
+          0.39,
+          1.09407,
+          0.0,
+          0.0,
+          0.0,
+          30,
+          0,
+          1,
+          0,
+          0,
+          "hermes-timeout",
+          5519741155,
+          0
+        ]
+      }
     }
   ],
   "daily": {
@@ -87,10 +118,11 @@
     "wins": 0,
     "losses": 0,
     "net_today": 0,
-    "open_positions": 1,
+    "open_positions": 0,
     "pending_orders": 1,
-    "last_entry_age_min": 98.5,
+    "last_entry_age_min": 101.6,
     "server_offset_min": -0.0
   },
-  "day_drawdown": 0.0593
+  "day_drawdown": 0.0679,
+  "exits_only": true
 }
