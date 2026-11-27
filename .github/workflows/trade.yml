@@ -1,0 +1,191 @@
+name: MT5 engine
+
+# Milestone 2: reach the terminal programmatically and read live account state.
+#   Wine + MT5 (already proven) -> Windows Python in the prefix -> MetaTrader5 package.
+# Everything that must be true before any order is sent lives here.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "engine/**"
+      - ".github/workflows/trade.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  engine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+
+    env:
+      WINEPREFIX: ${{ github.workspace }}/wineprefix
+      MT5_LOGIN: ${{ secrets.MT5_LOGIN }}
+      MT5_PASSWORD: ${{ secrets.MT5_PASSWORD }}
+      MT5_SERVER: ${{ secrets.MT5_SERVER }}
+      GE_TAG: GE-Proton11-14
+      MT5_URL: https://download.mql5.com/cdn/web/metaquotes.software.corp/mt5/mt5setup.exe
+      PYDIR: C:\Py312
+      PYURL: https://www.python.org/ftp/python/3.12.8/python-3.12.8-amd64.exe
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cache wine build + MT5 install
+        uses: actions/cache@v4
+        with:
+          path: |
+            tools
+            wineprefix
+          key: mt5-${{ env.GE_TAG }}-cache-v1
+
+      - name: System deps
+        run: |
+          sudo dpkg --add-architecture i386 || true
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends \
+            xvfb x11-utils xdotool xclip imagemagick openbox cabextract \
+            libfreetype6 libfreetype6:i386 fontconfig fonts-liberation \
+            libgl1 libgnutls30 libx11-6 libxext6 libxrender1 libxi6 \
+            libxcursor1 libxrandr2 libxcomposite1 libxfixes3 libxinerama1 || true
+
+      - name: Fetch Wine and MT5 installer (skipped when cached)
+        run: |
+          set -e
+          mkdir -p tools
+          cd tools
+          if [ -x "${GE_TAG}-x86_64/files/bin/wine" ] && [ -s mt5_setup.exe ]; then
+            echo "cache hit: wine + installer present"
+            exit 0
+          fi
+          B="https://github.com/GloriousEggroll/proton-ge-custom/releases/download/${GE_TAG}"
+          curl -4 -sL -o "${GE_TAG}-x86_64.tar.gz"    "${B}/${GE_TAG}-x86_64.tar.gz"
+          curl -4 -sL -o "${GE_TAG}-x86_64.sha512sum" "${B}/${GE_TAG}-x86_64.sha512sum"
+          sha512sum -c "${GE_TAG}-x86_64.sha512sum"
+          tar -xzf "${GE_TAG}-x86_64.tar.gz"
+          chmod +x "${GE_TAG}-x86_64"/files/bin/* || true
+          curl -4 -sL -o mt5_setup.exe "${MT5_URL}"
+
+      - name: Prepare terminal, Windows Python and MetaTrader5 package
+        run: |
+          set +e
+          R="$PWD/tools/${GE_TAG}-x86_64"
+          export WINE="$R/files/bin/wine"
+          export WS="$R/files/bin/wineserver"
+          export LD_LIBRARY_PATH="$R/files/lib/x86_64-linux-gnu:$R/files/lib/i386-linux-gnu:$R/files/lib"
+          export WINEDEBUG=-all
+          pkill -f "Xvfb :99"; sleep 1
+          Xvfb :99 -ac -screen 0 1400x1000x24 >/tmp/xvfb.log 2>&1 &
+          sleep 3
+          export DISPLAY=:99
+          openbox >/tmp/wm.log 2>&1 &
+          sleep 2
+
+          TERMINAL=$(find "$WINEPREFIX/drive_c" -iname terminal64.exe | head -1)
+          if [ -z "$TERMINAL" ]; then
+            echo "== installing MT5 =="
+            "$WINE" cmd /c "echo prefix_ok"
+            timeout 1200 "$WINE" "$PWD/tools/mt5_setup.exe" /auto || echo "installer exit=$?"
+            sleep 10
+            "$WS" -k; sleep 3
+            TERMINAL=$(find "$WINEPREFIX/drive_c" -iname terminal64.exe | head -1)
+          else
+            echo "cache hit: MT5 present"
+          fi
+          [ -z "$TERMINAL" ] && { echo "FATAL: no terminal64.exe"; exit 1; }
+
+          # the generic build has no broker access points; seed them
+          "$WINE" "$TERMINAL" >>/tmp/warm.log 2>&1 &
+          sleep 20
+          "$WS" -k; sleep 3
+          CFG="$WINEPREFIX/drive_c/Program Files/MetaTrader 5/config"
+          mkdir -p "$CFG" && cp -f "$PWD/servers.dat" "$CFG/servers.dat" && echo "servers.dat -> $CFG"
+
+          if [ ! -f "$WINEPREFIX/drive_c/Py312/python.exe" ]; then
+            echo "== installing Windows Python =="
+            curl -4 -sL -o tools/python.exe "${PYURL}"
+            ls -la tools/python.exe
+            timeout 900 "$WINE" "$PWD/tools/python.exe" /quiet InstallAllUsers=0 PrependPath=1 Include_test=0 Include_launcher=0 "${PYDIR_PATH:-TargetDir=C:\Py312}" || echo "py installer exit=$?"
+            for i in $(seq 1 40); do
+              [ -f "$WINEPREFIX/drive_c/Py312/python.exe" ] && break
+              sleep 5
+            done
+          fi
+          ls -la "$WINEPREFIX/drive_c/Py312/python.exe" 2>/dev/null || { echo "FATAL: python missing"; exit 1; }
+          "$WINE" 'C:\Py312\python.exe' -V
+          echo "== pip install MetaTrader5 =="
+          timeout 600 "$WINE" 'C:\Py312\python.exe' -m pip install --no-warn-script-location --disable-pip-version-check --no-cache-dir MetaTrader5 2>&1 | tail -5
+          "$WINE" 'C:\Py312\python.exe' -c "import MetaTrader5 as m; print('MetaTrader5 package', m.__version__)" || { echo "FATAL: MetaTrader5 import failed"; exit 1; }
+
+      - name: Launch terminal, wait for authorization, probe account
+        run: |
+          set +e
+          R="$PWD/tools/${GE_TAG}-x86_64"
+          export WINE="$R/files/bin/wine"
+          export WS="$R/files/bin/wineserver"
+          export LD_LIBRARY_PATH="$R/files/lib/x86_64-linux-gnu:$R/files/lib/i386-linux-gnu:$R/files/lib"
+          export WINEDEBUG=-all
+          pkill -f "Xvfb :99"; sleep 1
+          Xvfb :99 -ac -screen 0 1400x1000x24 >/tmp/xvfb.log 2>&1 &
+          sleep 3
+          export DISPLAY=:99
+          openbox >/tmp/wm.log 2>&1 &
+          sleep 2
+
+          TERMINAL=$(find "$WINEPREFIX/drive_c" -iname terminal64.exe | head -1)
+          printf '[Common]\nLogin=%s\nPassword=%s\nServer=%s\nKeepPrivate=0\n\n[Experts]\nAllowLiveTrading=1\nEnabled=1\n\n[StartUp]\nSymbol=EURUSD\nPeriod=H1\n' \
+            "${MT5_LOGIN}" "${MT5_PASSWORD}" "${MT5_SERVER}" > "$PWD/mt5login.ini"
+          WINCONFIG="Z:$(printf '%s' "$PWD/mt5login.ini" | tr '/' '\\')"
+          printf '%s' "${MT5_PASSWORD}" > /tmp/mt5pw; chmod 600 /tmp/mt5pw
+
+          "$WINE" "$TERMINAL" "/config:${WINCONFIG}" >>/tmp/term.log 2>&1 &
+          sleep 25
+
+          # the login dialog appears because MT5 ignores the ini password: paste it
+          for w in $(xdotool search --name "Login" 2>/dev/null); do
+            echo "login dialog $w"
+            timeout 5 xdotool windowactivate "$w" 2>/dev/null
+            xdotool mousemove --window "$w" 170 115 click 1 2>/dev/null
+            sleep 1
+            xclip -selection clipboard -i /tmp/mt5pw 2>/dev/null
+            xdotool key --clearmodifiers ctrl+v 2>/dev/null
+            sleep 1
+            xdotool key --clearmodifiers Return 2>/dev/null
+            sleep 2
+            xdotool mousemove --window "$w" 215 200 click 1 2>/dev/null
+          done
+
+          LJ="$WINEPREFIX/drive_c/Program Files/MetaTrader 5/logs"
+          authed() {
+            TL="$(ls "$LJ"/*.log 2>/dev/null | grep -v metaeditor | head -1)"
+            [ -n "$TL" ] || return 1
+            python3 -c 'import re,sys; raw=open(sys.argv[1],"rb").read(); t=raw.decode("utf-16-le","ignore") if raw.count(b"\x00")>len(raw)//8 else raw.decode("utf-8","ignore"); sys.exit(0 if re.search(r"authorized on|trading has been enabled", t, re.I) else 1)' "$TL"
+          }
+          for i in $(seq 1 30); do
+            sleep 5
+            if authed; then echo "authorized at t=$((i*5))s"; break; fi
+            echo "  waiting t=$((i*5))s sockets=$(ss -tnp 2>/dev/null | grep -ci terminal64)"
+          done
+
+          echo "== account probe via MetaTrader5 package =="
+          mkdir -p reports
+          WINSCRIPT="Z:$(printf '%s' "$PWD/engine/probe_env.py" | tr '/' '\\')"
+          timeout 180 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > reports/engine_probe.json 2>/tmp/probe_err.log
+          echo "probe exit=$?"
+          head -40 reports/engine_probe.json
+          echo "--- stderr ---"; tail -10 /tmp/probe_err.log
+
+          echo "== journal tail =="
+          python3 scripts/mt5log.py "$WINEPREFIX" 60
+
+      - name: Commit report
+        if: always()
+        run: |
+          set +e
+          git config user.name "mt5-engine-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add reports/ 2>/dev/null
+          git commit -m "engine probe $(date -u +%FT%TZ)" || echo "nothing to commit"
+          git push || echo "push failed"
