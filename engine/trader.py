@@ -238,6 +238,12 @@ def main():
         equity = acct.equity
         out["account"]["equity"] = equity
 
+    if os.environ.get("EXITS_ONLY") == "1":
+        # managed what is open, then stop: no new entries in this pass
+        out["stage"] = "exits managed, entries skipped (EXITS_ONLY)"
+        out["exits_only"] = True
+        return out
+
     # hard daily stop
     dd = 1 - (equity / state["day_start_equity"]) if state["day_start_equity"] else 0
     out["day_drawdown"] = round(dd, 4)
