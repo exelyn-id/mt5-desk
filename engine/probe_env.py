@@ -1,11 +1,9 @@
-"""Attach to the running MT5 terminal from inside Wine and report live state.
-
-Runs under the *Windows* Python that lives in the Wine prefix, so it can import
-the official MetaTrader5 package. Prints JSON to stdout.
-"""
+"""Discover the broker's symbol naming and prove we can select + quote them."""
 import json
 import sys
 import traceback
+
+import MetaTrader5 as mt5
 
 
 def as_dict(obj):
@@ -21,56 +19,58 @@ def as_dict(obj):
 
 
 out = {"stage": "start"}
-
 try:
-    import MetaTrader5 as mt5
-    out["package"] = "imported"
-except Exception:
-    out["package"] = "IMPORT FAILED"
-    out["traceback"] = traceback.format_exc()
-    print(json.dumps(out, indent=2, default=str))
-    sys.exit(1)
-
-try:
-    # no path/login: attach to the terminal that is already running and authorized
-    ok = mt5.initialize()
-    out["initialize"] = bool(ok)
-    out["last_error"] = mt5.last_error()
-    if not ok:
+    if not mt5.initialize():
+        out["stage"] = "initialize failed"
+        out["last_error"] = mt5.last_error()
         print(json.dumps(out, indent=2, default=str))
         sys.exit(1)
 
-    out["version"] = list(mt5.version() or [])
-    out["terminal"] = as_dict(mt5.terminal_info())
     out["account"] = as_dict(mt5.account_info())
-
     symbols = mt5.symbols_get() or []
-    out["symbol_count"] = len(symbols)
+    names = [s.name for s in symbols]
+    out["symbol_count"] = len(names)
+    out["symbol_names_first40"] = names[:40]
 
-    # a couple of concrete checks a trader would care about
+    # Exness commonly suffixes instruments; find the real names
+    keys = ("EURUSD", "XAUUSD", "XAGUSD", "GBPUSD", "USDJPY", "US100", "USTEC",
+            "NAS100", "SP500", "US500", "BTCUSD", "ETHUSD", "USOIL", "XTIUSD")
+    cands = sorted({n for n in names for k in keys if n.upper().startswith(k)})
+    out["candidates"] = cands[:60]
+
     probes = {}
-    for name in ("EURUSD", "XAUUSD", "US100", "BTCUSD"):
-        si = mt5.symbol_info(name)
-        tick = mt5.symbol_info_tick(name)
-        if si is None:
-            probes[name] = {"visible": False}
-            continue
-        probes[name] = {
-            "visible": bool(si.visible),
-            "digits": si.digits,
-            "point": si.point,
-            "spread": si.spread,
-            "volume_min": si.volume_min,
-            "volume_step": si.volume_step,
-            "trade_mode": si.trade_mode,
-            "tick": as_dict(tick),
+    for n in cands[:10]:
+        sel = mt5.symbol_select(n, True)
+        si = mt5.symbol_info(n)
+        tk = mt5.symbol_info_tick(n)
+        probes[n] = {
+            "selected": bool(sel),
+            "visible": bool(si.visible) if si else None,
+            "digits": si.digits if si else None,
+            "point": si.point if si else None,
+            "spread": si.spread if si else None,
+            "volume_min": si.volume_min if si else None,
+            "volume_step": si.volume_step if si else None,
+            "volume_max": si.volume_max if si else None,
+            "trade_mode": si.trade_mode if si else None,
+            "bid": tk.bid if tk else None,
+            "ask": tk.ask if tk else None,
+            "time": tk.time if tk else None,
         }
     out["probes"] = probes
 
-    rates = mt5.copy_rates_from_pos("EURUSD", mt5.TIMEFRAME_M1, 0, 3)
-    out["eurusd_m1_last3"] = [list(map(float, r)) for r in rates] if rates is not None else None
-
+    # can we read history for the first candidate?
+    if cands:
+        rates = mt5.copy_rates_from_pos(cands[0], mt5.TIMEFRAME_M5, 0, 3)
+        out["history_check"] = {
+            "symbol": cands[0],
+            "rows": 0 if rates is None else len(rates),
+            "last": None if rates is None or len(rates) == 0 else [float(x) for x in rates[-1]],
+        }
     out["stage"] = "ok"
+except Exception:
+    out["stage"] = "exception"
+    out["traceback"] = traceback.format_exc()
 finally:
     try:
         mt5.shutdown()
