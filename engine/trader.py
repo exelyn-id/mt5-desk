@@ -157,6 +157,15 @@ def main():
     state = load_state(equity)
     out["state"] = state
 
+    # always show what is actually open at the broker
+    def _d(o):
+        try:
+            return {k: o[k] for k in o._asdict()}
+        except Exception:
+            return str(o)
+    out["positions"] = [_d(p) for p in (mt5.positions_get() or [])]
+    out["orders"] = [_d(o) for o in (mt5.orders_get() or [])][:10]
+
     # hard daily stop
     dd = 1 - (equity / state["day_start_equity"]) if state["day_start_equity"] else 0
     out["day_drawdown"] = round(dd, 4)
