@@ -91,43 +91,37 @@ jobs:
           export LD_LIBRARY_PATH="$PWD/tools/${GE_TAG}-x86_64/files/lib/x86_64-linux-gnu:$PWD/tools/${GE_TAG}-x86_64/files/lib/i386-linux-gnu:$PWD/tools/${GE_TAG}-x86_64/files/lib"
           export WINEDEBUG=-all
           WS="$PWD/tools/${GE_TAG}-x86_64/files/bin/wineserver"
-          if [ -z "$TERMINAL" ]; then echo "FATAL: no terminal64.exe installed"; exit 0; fi
+          if [ -z "$TERMINAL" ]; then echo "FATAL: terminal64.exe was not installed"; exit 0; fi
           "$WS" -k 2>/dev/null; sleep 2
           xvfb-run -a "$WINE" "$TERMINAL" "/config:${WINCONFIG}" &
-          sleep 150
-          "$WS" -k 2>/dev/null
-          echo "---- journal files ----"
-          find "$WINEPREFIX/drive_c" -path "*logs*" -name "*.log" | head -5
-          L="$(find "$WINEPREFIX/drive_c" -path "*logs*" -name '*.log' | head -1)"
-          echo "---- $L ----"
-          tail -120 "$L" 2>/dev/null
+          sleep 180
+          echo "== is the terminal actually running? =="
+          pgrep -a -f terminal64 || echo "terminal64 NOT running"
+          echo "== program dir =="
+          ls -la "$(dirname "$TERMINAL")" | head -25
+          "$WS" -k 2>/dev/null; sleep 3
+          echo "== terminal journal =="
+          python3 scripts/mt5log.py "$WINEPREFIX" 140
 
       - name: Build report and commit it
         if: always()
         run: |
           set +e
           mkdir -p reports
-          L="$(find "$WINEPREFIX/drive_c" -path "*logs*" -name '*.log' 2>/dev/null | head -1)"
-          LOGPATH="$L" python3 - <<'PY' > reports/latest.json
-          import json, os, glob, datetime
-          log = os.environ.get("LOGPATH", "")
-          txt = open(log, errors="ignore").read() if log and os.path.exists(log) else ""
-          ws = os.environ.get("WINEPREFIX", "")
-          term = glob.glob(ws + "/drive_c/**/terminal64.exe", recursive=True)
-          keys = ("login", "authorized", "connected", "account", "invalid",
-                  "denied", "trial", "password", "server")
-          hits = [l for l in txt.splitlines() if any(k in l.lower() for k in keys)][-60:]
-          print(json.dumps({
-              "utc": datetime.datetime.utcnow().isoformat() + "Z",
-              "terminal_found": bool(term),
-              "terminal_path": term[0] if term else None,
-              "journal_path": log or None,
-              "journal_found": bool(txt),
-              "login_related": hits,
-              "journal_tail": txt.splitlines()[-80:],
-          }, indent=2))
+          python3 scripts/mt5log.py "$WINEPREFIX" 160 --json > reports/latest.json 2>/dev/null \
+            || echo '{"error":"log reader failed"}' > reports/latest.json
+          python3 - <<'PY'
+          import datetime, json, os
+          p = "reports/latest.json"
+          try:
+              d = json.load(open(p))
+          except Exception:
+              d = {}
+          d["utc"] = datetime.datetime.now(datetime.UTC).isoformat()
+          d["password_secret_present"] = bool(os.environ.get("MT5_PASSWORD"))
+          json.dump(d, open(p, "w"), indent=2)
+          print("report bytes:", len(open(p).read()))
           PY
-          ls -la reports/
           git config user.name "mt5-probe-bot"
           git config user.email "actions@users.noreply.github.com"
           git add reports/latest.json
