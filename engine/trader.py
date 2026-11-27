@@ -222,11 +222,18 @@ def main():
     out["state"] = state
 
     # always show what is actually open at the broker
+    # this build's position/order objects do not answer o["field"]; a bare
+    # string fallback here is what crashed the entry path with
+    # AttributeError: 'str' object has no attribute 'get'
     def _d(o):
-        try:
-            return {k: o[k] for k in o._asdict()}
-        except Exception:
-            return str(o)
+        for fn in (lambda: {f: getattr(o, f) for f in o._fields},
+                   lambda: dict(o._asdict()),
+                   lambda: dict(o)):
+            try:
+                return fn()
+            except Exception:
+                continue
+        return {"repr": str(o)}
     out["positions"] = [_d(p) for p in (mt5.positions_get() or [])]
     out["orders"] = [_d(o) for o in (mt5.orders_get() or [])][:10]
 
@@ -266,7 +273,7 @@ def main():
         out["blocked"] = dstats
         return out
 
-    open_syms = {p.get("symbol") for p in out["positions"]}
+    open_syms = {p.get("symbol") for p in out["positions"] if isinstance(p, dict)}
     ranked = []
     for name in CANDIDATES:
         if name in open_syms:
