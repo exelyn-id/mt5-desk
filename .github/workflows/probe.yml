@@ -173,16 +173,17 @@ jobs:
             done
           }
 
-          for phase in 1 2; do
+          for phase in 1; do
             echo "===== launch phase $phase ====="
             LOGIN_DONE=""
             "$WS" -k 2>/dev/null; sleep 3
             "$WINE" "$TERMINAL" "/config:${WINCONFIG}" \
                 "/login:${MT5_LOGIN}" "/password:${MT5_PASSWORD}" "/server:${MT5_SERVER}" >>/tmp/term.log 2>&1 &
-            for i in $(seq 1 14); do
-              sleep 8
+            for i in $(seq 1 18); do
+              sleep 5
               poke
-              if journal_hit; then echo "journal shows login activity at phase $phase t=$((i*5))s"; break 2; fi
+              echo "  t=$((i*5))s sockets=$(ss -tnp 2>/dev/null | grep -ci terminal64) alive=$(pgrep -cf terminal64)"
+              if journal_hit; then echo "journal shows login activity at t=$((i*5))s"; break; fi
               pgrep -f terminal64 >/dev/null || { echo "  terminal exited t=$((i*5))s"; break; }
             done
             import -window root "shots/phase${phase}.png" 2>/dev/null || true
