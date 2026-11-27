@@ -29,6 +29,7 @@ jobs:
       MT5_URL: https://download.mql5.com/cdn/web/metaquotes.software.corp/mt5/mt5setup.exe
       PYDIR: C:\Py312
       PYURL: https://www.python.org/ftp/python/3.12.8/python-3.12.8-amd64.exe
+      PYZIP: https://www.python.org/ftp/python/3.12.8/python-3.12.8-embed-amd64.zip
 
     steps:
       - uses: actions/checkout@v4
@@ -103,17 +104,20 @@ jobs:
           CFG="$WINEPREFIX/drive_c/Program Files/MetaTrader 5/config"
           mkdir -p "$CFG" && cp -f "$PWD/servers.dat" "$CFG/servers.dat" && echo "servers.dat -> $CFG"
 
-          if [ ! -f "$WINEPREFIX/drive_c/Py312/python.exe" ]; then
-            echo "== installing Windows Python =="
-            curl -4 -sL -o tools/python.exe "${PYURL}"
-            ls -la tools/python.exe
-            timeout 900 "$WINE" "$PWD/tools/python.exe" /quiet InstallAllUsers=0 PrependPath=1 Include_test=0 Include_launcher=0 "${PYDIR_PATH:-TargetDir=C:\Py312}" || echo "py installer exit=$?"
-            for i in $(seq 1 40); do
-              [ -f "$WINEPREFIX/drive_c/Py312/python.exe" ] && break
-              sleep 5
-            done
+          PYHOME="$WINEPREFIX/drive_c/Py312"
+          if [ ! -f "$PYHOME/python.exe" ]; then
+            # the MSI bootstrapper dies under Wine (exit 2); the embeddable zip is
+            # just file copying, then get-pip bootstraps pip
+            echo "== installing Windows Python (embeddable zip) =="
+            curl -4 -sL -o tools/py.zip "${PYZIP}"
+            mkdir -p "$PYHOME"
+            unzip -oq tools/py.zip -d "$PYHOME"
+            printf 'python312.zip\n.\nLib\\site-packages\nimport site\n' > "$PYHOME/python312._pth"
+            curl -4 -sL -o tools/get-pip.py "https://bootstrap.pypa.io/get-pip.py"
+            WINGETPIP="Z:$(printf '%s' "$PWD/tools/get-pip.py" | tr '/' '\\')"
+            "$WINE" 'C:\Py312\python.exe' "$WINGETPIP" --no-warn-script-location 2>&1 | tail -3
           fi
-          ls -la "$WINEPREFIX/drive_c/Py312/python.exe" 2>/dev/null || { echo "FATAL: python missing"; exit 1; }
+          ls -la "$PYHOME/python.exe" || { echo "FATAL: python missing"; exit 1; }
           "$WINE" 'C:\Py312\python.exe' -V
           echo "== pip install MetaTrader5 =="
           timeout 600 "$WINE" 'C:\Py312\python.exe' -m pip install --no-warn-script-location --disable-pip-version-check --no-cache-dir MetaTrader5 2>&1 | tail -5
