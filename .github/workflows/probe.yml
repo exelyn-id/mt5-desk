@@ -34,7 +34,7 @@ jobs:
           sudo dpkg --add-architecture i386 || true
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends \
-            xvfb x11-utils imagemagick cabextract libfreetype6 libgl1 libgnutls30 \
+            xvfb x11-utils xdotool imagemagick cabextract libfreetype6 libgl1 libgnutls30 \
             libx11-6 libxext6 libxrender1 libxi6 libxcursor1 libxrandr2 \
             libxcomposite1 libxfixes3 libxinerama1 || true
 
@@ -102,15 +102,32 @@ jobs:
           # two routes at once: the ini carries the password, the switches name the account
           "$WINE" "$TERMINAL" "/config:${WINCONFIG}" \
               "/login:${MT5_LOGIN}" "/server:${MT5_SERVER}" >/tmp/term.log 2>&1 &
-          sleep 75
           mkdir -p shots
-          import -window root shots/t1_75s.png 2>/dev/null || xwd -root -out shots/t1_75s.xwd 2>/dev/null
-          echo "== X windows at 75s =="
+
+          # Build 6333 throws a modal "Welcome to LiveUpdate" dialog that blocks the
+          # login completely. Nothing dismisses it for us, so press its button.
+          LJ="$WINEPREFIX/drive_c/Program Files/MetaTrader 5/logs"
+          for i in $(seq 1 20); do
+            sleep 5
+            for w in $(xdotool search --name "LiveUpdate" 2>/dev/null); do
+              echo "t=$((i*5))s dialog $w: $(xdotool getwindowname "$w" 2>/dev/null)"
+              xdotool windowactivate "$w" 2>/dev/null
+              xdotool key --window "$w" Return 2>/dev/null
+              sleep 1
+              xdotool key --window "$w" Escape 2>/dev/null
+            done
+            TL="$(ls "$LJ"/*.log 2>/dev/null | grep -v metaeditor | head -1)"
+            if [ -n "$TL" ] && grep -qsiE "login on|authorized|invalid account|no connection|access point" "$TL"; then
+              echo "login activity visible at t=$((i*5))s"; break
+            fi
+          done
+          import -window root shots/t1_after_dismiss.png 2>/dev/null || true
+          echo "== X windows now =="
           xwininfo -root -children 2>/dev/null | head -25
-          sleep 75
-          import -window root shots/t2_150s.png 2>/dev/null || xwd -root -out shots/t2_150s.xwd 2>/dev/null
-          echo "== X windows at 150s =="
-          xwininfo -root -children 2>/dev/null | head -25
+          sleep 45
+          import -window root shots/t2_final.png 2>/dev/null || true
+          echo "== X windows final =="
+          xwininfo -root -children 2>/dev/null | head -20
           echo "== terminal process =="
           pgrep -a -f terminal64 || echo "terminal64 NOT running"
           echo "== wine stderr tail =="
