@@ -1,0 +1,36 @@
+{
+ "stage": "armed",
+ "symbol": "USDJPYm",
+ "side": "BUY",
+ "bid": 159.542,
+ "ask": 159.552,
+ "atr_m15": 0.056714,
+ "cost_atr": 0.176,
+ "equity": 956.79,
+ "dc": {
+  "high": 159.579,
+  "low": 159.37
+ },
+ "rsi": 53.8,
+ "trigger": 159.586,
+ "sl": 159.501,
+ "tp": 159.773,
+ "stop_distance": 0.085,
+ "target_distance": 0.187,
+ "volume": 0.9,
+ "risk_usd_planned": 47.95,
+ "attempts": [
+  {
+   "filling": 2,
+   "retcode": 10009,
+   "comment": "ok"
+  }
+ ],
+ "result": {
+  "retcode": 10009,
+  "order": 5518458306,
+  "comment": "ok"
+ },
+ "expires_in_min": 150,
+ "meta_recorded": true
+}

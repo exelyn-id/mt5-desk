@@ -20,5 +20,16 @@
     "tp0": 26800.0,
     "source": "discretionary",
     "r_note": "reset after trim: structural stop below 26500 / H1 EMA20"
+  },
+  "5518458306": {
+    "symbol": "USDJPYm",
+    "side": "BUY",
+    "entry": 159.586,
+    "r_distance": 0.08500000000000796,
+    "opened_at": 1795785970.116458,
+    "sl0": 159.501,
+    "tp0": 159.773,
+    "source": "breakout_pending",
+    "pending_order": 5518458306
   }
 }
