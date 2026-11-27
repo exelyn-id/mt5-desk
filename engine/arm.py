@@ -1,0 +1,157 @@
+"""Arm a breakout: compute the level from fresh structure inside the runner.
+
+A fixed price in a dispatch payload is stale by the time the Wine terminal has
+finished booting (~6 minutes). So the decision here is expressed as a rule -
+"break the 20-bar extreme, stop 1.5 ATR behind, target RR times that" - and the
+numbers are computed against the bars the terminal is looking at right now.
+
+Env: SYMBOL, SIDE (BUY/SELL), RR (default 2.2), EXPIRY_MIN (default 180),
+     optional SL_ATR (default 1.5), optional RISK, optional MAX_COST_ATR (0.30).
+"""
+import json
+import os
+import sys
+import time
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+import MetaTrader5 as mt5
+import ta
+
+MAGIC = 20261127
+HERE = os.path.dirname(os.path.abspath(__file__))
+META = os.environ.get("META_PATH") or os.path.join(HERE, "..", "state", "positions.json")
+
+
+def _load(p):
+    try:
+        with open(p) as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def main():
+    sym = os.environ.get("SYMBOL", "").strip()
+    side = os.environ.get("SIDE", "BUY").strip().upper()
+    rr = float(os.environ.get("RR") or 2.2)
+    sl_atr = float(os.environ.get("SL_ATR") or 1.5)
+    exp_min = int(os.environ.get("EXPIRY_MIN") or 180)
+    risk = float(os.environ.get("RISK") or 0.05)
+    max_cost = float(os.environ.get("MAX_COST_ATR") or 0.30)
+    if not sym or side not in ("BUY", "SELL"):
+        return {"stage": "bad input", "symbol": sym, "side": side}
+
+    if not mt5.initialize():
+        return {"stage": "init failed", "last_error": mt5.last_error()}
+    mt5.symbol_select(sym, True)
+    time.sleep(0.6)
+    si, tk, acct = mt5.symbol_info(sym), mt5.symbol_info_tick(sym), mt5.account_info()
+    if not si or not tk or not acct:
+        return {"stage": "symbol unavailable", "symbol": sym}
+    rates = mt5.copy_rates_from_pos(sym, mt5.TIMEFRAME_M15, 0, 200)
+    if rates is None or len(rates) < 60:
+        return {"stage": "not enough bars", "symbol": sym}
+    bars = [{"open": r["open"], "high": r["high"], "low": r["low"], "close": r["close"]}
+            for r in rates]
+    v = ta.analyse(bars)
+    if not v or not v["atr"]:
+        return {"stage": "no atr", "symbol": sym}
+    atr = v["atr"]
+    px = (tk.bid + tk.ask) / 2
+    spread = tk.ask - tk.bid
+    cost = spread / atr
+    d = si.digits
+    out = {"stage": "pre", "symbol": sym, "side": side, "bid": tk.bid, "ask": tk.ask,
+           "atr_m15": round(atr, 6), "cost_atr": round(cost, 3), "equity": acct.equity,
+           "dc": {k: round(x, 6) for k, x in v["dc"].items()}, "rsi": round(v["rsi"], 1) if v["rsi"] else None}
+
+    if cost > max_cost:
+        out["stage"] = "too expensive: spread is %.2f ATR" % cost
+        return out
+    if si.trade_stops_level and (sl_atr * atr) < si.trade_stops_level * si.point:
+        out["stage"] = "stop distance below broker minimum"
+        return out
+
+    # the rule: require a fresh extreme, and if price is already beyond it,
+    # require a further 0.3 ATR of continuation rather than chasing the level
+    if side == "BUY":
+        base = max(v["dc"]["high"], px + 0.30 * atr)
+        trig = base + 0.12 * atr
+        sl = trig - sl_atr * atr
+        tp = trig + rr * (trig - sl)
+        otype = mt5.ORDER_TYPE_BUY_STOP
+    else:
+        base = min(v["dc"]["low"], px - 0.30 * atr)
+        trig = base - 0.12 * atr
+        sl = trig + sl_atr * atr
+        tp = trig - rr * (sl - trig)
+        otype = mt5.ORDER_TYPE_SELL_STOP
+    trig, sl, tp = round(trig, d), round(sl, d), round(tp, d)
+    out.update({"trigger": trig, "sl": sl, "tp": tp,
+                "stop_distance": round(abs(trig - sl), 6),
+                "target_distance": round(abs(tp - trig), 6)})
+
+    if side == "BUY" and not (sl < trig < tp):
+        out["stage"] = "computed levels are inconsistent"
+        return out
+    if side == "SELL" and not (tp < trig < sl):
+        out["stage"] = "computed levels are inconsistent"
+        return out
+    if side == "BUY" and trig <= tk.ask:
+        out["stage"] = "trigger would fire immediately"
+        return out
+    if side == "SELL" and trig >= tk.bid:
+        out["stage"] = "trigger would fire immediately"
+        return out
+
+    per_unit = si.trade_tick_value / si.trade_tick_size if si.trade_tick_size else None
+    if not per_unit:
+        out["stage"] = "cannot size"
+        return out
+    dist = abs(trig - sl)
+    step = si.volume_step or 0.01
+    vol = round((acct.equity * risk) / (dist * per_unit) / step) * step
+    vol = round(min(max(vol, si.volume_min), si.volume_max), 2)
+    out["volume"] = vol
+    out["risk_usd_planned"] = round(dist * per_unit * vol, 2)
+
+    req = {"action": mt5.TRADE_ACTION_PENDING, "symbol": sym, "volume": vol,
+           "type": otype, "price": trig, "sl": sl, "tp": tp, "deviation": 40,
+           "magic": MAGIC, "comment": "hermes-break",
+           "type_time": mt5.ORDER_TIME_SPECIFIED,
+           "expiration": int(time.time() + exp_min * 60)}
+    res, tries = None, []
+    for filling in (mt5.ORDER_FILLING_RETURN, mt5.ORDER_FILLING_IOC, mt5.ORDER_FILLING_FOK):
+        r = mt5.order_send(dict(req, type_filling=filling))
+        tries.append({"filling": filling, "retcode": getattr(r, "retcode", None),
+                      "comment": getattr(r, "comment", None)})
+        if r is not None and r.retcode == mt5.TRADE_RETCODE_DONE:
+            res = r
+            break
+    out["attempts"] = tries
+    if res is None:
+        out["stage"] = "pending rejected"
+        out["last_error"] = mt5.last_error()
+        return out
+    out["stage"] = "armed"
+    out["result"] = {"retcode": res.retcode, "order": res.order, "comment": res.comment}
+    out["expires_in_min"] = exp_min
+
+    meta = _load(META)
+    meta[str(res.order)] = {"symbol": sym, "side": side, "entry": trig, "r_distance": dist,
+                            "opened_at": time.time(), "sl0": sl, "tp0": tp,
+                            "source": "breakout_pending", "pending_order": res.order}
+    try:
+        os.makedirs(os.path.dirname(META) or ".", exist_ok=True)
+        with open(META, "w") as f:
+            json.dump(meta, f, indent=2)
+        out["meta_recorded"] = True
+    except Exception as e:
+        out["meta_recorded"] = str(e)
+    mt5.shutdown()
+    return out
+
+
+if __name__ == "__main__":
+    print(json.dumps(main(), indent=1, default=str))
