@@ -17,7 +17,7 @@ def bars(sym, tf, n):
     r = mt5.copy_rates_from_pos(sym, tf, 0, n)
     if r is None:
         return []
-    return [{"o": x["open"], "h": x["high"], "l": x["low"], "c": x["close"],
+    return [{"open": x["open"], "high": x["high"], "low": x["low"], "close": x["close"],
              "v": int(x["tick_volume"])} for x in r]
 
 
