@@ -6,6 +6,11 @@ name: MT5 engine
 
 on:
   workflow_dispatch:
+    inputs:
+      execute:
+        description: "Send real orders to the demo account"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -173,10 +178,11 @@ jobs:
             echo "  waiting t=$((i*5))s sockets=$(ss -tnp 2>/dev/null | grep -ci terminal64)"
           done
 
-          echo "== account probe via MetaTrader5 package =="
-          mkdir -p reports
-          WINSCRIPT="Z:$(printf '%s' "$PWD/engine/probe_env.py" | tr '/' '\\')"
-          timeout 180 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > reports/engine_probe.json 2>/tmp/probe_err.log
+          echo "== risk engine =="
+          mkdir -p reports state
+          WINSCRIPT="Z:$(printf '%s' "$PWD/engine/trader.py" | tr '/' '\\')"
+          EXECUTE="${{ inputs.execute == true && '1' || '0' }}" \
+            timeout 240 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > reports/engine_probe.json 2>/tmp/probe_err.log
           echo "probe exit=$?"
           head -40 reports/engine_probe.json
           echo "--- stderr ---"; tail -10 /tmp/probe_err.log
@@ -190,6 +196,6 @@ jobs:
           set +e
           git config user.name "mt5-engine-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add reports/ 2>/dev/null
+          git add reports/ state/ 2>/dev/null
           git commit -m "engine probe $(date -u +%FT%TZ)" || echo "nothing to commit"
           git push || echo "push failed"
