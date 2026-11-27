@@ -1,13 +1,1 @@
-{
-  "5517623490": {
-    "symbol": "USTECm",
-    "side": "BUY",
-    "entry": 26570.16,
-    "r_distance": 90.16,
-    "opened_at": 1795780303.9561932,
-    "sl0": 26480.0,
-    "tp0": 26800.0,
-    "source": "discretionary",
-    "r_note": "reset after trim: structural stop below 26500 / H1 EMA20"
-  }
-}
+{}
