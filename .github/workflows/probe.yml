@@ -44,10 +44,11 @@ jobs:
           mkdir -p tools
           cd tools
           B="https://github.com/GloriousEggroll/proton-ge-custom/releases/download/${GE_TAG}"
-          curl -4 -sL -o ge.tar.gz    "${B}/${GE_TAG}-x86_64.tar.gz"
-          curl -4 -sL -o ge.sha512sum "${B}/${GE_TAG}-x86_64.sha512sum"
-          sha512sum -c ge.sha512sum
-          tar -xzf ge.tar.gz
+          # keep the published filenames: sha512sum -c looks files up by the name inside the .sha512sum
+          curl -4 -sL -o "${GE_TAG}-x86_64.tar.gz"    "${B}/${GE_TAG}-x86_64.tar.gz"
+          curl -4 -sL -o "${GE_TAG}-x86_64.sha512sum" "${B}/${GE_TAG}-x86_64.sha512sum"
+          sha512sum -c "${GE_TAG}-x86_64.sha512sum"
+          tar -xzf "${GE_TAG}-x86_64.tar.gz"
           chmod +x "${GE_TAG}-x86_64"/files/bin/* || true
           curl -4 -sL -o mt5setup.exe "${MT5_URL}"
           ls -la mt5setup.exe
