@@ -1,16 +1,19 @@
 name: MT5 connectivity probe
 
-# Milestone 1: prove the whole chain works in GitHub's cloud.
-#   Wine -> MetaTrader 5 -> login to the broker -> read the terminal journal.
+# Milestone 1: Wine -> MetaTrader 5 -> login to the broker -> journal proof.
 #
-# Two things had to change from the first attempts:
-#  * GE-Proton is kept (it builds prefixes reliably; WineHQ's build died with
-#    "could not load kernel32.dll" here).
-#  * A single Xvfb with -ac is used for the whole step; separate xvfb-run
-#    invocations lost their auth cookie and wine could not talk to X.
-#  * If the broker publishes its own MT5 installer it is preferred, because the
-#    generic MetaQuotes build does not know the broker's trade servers and then
-#    never attempts a login at all.
+# Hard-won facts encoded below (each one cost a full run to learn):
+#  * GE-Proton builds prefixes reliably here; WineHQ's build died with
+#    "could not load kernel32.dll".
+#  * One Xvfb with -ac for the whole step: separate xvfb-run calls lose the
+#    auth cookie and wine then cannot talk to X.
+#  * A window manager is required or Wine gives MT5 dialogs 1px geometry.
+#  * First launch opens a modal "Welcome to LiveUpdate" that must be pressed
+#    away, and the terminal restarts itself afterwards.
+#  * Exness' own guide says to Cancel the first-run "Open an account" window
+#    before logging in.
+#  * A screenshot is not proof of a login. `ss -tnp` showing no connection is
+#    the proof of the opposite; vision models invent plausible charts.
 
 on:
   workflow_dispatch:
@@ -36,6 +39,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Cache wine build + MT5 install
+        uses: actions/cache@v4
+        with:
+          path: |
+            tools
+            wineprefix
+          key: mt5-${{ env.GE_TAG }}-cache-v1
+
       - name: System deps
         run: |
           sudo dpkg --add-architecture i386 || true
@@ -51,38 +62,21 @@ jobs:
           set -e
           mkdir -p tools
           cd tools
+          if [ -x "${GE_TAG}-x86_64/files/bin/wine" ] && [ -s mt5_setup.exe ]; then
+            echo "cache hit: wine + installer already present"
+            ls -la mt5_setup.exe
+            exit 0
+          fi
           B="https://github.com/GloriousEggroll/proton-ge-custom/releases/download/${GE_TAG}"
           curl -4 -sL -o "${GE_TAG}-x86_64.tar.gz"    "${B}/${GE_TAG}-x86_64.tar.gz"
           curl -4 -sL -o "${GE_TAG}-x86_64.sha512sum" "${B}/${GE_TAG}-x86_64.sha512sum"
           sha512sum -c "${GE_TAG}-x86_64.sha512sum"
           tar -xzf "${GE_TAG}-x86_64.tar.gz"
           chmod +x "${GE_TAG}-x86_64"/files/bin/* || true
+          curl -4 -sL -o mt5_setup.exe "${MT5_URL}"
+          du -sh . || true
 
-          # prefer the broker's own installer: it ships the trade-server list
-          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122 Safari/537.36"
-          echo "--- looking for a broker MT5 installer ---"
-          for u in \
-              "https://www.exness.com/trading-platforms/metatrader-5/" \
-              "https://www.exness.com/metatrader-5/" \
-              "https://www.exness.com/download/metatrader5/" ; do
-            code=$(curl -4 -sL -A "$UA" --max-time 60 -o page.html -w '%{http_code}' "$u" || echo ERR)
-            echo "  $u -> $code"
-            [ "$code" = "200" ] || continue
-            grep -oiE 'https?://[^"'"'"' ]+\.exe' page.html | sort -u | head -10
-          done
-          BROKER_EXE=$(grep -oiE 'https?://[^"'"'"' ]+\.exe' page.html 2>/dev/null | grep -i mt5 | sort -u | head -1)
-          if [ -n "$BROKER_EXE" ]; then
-            echo "using BROKER installer: $BROKER_EXE"
-            curl -4 -sL -A "$UA" --max-time 600 -o mt5_setup.exe "$BROKER_EXE" || true
-          fi
-          if [ ! -s mt5_setup.exe ]; then
-            echo "falling back to the generic MetaQuotes installer"
-            curl -4 -sL -o mt5_setup.exe "${MT5_URL}"
-          fi
-          ls -la mt5_setup.exe
-          file mt5_setup.exe
-
-      - name: Install and launch (single X server for the whole step)
+      - name: Install (if needed) and launch, with a live X server
         run: |
           set +e
           R="$PWD/tools/${GE_TAG}-x86_64"
@@ -96,17 +90,21 @@ jobs:
           sleep 3
           export DISPLAY=:99
           xdpyinfo >/dev/null 2>&1 && echo "X display OK" || echo "X display FAILED"
-          # window manager is required or Wine places MT5 windows at 1px geometry
+          # window manager is required or Wine gives MT5 dialogs 1px geometry
           openbox >/tmp/wm.log 2>&1 &
           sleep 2
 
-          echo "== prefix =="
-          "$WINE" cmd /c "echo prefix_ok && ver"
-          echo "== install =="
-          timeout 1200 "$WINE" "$PWD/tools/mt5_setup.exe" /auto || echo "installer exit=$?"
-          sleep 10
-          "$WS" -k 2>/dev/null; sleep 3
           TERMINAL=$(find "$WINEPREFIX/drive_c" -iname "terminal64.exe" | head -1)
+          if [ -z "$TERMINAL" ]; then
+            echo "== prefix =="; "$WINE" cmd /c "echo prefix_ok && ver"
+            echo "== install =="
+            timeout 1200 "$WINE" "$PWD/tools/mt5_setup.exe" /auto || echo "installer exit=$?"
+            sleep 10
+            "$WS" -k 2>/dev/null; sleep 3
+            TERMINAL=$(find "$WINEPREFIX/drive_c" -iname "terminal64.exe" | head -1)
+          else
+            echo "cache hit: MT5 already installed"
+          fi
           echo "TERMINAL=$TERMINAL"
           [ -z "$TERMINAL" ] && { echo "FATAL: no terminal64.exe"; exit 0; }
 
@@ -120,25 +118,33 @@ jobs:
             TL="$(ls "$LJ"/*.log 2>/dev/null | grep -v metaeditor | head -1)"
             [ -n "$TL" ] && grep -qsiE "login on|authorized|invalid account|no connection" "$TL"
           }
+          # tail -n +2 drops ss' header line, which would otherwise always match
+          connected() { ss -tn state established 2>/dev/null | tail -n +2 | grep -qvE "127\.0\.0\.1|\[::1\]"; }
+
           poke() {
-            # 1) the LiveUpdate modal blocks everything on first launch
             for w in $(xdotool search --name "LiveUpdate" 2>/dev/null); do
               echo "  dismiss LiveUpdate $w"; xdotool windowactivate --sync "$w" 2>/dev/null
-              xdotool key --window "$w" Return 2>/dev/null
+              xdotool key --clearmodifiers Return 2>/dev/null
             done
-            # 2) first-run wizard. Exness' own guide says: cancel "Open an account"
-            #    before you can log in. This is the window that parks the terminal.
             for w in $(xdotool search --name "Open an [Aa]ccount" 2>/dev/null) \
                      $(xdotool search --name "Open [Aa]ccount" 2>/dev/null); do
               echo "  cancel wizard $w: $(xdotool getwindowname "$w" 2>/dev/null)"
               xdotool windowactivate --sync "$w" 2>/dev/null
-              xdotool key --window "$w" Escape 2>/dev/null
+              xdotool key --clearmodifiers Escape 2>/dev/null
             done
-            # 3) the login dialog itself
             for w in $(xdotool search --name "Login" 2>/dev/null); do
-              echo "  login window $w [$(xdotool getwindowgeometry "$w" 2>/dev/null | tr '\n' ' ')]"
+              echo "  login dialog $w [$(xdotool getwindowgeometry "$w" 2>/dev/null | tr '\n' ' ')]"
+              # capture the dialog itself at native resolution so the button can be located
+              import -window "$w" "shots/logindlg_${w}.png" 2>/dev/null || true
               xdotool windowactivate --sync "$w" 2>/dev/null
-              xdotool key --window "$w" Return 2>/dev/null
+              # focus-independent route: keys go to the X input focus, not the window
+              xdotool key --clearmodifiers Return 2>/dev/null
+              sleep 1
+              xdotool key --clearmodifiers Tab 2>/dev/null
+              xdotool key --clearmodifiers Return 2>/dev/null
+              sleep 1
+              # and the mouse route, bottom-right where MT5 puts "Login"
+              xdotool mousemove --window "$w" 430 190 click 1 2>/dev/null
             done
           }
 
@@ -150,7 +156,7 @@ jobs:
             for i in $(seq 1 24); do
               sleep 5
               poke
-              if journal_hit; then echo "login activity at phase $phase t=$((i*5))s"; break 2; fi
+              if journal_hit; then echo "journal shows login activity at phase $phase t=$((i*5))s"; break 2; fi
               pgrep -f terminal64 >/dev/null || { echo "  terminal exited t=$((i*5))s"; break; }
             done
             import -window root "shots/phase${phase}.png" 2>/dev/null || true
@@ -160,12 +166,14 @@ jobs:
             ss -tnp 2>/dev/null | grep -i terminal | head -20
             echo "  == established external connections =="
             ss -tn state established 2>/dev/null | grep -vE "127\.0\.0\.1|::1|Local Address" | head -15
-            echo "  == MT5 MCP endpoint (build 6333 exposes one) =="
-            curl -s -i --max-time 5 http://127.0.0.1:22346/ 2>&1 | head -10
+            if connected; then echo "  >> TERMINAL HAS AN EXTERNAL CONNECTION"; fi
+            echo "  == MT5 MCP endpoint =="
+            curl -s -i --max-time 5 http://127.0.0.1:22346/ 2>&1 | head -6
             "$WS" -k 2>/dev/null; sleep 3
           done
 
-          echo "== freeType line =="; grep -i freetype /tmp/term.log | head -3
+          echo "== MCP token material on disk =="
+          find "$WINEPREFIX/drive_c/users" -ipath "*MetaQuotes*" -iname "*.json" -o -ipath "*MetaQuotes*" -iname "*mcp*" 2>/dev/null | head -10
           echo "== terminal journal =="
           python3 scripts/mt5log.py "$WINEPREFIX" 160
           ls -la shots/
