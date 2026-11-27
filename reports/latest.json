@@ -10,11 +10,15 @@
   "all_log_files": [
     {
       "path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs/20261127.log",
-      "size": 5432
+      "size": 9028
     },
     {
       "path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs/metaeditor.log",
       "size": 66628
+    },
+    {
+      "path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/MQL5/logs/20261127.log",
+      "size": 190
     }
   ],
   "terminal_log": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs/20261127.log",
@@ -51,7 +55,26 @@
     "NL\t0\t04:30:27.816\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1020-azure, 2 x AMD EPYC 7763 64-Core, AVX2, 6 / 7 Gb memory, 8 / 71 Gb disk, GMT+0",
     "OE\t0\t04:30:27.816\tTerminal\tC:\\Program Files\\MetaTrader 5",
     "NL\t0\t04:30:27.816\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
-    "IE\t0\t04:30:27.832\tMCP\tstarted on 127.0.0.1:22346"
+    "IE\t0\t04:30:27.832\tMCP\tstarted on 127.0.0.1:22346",
+    "QR\t0\t04:37:44.297\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "HM\t0\t04:37:44.472\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
+    "JG\t0\t04:37:44.472\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1020-azure, 2 x AMD EPYC 7763 64-Core, AVX2, 6 / 7 Gb memory, 8 / 71 Gb disk, GMT+0",
+    "CN\t0\t04:37:44.472\tTerminal\tC:\\Program Files\\MetaTrader 5",
+    "JE\t0\t04:37:44.472\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "IL\t0\t04:37:44.487\tMCP\tstarted on 127.0.0.1:22346",
+    "DK\t3\t04:37:55.410\tExperts\tautomated trading is disabled because the account has been changed",
+    "JO\t0\t04:39:57.612\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "HR\t0\t04:39:57.786\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
+    "IR\t0\t04:39:57.787\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1020-azure, 2 x AMD EPYC 7763 64-Core, AVX2, 6 / 7 Gb memory, 8 / 71 Gb disk, GMT+0",
+    "DS\t0\t04:39:57.787\tTerminal\tC:\\Program Files\\MetaTrader 5",
+    "QF\t0\t04:39:57.787\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "RO\t0\t04:39:57.802\tMCP\tstarted on 127.0.0.1:22346",
+    "ED\t0\t04:42:11.538\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "EK\t0\t04:42:11.716\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
+    "DM\t0\t04:42:11.717\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1020-azure, 2 x AMD EPYC 7763 64-Core, AVX2, 6 / 7 Gb memory, 8 / 71 Gb disk, GMT+0",
+    "ID\t0\t04:42:11.717\tTerminal\tC:\\Program Files\\MetaTrader 5",
+    "LO\t0\t04:42:11.717\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "QF\t0\t04:42:11.731\tMCP\tstarted on 127.0.0.1:22346"
   ],
   "hits": [
     "PL\t0\t04:26:08.038\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
@@ -66,8 +89,15 @@
     "DL\t0\t04:28:16.947\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
     "RG\t0\t04:28:17.133\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
     "DE\t0\t04:30:27.634\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
-    "NL\t0\t04:30:27.816\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini"
+    "NL\t0\t04:30:27.816\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "QR\t0\t04:37:44.297\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "JE\t0\t04:37:44.472\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "DK\t3\t04:37:55.410\tExperts\tautomated trading is disabled because the account has been changed",
+    "JO\t0\t04:39:57.612\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "QF\t0\t04:39:57.787\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "ED\t0\t04:42:11.538\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "LO\t0\t04:42:11.717\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini"
   ],
-  "utc": "2026-11-27T04:32:34.451388+00:00",
+  "utc": "2026-11-27T04:44:22.151529+00:00",
   "password_secret_present": true
 }
