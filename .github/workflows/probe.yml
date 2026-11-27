@@ -111,6 +111,9 @@ jobs:
           printf '[Common]\nLogin=%s\nPassword=%s\nServer=%s\nKeepPrivate=0\n\n[Experts]\nAllowLiveTrading=1\nEnabled=1\n\n[StartUp]\nSymbol=EURUSD\nPeriod=H1\n' \
             "${MT5_LOGIN:-414594378}" "${MT5_PASSWORD}" "${MT5_SERVER:-Exness-MT5Trial6}" > "$PWD/mt5login.ini"
           WINCONFIG="Z:$(printf '%s' "$PWD/mt5login.ini" | tr '/' '\\')"
+          # MT5 ignores the password from the ini; keep it in a file for xdotool
+          # (a file, not an argv, so it never shows up in `ps`)
+          printf '%s' "${MT5_PASSWORD}" > /tmp/mt5pw; chmod 600 /tmp/mt5pw
 
           mkdir -p shots
           LJ="$WINEPREFIX/drive_c/Program Files/MetaTrader 5/logs"
@@ -118,8 +121,8 @@ jobs:
             TL="$(ls "$LJ"/*.log 2>/dev/null | grep -v metaeditor | head -1)"
             [ -n "$TL" ] && grep -qsiE "login on|authorized|invalid account|no connection" "$TL"
           }
-          # tail -n +2 drops ss' header line, which would otherwise always match
-          connected() { ss -tn state established 2>/dev/null | tail -n +2 | grep -qvE "127\.0\.0\.1|\[::1\]"; }
+          # only terminal64's own sockets count; the runner has its own connections
+          connected() { ss -tnp 2>/dev/null | grep -i "terminal64" | grep -q "ESTAB"; }
 
           poke() {
             for w in $(xdotool search --name "LiveUpdate" 2>/dev/null); do
@@ -134,17 +137,21 @@ jobs:
             done
             for w in $(xdotool search --name "Login" 2>/dev/null); do
               echo "  login dialog $w [$(xdotool getwindowgeometry "$w" 2>/dev/null | tr '\n' ' ')]"
-              # capture the dialog itself at native resolution so the button can be located
+              # capture the dialog itself at native resolution so the layout is visible
               import -window "$w" "shots/logindlg_${w}.png" 2>/dev/null || true
               xdotool windowactivate --sync "$w" 2>/dev/null
-              # focus-independent route: keys go to the X input focus, not the window
-              xdotool key --clearmodifiers Return 2>/dev/null
               sleep 1
-              xdotool key --clearmodifiers Tab 2>/dev/null
-              xdotool key --clearmodifiers Return 2>/dev/null
+              # MT5 takes neither the ini Password nor /password:; type it like a human.
+              # field positions come from the captured 525x214 layout
+              xdotool mousemove --window "$w" 175 135 click 1 2>/dev/null
               sleep 1
-              # and the mouse route, bottom-right where MT5 puts "Login"
-              xdotool mousemove --window "$w" 430 190 click 1 2>/dev/null
+              xdotool key --clearmodifiers ctrl+a 2>/dev/null
+              xdotool type --delay 40 --file /tmp/mt5pw 2>/dev/null
+              sleep 1
+              xdotool key --clearmodifiers Return 2>/dev/null
+              sleep 2
+              # fallback: click the default OK button
+              xdotool mousemove --window "$w" 230 195 click 1 2>/dev/null
             done
           }
 
