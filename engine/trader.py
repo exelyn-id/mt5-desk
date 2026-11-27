@@ -20,6 +20,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import MetaTrader5 as mt5
 
 import exits
+import guard
 import ta
 
 RISK_PER_TRADE = float(os.environ.get("RISK_PER_TRADE", "0.05"))
@@ -29,7 +30,7 @@ MAGIC = 20261127
 MAX_SPREAD_POINTS = float(os.environ.get("MAX_SPREAD_POINTS", "60"))
 MAX_STRETCH = float(os.environ.get("MAX_STRETCH", "2.0"))
 MIN_SCORE = float(os.environ.get("MIN_SCORE", "0.35"))
-MAX_TRADES = int(os.environ.get("MAX_TRADES_PER_DAY", "3"))
+MAX_TRADES = int(os.environ.get("MAX_TRADES_PER_DAY", "0"))  # 0 = no cap, guard governs
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 STATE_PATH = os.environ.get("STATE_PATH") or os.path.join(ROOT, "state", "risk.json")
@@ -238,6 +239,9 @@ def main():
         equity = acct.equity
         out["account"]["equity"] = equity
 
+    dstats = guard.stats(mt5)
+    out["daily"] = dstats
+
     # daily drawdown is reported even during an exits-only pass
     dd = 1 - (equity / state["day_start_equity"]) if state["day_start_equity"] else 0
     out["day_drawdown"] = round(dd, 4)
@@ -256,9 +260,10 @@ def main():
         out["stage"] = "blocked: trading not allowed by terminal"
         return out
 
-    if state.get("trades_today", 0) >= MAX_TRADES:
-        out["stage"] = "blocked: daily trade limit reached"
-        out["blocked"] = {"trades_today": state.get("trades_today"), "limit": MAX_TRADES}
+    allowed, why, _ = guard.check(mt5)
+    if not allowed:
+        out["stage"] = "blocked: " + why
+        out["blocked"] = dstats
         return out
 
     open_syms = {p.get("symbol") for p in out["positions"]}
