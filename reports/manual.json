@@ -1,0 +1,54 @@
+{
+ "stage": "filled",
+ "symbol": "USTECm",
+ "side": "BUY",
+ "price": 26570.91,
+ "sl": 26545.0,
+ "tp": 26800.0,
+ "equity": 862.79,
+ "digits": 2,
+ "spread_points": 112,
+ "volume": 1.66,
+ "risk_usd_planned": 43.01,
+ "stop_distance": 25.91,
+ "request": {
+  "action": 1,
+  "symbol": "USTECm",
+  "volume": 1.66,
+  "type": 0,
+  "price": 26570.91,
+  "sl": 26545.0,
+  "tp": 26800.0,
+  "deviation": 40,
+  "magic": 20261127,
+  "comment": "hermes-disc",
+  "type_time": 0,
+  "type_filling": 1
+ },
+ "attempts": [
+  {
+   "filling": 1,
+   "retcode": 10009,
+   "comment": "ok"
+  }
+ ],
+ "result": {
+  "retcode": 10009,
+  "order": 5517623490,
+  "deal": 4772291531,
+  "price": 26570.16,
+  "volume": 1.6600000000000001,
+  "comment": "ok"
+ },
+ "meta_recorded": true,
+ "position": {
+  "ticket": 5517623490,
+  "type": 0,
+  "volume": 1.6600000000000001,
+  "price_open": 26570.16,
+  "sl": 26545.0,
+  "tp": 26800.0,
+  "price_current": 26569.54,
+  "profit": -1.03
+ }
+}

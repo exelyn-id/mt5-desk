@@ -1,1 +1,22 @@
-{}
+{
+  "5517623490": {
+    "symbol": "USTECm",
+    "side": "BUY",
+    "entry": 26570.16,
+    "r_distance": 25.909999999999854,
+    "opened_at": 1795780303.9561932,
+    "sl0": 26545.0,
+    "tp0": 26800.0,
+    "source": "discretionary"
+  },
+  "4772291531": {
+    "symbol": "USTECm",
+    "side": "BUY",
+    "entry": 26570.16,
+    "r_distance": 25.909999999999854,
+    "opened_at": 1795780303.9561932,
+    "sl0": 26545.0,
+    "tp0": 26800.0,
+    "source": "discretionary"
+  }
+}
