@@ -14,8 +14,12 @@ on:
       mode:
         description: "analyze = market read only, trade = risk engine"
         type: choice
-        options: [analyze, trade]
+        options: [analyze, detail, trade]
         default: trade
+      symbols:
+        description: "comma separated, used by detail mode"
+        type: string
+        default: "GBPUSDm,USTECm,XAGUSDm,EURUSDm,XAUUSDm"
   schedule:
     # London + New York sessions, six passes a day. GitHub's free minutes are
     # the binding constraint here, not the strategy: ~6 min per run.
@@ -192,6 +196,8 @@ jobs:
           SCRIPT=trader.py
           OUT=reports/engine_probe.json
           if [ "${{ inputs.mode }}" = "analyze" ]; then SCRIPT=analyze.py; OUT=reports/analysis.json; fi
+          if [ "${{ inputs.mode }}" = "detail" ]; then SCRIPT=detail.py; OUT=reports/detail.json; fi
+          export SYMBOLS="${{ inputs.symbols }}"
           WINSCRIPT="Z:$(printf '%s' "$PWD/engine/$SCRIPT" | tr '/' '\\')"
           EXECUTE="${{ (inputs.execute == true || github.event_name == 'schedule') && '1' || '0' }}" \
             timeout 300 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > "$OUT" 2>/tmp/probe_err.log
