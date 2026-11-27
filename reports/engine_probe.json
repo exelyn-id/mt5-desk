@@ -1,39 +1,4 @@
 {
-  "stage": "exits managed, entries skipped (EXITS_ONLY)",
-  "execute": true,
-  "decisions": [],
-  "account": {
-    "login": 414594378,
-    "equity": 851.65,
-    "balance": 865.3,
-    "currency": "USD",
-    "leverage": 2000,
-    "trade_allowed": true
-  },
-  "state": {
-    "day": "2026-11-27",
-    "day_start_equity": 906.58,
-    "trades_today": 1,
-    "day_baseline_source": "run_start"
-  },
-  "positions": [
-    "TradePosition(ticket=5519741155, time=1795794475, time_msc=1795794475825, time_update=1795794475, time_update_msc=1795794475825, type=1, magic=20261127, identifier=5519741155, reason=0, volume=0.39, price_open=1.09355, sl=1.09473, tp=1.09095, price_current=1.0939, swap=0.0, profit=-13.65, symbol='EURUSDm', comment='hermes-break', external_id='')"
-  ],
-  "orders": [],
-  "exit_actions": [],
-  "daily": {
-    "entries_today": 4,
-    "closed_today": 0,
-    "results_today": [],
-    "loss_streak": 0,
-    "wins": 0,
-    "losses": 0,
-    "net_today": 0,
-    "open_positions": 1,
-    "pending_orders": 0,
-    "last_entry_age_min": 77.1,
-    "server_offset_min": -0.0
-  },
-  "day_drawdown": 0.0606,
-  "exits_only": true
+  "stage": "exception",
+  "traceback": "Traceback (most recent call last):\n  File \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\engine\\trader.py\", line 356, in <module>\n    print(json.dumps(main(), indent=2, default=str))\n                     ^^^^^^\n  File \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\engine\\trader.py\", line 269, in main\n    open_syms = {p.get(\"symbol\") for p in out[\"positions\"]}\n                 ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n"
 }
