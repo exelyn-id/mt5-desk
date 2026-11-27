@@ -155,8 +155,16 @@ jobs:
               import -window "$w" "shots/logindlg_after_${w}.png" 2>/dev/null || true
               xdotool key --clearmodifiers Return 2>/dev/null
               sleep 2
+              xdotool key --window "$w" Return 2>/dev/null
+              sleep 1
               # OK button centre, scaled from the dialog layout
               xdotool mousemove --window "$w" 215 200 click 1 2>/dev/null
+              sleep 3
+              echo "  journal right after the OK attempt:"
+              TL2="$(ls "$LJ"/*.log 2>/dev/null | grep -v metaeditor | head -1)"
+              tail -5 "$TL2" 2>/dev/null | sed 's/^/    /'
+              # did the dialog close, or is it showing an error?
+              import -window "$w" "shots/logindlg_post_${w}.png" 2>/dev/null || echo "    (dialog window gone)"
             done
           }
 
