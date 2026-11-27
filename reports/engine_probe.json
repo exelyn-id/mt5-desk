@@ -1,0 +1,84 @@
+{
+  "stage": "ok",
+  "package": "imported",
+  "initialize": true,
+  "last_error": [
+    1,
+    "Success"
+  ],
+  "version": [
+    500,
+    6333,
+    "26 Nov 2026"
+  ],
+  "terminal": {
+    "community_account": false,
+    "community_connection": false,
+    "connected": true,
+    "dlls_allowed": false,
+    "trade_allowed": true,
+    "tradeapi_disabled": false,
+    "email_enabled": false,
+    "ftp_enabled": false,
+    "notifications_enabled": false,
+    "mqid": false,
+    "build": 6333,
+    "maxbars": 100000,
+    "codepage": 0,
+    "ping_last": 202466,
+    "community_balance": 0.0,
+    "retransmission": 0.0,
+    "company": "MetaQuotes Ltd.",
+    "name": "MetaTrader 5",
+    "language": "English",
+    "path": "C:\\Program Files\\MetaTrader 5",
+    "data_path": "C:\\Program Files\\MetaTrader 5",
+    "commondata_path": "C:\\users\\steamuser\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common"
+  },
+  "account": {
+    "login": 414594378,
+    "trade_mode": 0,
+    "leverage": 2000,
+    "limit_orders": 1024,
+    "margin_so_mode": 0,
+    "trade_allowed": true,
+    "trade_expert": true,
+    "margin_mode": 2,
+    "currency_digits": 2,
+    "fifo_close": false,
+    "balance": 906.58,
+    "credit": 0.0,
+    "profit": 0.0,
+    "equity": 906.58,
+    "margin": 0.0,
+    "margin_free": 906.58,
+    "margin_level": 0.0,
+    "margin_so_call": 60.0,
+    "margin_so_so": 0.0,
+    "margin_initial": 0.0,
+    "margin_maintenance": 0.0,
+    "assets": 0.0,
+    "liabilities": 0.0,
+    "commission_blocked": 0.0,
+    "name": "Exelyn Demo",
+    "server": "Exness-MT5Trial6",
+    "currency": "USD",
+    "company": "Exness Technologies Ltd"
+  },
+  "symbol_count": 358,
+  "probes": {
+    "EURUSD": {
+      "visible": false
+    },
+    "XAUUSD": {
+      "visible": false
+    },
+    "US100": {
+      "visible": false
+    },
+    "BTCUSD": {
+      "visible": false
+    }
+  },
+  "eurusd_m1_last3": null
+}
