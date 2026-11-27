@@ -1,0 +1,23 @@
+{
+  "stage": "no setup: nothing passed the multi-timeframe filter",
+  "execute": false,
+  "decisions": [],
+  "account": {
+    "login": 414594378,
+    "equity": 862.79,
+    "balance": 862.79,
+    "currency": "USD",
+    "leverage": 2000,
+    "trade_allowed": true
+  },
+  "state": {
+    "day": "2026-11-27",
+    "day_start_equity": 906.58,
+    "trades_today": 1,
+    "day_baseline_source": "run_start"
+  },
+  "positions": [],
+  "orders": [],
+  "exit_actions": [],
+  "day_drawdown": 0.0483
+}
