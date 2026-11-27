@@ -1,14 +1,74 @@
 {
-  "terminal_found": false,
-  "terminal_path": null,
+  "terminal_found": true,
+  "terminal_path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/terminal64.exe",
   "log_dirs": [
-    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/windows/logs"
+    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/windows/logs",
+    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs",
+    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/Tester/logs",
+    "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/MQL5/logs"
   ],
-  "all_log_files": [],
-  "terminal_log": null,
-  "journal_found": false,
-  "journal": [],
-  "hits": [],
-  "utc": "2026-11-27T03:33:12.364931+00:00",
+  "all_log_files": [
+    {
+      "path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs/20261127.log",
+      "size": 5608
+    },
+    {
+      "path": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs/metaeditor.log",
+      "size": 66624
+    }
+  ],
+  "terminal_log": "/home/runner/work/mt5-desk/mt5-desk/wineprefix/drive_c/Program Files/MetaTrader 5/logs/20261127.log",
+  "journal_found": true,
+  "journal": [
+    "HP\t0\t03:37:30.794\tTerminal\tshutdown with 0",
+    "RQ\t0\t03:37:49.928\tTerminal\tupdating C:\\Program Files\\MetaTrader 5\\MQL5 folder",
+    "CG\t0\t03:37:49.928\tTerminal\t453 files updated",
+    "RL\t0\t03:37:51.543\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "QS\t0\t03:37:51.827\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
+    "RK\t0\t03:37:51.827\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1020-azure, 2 x AMD EPYC 9V74 80-Core, AVX2, 6 / 7 Gb memory, 8 / 71 Gb disk, GMT+0",
+    "NL\t0\t03:37:51.827\tTerminal\tC:\\Program Files\\MetaTrader 5",
+    "GG\t0\t03:37:51.827\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "QN\t0\t03:37:51.994\tMCP\tstarted on 127.0.0.1:22346",
+    "NH\t0\t03:37:52.023\tCompiler\tfull recompilation has been started",
+    "KR\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 2: 10 gbit\" found",
+    "CG\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 1: 10 gbit\" found",
+    "CQ\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 2: 10 gbit\" found",
+    "DS\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 2: 10 gbit\" found",
+    "FF\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 1: 1 gbit\" found",
+    "JS\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 3: 10 gbit\" found",
+    "JI\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 1: 10 gbit\" found",
+    "ID\t0\t03:38:44.698\tCompiler\tfull recompilation has been finished:  131 file(s) compiled",
+    "IR\t0\t03:38:50.531\tLiveUpdate\tnew version build 6230 (IDE: 6230, Tester: 6230) is available",
+    "DS\t0\t03:38:54.236\tLiveUpdate\t'mt5onnx64' downloaded and updated (71373 kb)",
+    "PK\t0\t03:38:54.242\tLiveUpdate\tdownloaded successfully",
+    "NQ\t0\t03:39:57.266\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "PH\t0\t03:39:57.417\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
+    "OF\t0\t03:39:57.417\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1020-azure, 2 x AMD EPYC 9V74 80-Core, AVX2, 6 / 7 Gb memory, 8 / 71 Gb disk, GMT+0",
+    "KI\t0\t03:39:57.417\tTerminal\tC:\\Program Files\\MetaTrader 5",
+    "RP\t0\t03:39:57.417\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "DQ\t0\t03:39:57.430\tMCP\tstarted on 127.0.0.1:22346",
+    "DN\t0\t03:42:04.626\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "EQ\t0\t03:42:04.766\tTerminal\tMetaTrader 5 x64 build 6333 started for MetaQuotes Ltd.",
+    "FM\t0\t03:42:04.766\tTerminal\tWindows 10 build 19045 on Wine 11.0 Linux 7.0.0-1020-azure, 2 x AMD EPYC 9V74 80-Core, AVX2, 6 / 7 Gb memory, 8 / 71 Gb disk, GMT+0",
+    "JR\t0\t03:42:04.766\tTerminal\tC:\\Program Files\\MetaTrader 5",
+    "CI\t0\t03:42:04.766\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "MH\t0\t03:42:04.776\tMCP\tstarted on 127.0.0.1:22346"
+  ],
+  "hits": [
+    "RL\t0\t03:37:51.543\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "GG\t0\t03:37:51.827\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "KR\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 2: 10 gbit\" found",
+    "CG\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 1: 10 gbit\" found",
+    "CQ\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 2: 10 gbit\" found",
+    "DS\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud USA 2: 10 gbit\" found",
+    "FF\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud Asia 1: 1 gbit\" found",
+    "JS\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 3: 10 gbit\" found",
+    "JI\t0\t03:38:25.904\tTester\tMQL5 Cloud Server \"MQL5 Cloud Europe 1: 10 gbit\" found",
+    "NQ\t0\t03:39:57.266\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "RP\t0\t03:39:57.417\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini",
+    "DN\t0\t03:42:04.626\tStartup\tsuccessfully initialized from start config \"Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini\"",
+    "CI\t0\t03:42:04.766\tTerminal\tlaunched with Z:\\home\\runner\\work\\mt5-desk\\mt5-desk\\mt5login.ini"
+  ],
+  "utc": "2026-11-27T03:44:08.984157+00:00",
   "password_secret_present": true
 }
