@@ -3,20 +3,22 @@
     "symbol": "USTECm",
     "side": "BUY",
     "entry": 26570.16,
-    "r_distance": 25.909999999999854,
+    "r_distance": 90.16,
     "opened_at": 1795780303.9561932,
-    "sl0": 26545.0,
+    "sl0": 26480.0,
     "tp0": 26800.0,
-    "source": "discretionary"
+    "source": "discretionary",
+    "r_note": "reset after trim: structural stop below 26500 / H1 EMA20"
   },
   "4772291531": {
     "symbol": "USTECm",
     "side": "BUY",
     "entry": 26570.16,
-    "r_distance": 25.909999999999854,
+    "r_distance": 90.16,
     "opened_at": 1795780303.9561932,
-    "sl0": 26545.0,
+    "sl0": 26480.0,
     "tp0": 26800.0,
-    "source": "discretionary"
+    "source": "discretionary",
+    "r_note": "reset after trim: structural stop below 26500 / H1 EMA20"
   }
 }
