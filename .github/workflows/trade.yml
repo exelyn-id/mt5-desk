@@ -14,7 +14,7 @@ on:
       mode:
         description: "analyze = market read only, trade = risk engine"
         type: choice
-        options: [analyze, detail, manual, retune, scan, trade]
+        options: [analyze, detail, manual, picks, retune, scan, trade]
         default: trade
       symbols:
         description: "comma separated, used by detail mode"
@@ -224,6 +224,7 @@ jobs:
           if [ "${{ inputs.mode }}" = "manual" ]; then SCRIPT=manual.py; OUT=reports/manual.json; fi
           if [ "${{ inputs.mode }}" = "retune" ]; then SCRIPT=retune.py; OUT=reports/retune.json; fi
           if [ "${{ inputs.mode }}" = "scan" ]; then SCRIPT=scan.py; OUT=reports/scan.json; fi
+          if [ "${{ inputs.mode }}" = "picks" ]; then SCRIPT=picks.py; OUT=reports/picks.json; fi
           export SYMBOLS="${{ inputs.symbols }}"
           export SYMBOL="${{ inputs.symbol }}" SIDE="${{ inputs.side }}" SL="${{ inputs.sl }}" TP="${{ inputs.tp }}" VOLUME="${{ inputs.volume }}"
           export KEEP="${{ inputs.keep }}"
