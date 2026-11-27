@@ -1,1 +1,13 @@
-{}
+{
+  "5520761759": {
+    "symbol": "USDJPYm",
+    "side": "BUY",
+    "entry": 159.599,
+    "r_distance": 0.08299999999999841,
+    "opened_at": 1795799778.5798795,
+    "sl0": 159.516,
+    "tp0": 159.78,
+    "source": "breakout_pending",
+    "pending_order": 5520761759
+  }
+}
