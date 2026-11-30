@@ -31,5 +31,16 @@
     "tp0": 1.08709,
     "source": "breakout_pending",
     "pending_order": 5531763210
+  },
+  "5534305837": {
+    "symbol": "USDCHFm",
+    "side": "BUY",
+    "entry": 0.84324,
+    "r_distance": 0.0014999999999999458,
+    "opened_at": 1796058989.0618355,
+    "sl0": 0.84174,
+    "tp0": 0.84624,
+    "source": "breakout_pending",
+    "pending_order": 5534305837
   }
 }

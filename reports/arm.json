@@ -1,37 +1,37 @@
 {
  "stage": "armed",
- "symbol": "EURUSDm",
- "side": "SELL",
- "bid": 1.09007,
- "ask": 1.09015,
- "atr_m15": 0.000605,
- "cost_atr": 0.132,
- "equity": 863.16,
+ "symbol": "USDCHFm",
+ "side": "BUY",
+ "bid": 0.84183,
+ "ask": 0.84196,
+ "atr_m15": 0.000999,
+ "cost_atr": 0.13,
+ "equity": 990.52,
  "dc": {
-  "high": 1.09251,
-  "low": 1.08916
+  "high": 0.84312,
+  "low": 0.83878
  },
- "rsi": 48.8,
- "trigger": 1.08909,
- "sl": 1.08999,
- "tp": 1.08709,
- "stop_distance": 0.0009,
- "target_distance": 0.002,
+ "rsi": 61.2,
+ "trigger": 0.84324,
+ "sl": 0.84174,
+ "tp": 0.84624,
+ "stop_distance": 0.0015,
+ "target_distance": 0.003,
  "daily": {
-  "entries_today": 2,
+  "entries_today": 3,
   "closed_today": 0,
   "results_today": [],
   "loss_streak": 0,
   "wins": 0,
   "losses": 0,
   "net_today": 0,
-  "open_positions": 1,
+  "open_positions": 0,
   "pending_orders": 0,
-  "last_entry_age_min": 208.8,
-  "server_offset_min": -0.0
+  "last_entry_age_min": 217.4,
+  "server_offset_min": 0.0
  },
- "volume": 0.48,
- "risk_usd_planned": 43.2,
+ "volume": 0.28,
+ "risk_usd_planned": 49.88,
  "attempts": [
   {
    "filling": 2,
@@ -41,7 +41,7 @@
  ],
  "result": {
   "retcode": 10009,
-  "order": 5531763210,
+  "order": 5534305837,
   "comment": "ok"
  },
  "expires_in_min": 180,
