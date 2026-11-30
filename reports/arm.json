@@ -1,22 +1,22 @@
 {
  "stage": "armed",
- "symbol": "USDJPYm",
- "side": "BUY",
- "bid": 159.729,
- "ask": 159.739,
- "atr_m15": 0.069643,
- "cost_atr": 0.144,
+ "symbol": "AUDUSDm",
+ "side": "SELL",
+ "bid": 0.6623,
+ "ask": 0.66239,
+ "atr_m15": 0.000497,
+ "cost_atr": 0.181,
  "equity": 845.02,
  "dc": {
-  "high": 159.742,
-  "low": 159.367
+  "high": 0.66476,
+  "low": 0.66184
  },
- "rsi": 65.5,
- "trigger": 159.763,
- "sl": 159.659,
- "tp": 159.993,
- "stop_distance": 0.104,
- "target_distance": 0.23,
+ "rsi": 31.4,
+ "trigger": 0.66178,
+ "sl": 0.66253,
+ "tp": 0.66014,
+ "stop_distance": 0.00075,
+ "target_distance": 0.00164,
  "daily": {
   "entries_today": 0,
   "closed_today": 0,
@@ -26,12 +26,12 @@
   "losses": 0,
   "net_today": 0,
   "open_positions": 0,
-  "pending_orders": 0,
+  "pending_orders": 1,
   "last_entry_age_min": null,
   "server_offset_min": -0.0
  },
- "volume": 0.65,
- "risk_usd_planned": 42.32,
+ "volume": 0.56,
+ "risk_usd_planned": 42.0,
  "attempts": [
   {
    "filling": 2,
@@ -41,7 +41,7 @@
  ],
  "result": {
   "retcode": 10009,
-  "order": 5529240126,
+  "order": 5530063480,
   "comment": "ok"
  },
  "expires_in_min": 180,

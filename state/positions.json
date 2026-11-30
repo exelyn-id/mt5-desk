@@ -9,5 +9,16 @@
     "tp0": 159.993,
     "source": "breakout_pending",
     "pending_order": 5529240126
+  },
+  "5530063480": {
+    "symbol": "AUDUSDm",
+    "side": "SELL",
+    "entry": 0.66178,
+    "r_distance": 0.0007499999999999174,
+    "opened_at": 1796030007.7718701,
+    "sl0": 0.66253,
+    "tp0": 0.66014,
+    "source": "breakout_pending",
+    "pending_order": 5530063480
   }
 }
