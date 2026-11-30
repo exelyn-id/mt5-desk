@@ -1,22 +1,22 @@
 {
  "stage": "armed",
- "symbol": "USDCHFm",
- "side": "BUY",
- "bid": 0.84183,
- "ask": 0.84196,
- "atr_m15": 0.000999,
- "cost_atr": 0.13,
+ "symbol": "BTCUSDm",
+ "side": "SELL",
+ "bid": 58921.92,
+ "ask": 58928.32,
+ "atr_m15": 409.085714,
+ "cost_atr": 0.016,
  "equity": 990.52,
  "dc": {
-  "high": 0.84312,
-  "low": 0.83878
+  "high": 59844.62,
+  "low": 58380.37
  },
- "rsi": 61.2,
- "trigger": 0.84324,
- "sl": 0.84174,
- "tp": 0.84624,
- "stop_distance": 0.0015,
- "target_distance": 0.003,
+ "rsi": 46.8,
+ "trigger": 58331.28,
+ "sl": 58944.91,
+ "tp": 57104.02,
+ "stop_distance": 613.63,
+ "target_distance": 1227.26,
  "daily": {
   "entries_today": 3,
   "closed_today": 0,
@@ -26,12 +26,12 @@
   "losses": 0,
   "net_today": 0,
   "open_positions": 0,
-  "pending_orders": 0,
-  "last_entry_age_min": 217.4,
+  "pending_orders": 1,
+  "last_entry_age_min": 229.5,
   "server_offset_min": 0.0
  },
- "volume": 0.28,
- "risk_usd_planned": 49.88,
+ "volume": 0.08,
+ "risk_usd_planned": 49.09,
  "attempts": [
   {
    "filling": 2,
@@ -41,7 +41,7 @@
  ],
  "result": {
   "retcode": 10009,
-  "order": 5534305837,
+  "order": 5534352315,
   "comment": "ok"
  },
  "expires_in_min": 180,

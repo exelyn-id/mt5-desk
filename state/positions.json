@@ -42,5 +42,16 @@
     "tp0": 0.84624,
     "source": "breakout_pending",
     "pending_order": 5534305837
+  },
+  "5534352315": {
+    "symbol": "BTCUSDm",
+    "side": "SELL",
+    "entry": 58331.28,
+    "r_distance": 613.6300000000047,
+    "opened_at": 1796059713.5497153,
+    "sl0": 58944.91,
+    "tp0": 57104.02,
+    "source": "breakout_pending",
+    "pending_order": 5534352315
   }
 }
