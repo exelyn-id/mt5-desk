@@ -4,40 +4,19 @@
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 835.11,
-    "balance": 845.02,
+    "equity": 841.88,
+    "balance": 802.68,
     "currency": "USD",
     "leverage": 2000,
     "trade_allowed": true
   },
   "state": {
     "day": "2026-11-30",
-    "day_start_equity": 835.11,
+    "day_start_equity": 841.88,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
   "positions": [
-    {
-      "ticket": 5529240126,
-      "time": 1796032651,
-      "time_msc": 1796032651921,
-      "time_update": 1796032651,
-      "time_update_msc": 1796032651921,
-      "type": 0,
-      "magic": 20261127,
-      "identifier": 5529240126,
-      "reason": 3,
-      "volume": 0.65,
-      "price_open": 159.763,
-      "sl": 159.659,
-      "tp": 159.993,
-      "price_current": 159.696,
-      "swap": 0.0,
-      "profit": -27.27,
-      "symbol": "USDJPYm",
-      "comment": "hermes-break",
-      "external_id": ""
-    },
     {
       "ticket": 5530063480,
       "time": 1796031064,
@@ -52,9 +31,9 @@
       "price_open": 0.66178,
       "sl": 0.66253,
       "tp": 0.66014,
-      "price_current": 0.66147,
+      "price_current": 0.66108,
       "swap": 0.0,
-      "profit": 17.36,
+      "profit": 39.2,
       "symbol": "AUDUSDm",
       "comment": "hermes-break",
       "external_id": ""
@@ -70,10 +49,10 @@
     "wins": 0,
     "losses": 0,
     "net_today": 0,
-    "open_positions": 2,
+    "open_positions": 1,
     "pending_orders": 0,
-    "last_entry_age_min": 69.4,
-    "server_offset_min": -0.0
+    "last_entry_age_min": 189.1,
+    "server_offset_min": 0.0
   },
   "day_drawdown": 0.0,
   "exits_only": true
