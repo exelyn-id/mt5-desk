@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T13:42:40+00:00",
+ "fetched_at": "2026-11-30T13:43:23+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -78,9 +78,62 @@
   "total": 106
  },
  "feeds": {
-  "fxstreet": {
-   "url": "https://www.fxstreet.com/rss/news",
+  "dailyfx": {
+   "url": "https://www.dailyfx.com/feeds/all",
    "error": "HTTP Error 403: Forbidden"
+  },
+  "dj_markets": {
+   "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+   "items": [
+    {
+     "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
+     "link": "https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main",
+     "summary": "U.S. stocks were mostly lower, with the Nasdaq leading declines as makers of AI infrastructure suffered steep falls, many in the double digits. Nvidia was down 16%.",
+     "published": "Mon, 27 Jan 2025 14:26:00 -0500"
+    },
+    {
+     "title": "Comex Gold, Silver Settle Lower",
+     "link": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
+     "summary": "Gold settled 1.4% lower, down two of the past three sessions, and silver fell 2.5%, down three of the past four sessions.",
+     "published": "Mon, 27 Jan 2025 14:01:00 -0500"
+    },
+    {
+     "title": "DeepSeek Won't Sink U.S. AI Titans",
+     "link": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main",
+     "summary": "Panic fueling the selloff of Nvidia, Broadcom and other tech giants is overblown.",
+     "published": "Mon, 27 Jan 2025 13:12:00 -0500"
+    },
+    {
+     "title": "Financial Services Roundup: Market Talk",
+     "link": "https://www.wsj.com/articles/financial-services-roundup-market-talk-94f52cba?mod=rss_markets_main",
+     "summary": "Gain insight on Experian, SoFi Technologies and more in the latest Market Talks covering Financial Services.",
+     "published": "Mon, 27 Jan 2025 12:27:00 -0500"
+    },
+    {
+     "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+     "link": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main",
+     "summary": "Arabica coffee prices hit a record level, as traders digested the withdrawal of President Trump\u2019s threats to impose tariffs and economic sanctions on Colombia.",
+     "published": "Mon, 27 Jan 2025 12:20:00 -0500"
+    },
+    {
+     "title": "Swiss franc, Japanese yen Rise as DeepSeek News Boosts Safe Havens",
+     "link": "https://www.wsj.com/articles/safe-haven-currencies-strengthen-amid-fears-over-global-tariffs-9964e17a?mod=rss_markets_main",
+     "summary": "The Yen and Swiss Franc were stronger against the dollar as investors sought safe havens after Chinese start-up DeepSeek\u2019s new AI model hit U.S. tech stocks.",
+     "published": "Mon, 27 Jan 2025 09:55:00 -0500"
+    },
+    {
+     "title": "Natural Gas Falls on Shifting Weather Forecasts",
+     "link": "https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main",
+     "summary": "U.S. natural gas futures fell after weekend updates took some of the chill out of early February weather forecasts.",
+     "published": "Mon, 27 Jan 2025 09:05:00 -0500"
+    },
+    {
+     "title": "Building-Products Distributor QXO Launches Hostile Bid for Beacon",
+     "link": "https://www.wsj.com/articles/building-products-distributor-qxo-launching-hostile-bid-for-beacon-de024410?mod=rss_markets_main",
+     "summary": "QXO is taking its offer directly to shareholders after being rebuffed on several occasions.",
+     "published": "Mon, 27 Jan 2025 08:28:00 -0500"
+    }
+   ]
   },
   "forexlive": {
    "url": "https://www.forexlive.com/feed/news",
@@ -393,5 +446,5 @@
    ]
   }
  },
- "ok_feeds": 6
+ "ok_feeds": 7
 }
