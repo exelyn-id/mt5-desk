@@ -20,5 +20,16 @@
     "tp0": 0.66014,
     "source": "breakout_pending",
     "pending_order": 5530063480
+  },
+  "5531763210": {
+    "symbol": "EURUSDm",
+    "side": "SELL",
+    "entry": 1.08909,
+    "r_distance": 0.0009000000000001229,
+    "opened_at": 1796045184.7753942,
+    "sl0": 1.08999,
+    "tp0": 1.08709,
+    "source": "breakout_pending",
+    "pending_order": 5531763210
   }
 }
