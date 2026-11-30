@@ -4,7 +4,7 @@
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 841.88,
+    "equity": 846.92,
     "balance": 802.68,
     "currency": "USD",
     "leverage": 2000,
@@ -12,7 +12,7 @@
   },
   "state": {
     "day": "2026-11-30",
-    "day_start_equity": 841.88,
+    "day_start_equity": 846.36,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
@@ -31,16 +31,58 @@
       "price_open": 0.66178,
       "sl": 0.66253,
       "tp": 0.66014,
-      "price_current": 0.66108,
+      "price_current": 0.661,
       "swap": 0.0,
-      "profit": 39.2,
+      "profit": 43.68,
       "symbol": "AUDUSDm",
       "comment": "hermes-break",
       "external_id": ""
     }
   ],
   "orders": [],
-  "exit_actions": [],
+  "exit_actions": [
+    {
+      "ticket": "5530063480",
+      "symbol": "AUDUSDm",
+      "r": 1.04,
+      "sl": 0.66253,
+      "tp": 0.66014,
+      "profit": 43.68,
+      "action": "breakeven",
+      "new_sl": 0.66174,
+      "result": {
+        "retcode": 10009,
+        "deal": 0,
+        "order": 0,
+        "volume": 0.56,
+        "price": 0.66099,
+        "bid": 0.6609,
+        "ask": 0.6609900000000001,
+        "comment": "ok",
+        "request_id": 3923089309,
+        "retcode_external": 0,
+        "request": [
+          6,
+          20261127,
+          0,
+          "AUDUSDm",
+          0.0,
+          0.0,
+          0.0,
+          0.66174,
+          0.66014,
+          0,
+          0,
+          0,
+          0,
+          0,
+          "hermes-be",
+          5530063480,
+          0
+        ]
+      }
+    }
+  ],
   "daily": {
     "entries_today": 2,
     "closed_today": 0,
@@ -51,9 +93,9 @@
     "net_today": 0,
     "open_positions": 1,
     "pending_orders": 0,
-    "last_entry_age_min": 189.1,
+    "last_entry_age_min": 203.1,
     "server_offset_min": 0.0
   },
-  "day_drawdown": 0.0,
+  "day_drawdown": -0.0007,
   "exits_only": true
 }
