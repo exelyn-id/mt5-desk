@@ -1,0 +1,51 @@
+name: MT5 news
+
+# Runs outside the Wine job on purpose: the agent cannot fetch pages itself
+# (egress allowlist), and news should not wait six minutes for a terminal boot.
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "optional: extract one page instead of the feeds"
+        type: string
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - "scripts/news.py"
+      - ".github/workflows/news.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mt5-news
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch feeds
+        env:
+          URL: ${{ inputs.url }}
+        run: |
+          set +e
+          mkdir -p reports
+          python3 scripts/news.py > /tmp/news.json
+          echo "script exit=$? bytes=$(wc -c < /tmp/news.json)"
+          cp /tmp/news.json reports/news.json
+          python3 -c "import json;d=json.load(open('reports/news.json'));print('fetched_at',d.get('fetched_at'));print('page' if 'page' in d else 'feeds', d.get('ok_feeds',''));[print('  ',k,len(v.get('items') or []),v.get('error','')) for k,v in (d.get('feeds') or {}).items()];cal=d.get('calendar') or {};print('high-impact upcoming:',len(cal.get('upcoming_high_impact') or []),cal.get('error',''))"
+
+      - name: Commit
+        if: always()
+        run: |
+          set +e
+          git config user.name "mt5-engine-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add reports/news.json
+          git commit -m "news $(date -u +%FT%TZ)" || echo "nothing to commit"
+          git push || echo "push failed"
