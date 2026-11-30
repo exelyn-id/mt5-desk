@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T15:01:30+00:00",
+ "fetched_at": "2026-11-30T17:02:16+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -139,6 +139,12 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "Dallas Fed November manufacturing index 6.8 vs 13.4 prior",
+     "published": "Mon, 30 Nov 2026 15:40:25 GMT",
+     "link": "https://investinglive.com/news/dallas-fed-november-manufacturing-index-6-8-vs-13-4-prior/",
+     "summary": "Production index 4.4 vs 15.4 prior New orders -1.0 vs 9.3 prior Shipments 11.7 vs 8.7 prior Capacity utilization 7.7 vs 13.7 prior Company outlook 3.3 vs 16.1 prior Outlook uncertainty 17.4 vs 7.4 prior Employment 11.6 vs 11.6 prior Hours worked 15.2 vs 10.1 prior Prices paid (raw materials) 41.7 vs 55.7 prior Prices r"
+    },
+    {
      "title": "Canada Q3 annualized GDP 2.2% vs 1.5% expected",
      "published": "Mon, 30 Nov 2026 13:30:09 GMT",
      "link": "https://investinglive.com/news/canada-q3-gdp-2-2-vs-1-5-expected/",
@@ -179,12 +185,6 @@
      "published": "Mon, 30 Nov 2026 07:31:19 GMT",
      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-96/",
      "summary": "EUROPEAN SESSION In the European session, the main highlight is the German inflation data which is expected to ease due to the significant selloff in energy prices during November. The data won't change anything for the ECB, though, as the central bank will still deliver a 25 bps rate hike in December and has already c"
-    },
-    {
-     "title": "German retail sales rebound in October but fall short of expectations",
-     "published": "Mon, 30 Nov 2026 07:00:15 GMT",
-     "link": "https://investinglive.com/news/german-retail-sales-rebound-in-october-but-fall-short-of-expectations/",
-     "summary": "Germany October retail sales +0.5% vs +1.5% m/m expected Prior -2.0%; revised to -1.8% Germany October retail sales -2.1% vs -1.5% y/y expected Prior -2.3%; revised to -2.0% German retail sales may have bounced back in October but still missed on estimates, falling short of the expected 1.5% monthly rebound anticipated"
     }
    ]
   },
@@ -192,50 +192,68 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Cms Energy stock hits 52-week low at 18.11 USD",
-     "published": "2026-11-30 14:52:08",
-     "link": "https://www.investing.com/news/company-news/cms-energy-stock-hits-52week-low-at-1811-usd-93CH-5056290"
+     "title": "Earnings call transcript: Atlas Engineered Products misses Q3 2026 estimates",
+     "published": "2026-11-30 16:54:00",
+     "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-atlas-engineered-products-misses-q3-2026-estimates-93CH-5056438"
     },
     {
-     "title": "Abivax stock rating reiterated by BTIG amid valuation concerns",
-     "published": "2026-11-30 14:51:06",
-     "link": "https://www.investing.com/news/analyst-ratings/abivax-stock-rating-reiterated-by-btig-amid-valuation-concerns-93CH-5056288"
+     "title": "C.H. Robinson Worldwide files updated financials related to pending RXO merger",
+     "published": "2026-11-30 16:52:53",
+     "link": "https://www.investing.com/news/sec-filings/ch-robinson-worldwide-files-updated-financials-related-to-pending-rxo-merger-93CH-5056437"
     },
     {
-     "title": "Costco stock price target raised to $1,275 by BTIG on growth outlook",
-     "published": "2026-11-30 14:51:03",
-     "link": "https://www.investing.com/news/analyst-ratings/costco-stock-price-target-raised-to-1275-by-btig-on-growth-outlook-93CH-5056287"
+     "title": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
+     "published": "2026-11-30 16:49:04",
+     "link": "https://www.investing.com/news/stock-market-news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-5056432"
     },
     {
-     "title": "Why is Micron Technology stock surging today?",
-     "published": "2026-11-30 14:49:31",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-surging-today-93CH-5056284"
+     "title": "Stocks set to end rough November on a high note",
+     "published": "2026-11-30 16:37:07",
+     "link": "https://www.investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790"
     },
     {
-     "title": "Why is CoreWeave stock surging today?",
-     "published": "2026-11-30 14:49:21",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-surging-today-93CH-5056283"
+     "title": "Targa strikes $13.3 billion deal for Kinetik, boosting Permian gas processing",
+     "published": "2026-11-30 16:36:52",
+     "link": "https://www.investing.com/news/stock-market-news/targa-to-buy-kinetik-in-133-billion-deal-to-expand-permian-gas-footprint-5055440"
     },
     {
-     "title": "FX options set to expire at New York cut on Nov. 30",
-     "published": "2026-11-30 14:48:43",
-     "link": "https://www.investing.com/news/forex-news/fx-options-set-to-expire-at-new-york-cut-on-nov-30-93CH-5056282"
+     "title": "Poland stocks higher at close of trade; WIG30 up 0.51%",
+     "published": "2026-11-30 16:35:04",
+     "link": "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-051-5056425"
     },
     {
-     "title": "Sweden\u2019s PM stays in power, relying again on far right",
-     "published": "2026-11-30 14:48:40",
-     "link": "https://www.investing.com/news/economy-news/swedish-parliament-expected-to-approve-centrerights-kristersson-as-new-prime-minister-5055408"
+     "title": "VinFast to buy Mexico auto plant from Mercedes, Nissan for $370M",
+     "published": "2026-11-30 16:32:35",
+     "link": "https://www.investing.com/news/company-news/vinfast-to-buy-mexico-auto-plant-from-mercedes-nissan-for-370m-93CH-5056424"
     },
     {
-     "title": "Why is Anthropic stock surging today?",
-     "published": "2026-11-30 14:46:37",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-surging-today-93CH-5056281"
+     "title": "Oil gains but heads for first monthly loss since June on Middle East exports",
+     "published": "2026-11-30 16:30:45",
+     "link": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808"
     }
    ]
   },
   "cnbc": {
    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
    "items": [
+    {
+     "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+     "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+     "summary": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
+     "published": "Mon, 30 Nov 2026 16:01:13 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+     "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+     "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+     "published": "Mon, 30 Nov 2026 16:50:21 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+     "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+     "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+     "published": "Mon, 30 Nov 2026 15:32:44 GMT"
+    },
     {
      "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
      "title": "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
@@ -246,7 +264,7 @@
      "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
      "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
      "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial\u2019s WLFI token tumbled more than 50%.",
-     "published": "Mon, 30 Nov 2026 13:10:12 GMT"
+     "published": "Mon, 30 Nov 2026 15:26:52 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
@@ -265,24 +283,6 @@
      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
      "summary": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
      "published": "Mon, 30 Nov 2026 08:01:01 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-     "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-     "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
-     "published": "Mon, 30 Nov 2026 15:00:21 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-     "title": "S\u00e1nchez's defeat puts Spain on course for a rightward shift \u2014 and a reset with Trump",
-     "summary": "Spain\u2019s election toppled S\u00e1nchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
-     "published": "Mon, 30 Nov 2026 12:22:25 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/11/30/medicare-open-enrollment-2027-health-plans.html",
-     "title": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
-     "summary": "Medicare open enrollment, which lasts through Dec. 7, allows beneficiaries to shop for new coverage for 2027.",
-     "published": "Mon, 30 Nov 2026 13:15:01 GMT"
     }
    ]
   },
@@ -290,16 +290,16 @@
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "items": [
     {
-     "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-     "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 30 Nov 2026 12:22:00 GMT"
-    },
-    {
      "title": "Should I fix my energy bill? Four things to consider as prices soar",
      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
      "published": "Mon, 30 Nov 2026 10:13:20 GMT"
+    },
+    {
+     "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+     "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 15:11:54 GMT"
     },
     {
      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
@@ -308,16 +308,16 @@
      "published": "Mon, 30 Nov 2026 10:17:10 GMT"
     },
     {
-     "title": "Graduates from poor backgrounds earn \u00a36,000 a year less over their careers, think tank says",
-     "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-     "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 30 Nov 2026 00:02:13 GMT"
-    },
-    {
      "title": "Are you paying too much tax? Here's how to check",
      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
      "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
      "published": "Mon, 30 Nov 2026 09:33:20 GMT"
+    },
+    {
+     "title": "Graduates from poor backgrounds earn \u00a36,000 a year less over their careers, think tank says",
+     "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+     "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 00:02:13 GMT"
     },
     {
      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
@@ -326,22 +326,28 @@
      "published": "Fri, 27 Nov 2026 00:02:19 GMT"
     },
     {
+     "title": "Flights resume at Edinburgh Airport after EasyJet plane incident",
+     "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+     "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 15:40:24 GMT"
+    },
+    {
      "title": "Some Scots in higher council tax bands to get \u00a3100 energy payment",
      "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
      "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 30 Nov 2026 11:56:56 GMT"
-    },
-    {
-     "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-     "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
-     "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 30 Nov 2026 06:07:45 GMT"
+     "published": "Mon, 30 Nov 2026 16:04:08 GMT"
     }
    ]
   },
   "cointelegraph": {
    "url": "https://cointelegraph.com/rss",
    "items": [
+    {
+     "title": "Here\u2019s what happened in crypto today",
+     "published": "Mon, 30 Nov 2026 16:39:33 +0000",
+     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
     {
      "title": "Core Scientific secures $1.125B loan for AI data center expansion",
      "published": "Mon, 30 Nov 2026 14:04:50 +0000",
@@ -362,7 +368,7 @@
     },
     {
      "title": "WLFI crash puts World Liberty\u2019s Dolomite borrowing under scrutiny",
-     "published": "Mon, 30 Nov 2026 14:50:10 +0000",
+     "published": "Mon, 30 Nov 2026 15:15:10 +0000",
      "link": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
@@ -383,18 +389,48 @@
      "published": "Mon, 30 Nov 2026 10:06:19 +0000",
      "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
-    },
-    {
-     "title": "Bitcoin ETFs near $6B in outflows before November\u2019s final session",
-     "published": "Mon, 30 Nov 2026 09:16:07 +0000",
-     "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
     }
    ]
   },
   "marketwatch": {
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
+    {
+     "title": "This is how the AI boom could end badly",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 16:44:00 GMT"
+    },
+    {
+     "title": "My husband maintains his dad\u2019s house while his sister lives there rent-free. Can we evict her when their father dies?",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 16:30:00 GMT"
+    },
+    {
+     "title": "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 16:02:00 GMT"
+    },
+    {
+     "title": "Chip stocks could be \u2018stuck in limbo for a while.\u2019 Here\u2019s why.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 15:48:00 GMT"
+    },
+    {
+     "title": "Before buying cheap tech stocks, consider this warning sign",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 15:39:00 GMT"
+    },
+    {
+     "title": "Dads are using paternity leave to save their families thousands of dollars \u2014 but it\u2019s still a \u2018boss lottery\u2019",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 15:10:00 GMT"
+    },
     {
      "title": "This biotech\u2019s stock rocketed 69% after lung-cancer drug outperforms Merck\u2019s Keytruda",
      "summary": "",
@@ -406,42 +442,6 @@
      "summary": "",
      "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
      "published": "Mon, 30 Nov 2026 14:49:00 GMT"
-    },
-    {
-     "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 12:26:00 GMT"
-    },
-    {
-     "title": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 12:09:00 GMT"
-    },
-    {
-     "title": "The next phase of the bull market is about to begin. Here\u2019s what to buy, according to Morgan Stanley\u2019s Mike Wilson.",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 11:51:00 GMT"
-    },
-    {
-     "title": "My husband, 60, maintains his dad\u2019s house. His sister lives there for free. Can we evict her when their father dies?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 10:15:00 GMT"
-    },
-    {
-     "title": "Miley Cyrus got married in Frank Sinatra\u2019s former Palm Springs home, and it\u2019s a vacation rental",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/miley-cyrus-got-married-in-frank-sinatras-former-palm-springs-home-and-its-a-vacation-rental-6874b413?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 10:02:00 GMT"
-    },
-    {
-     "title": "Steven Spielberg sells palatial L.A. ranch for $22.3 million\u2014that\u2019s $8 million below asking price",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 10:01:00 GMT"
     }
    ]
   }
