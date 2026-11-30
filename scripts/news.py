@@ -21,7 +21,8 @@ UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/122.0 Safari/537.36")
 
 FEEDS = [
-    ("fxstreet", "https://www.fxstreet.com/rss/news"),
+    ("dailyfx", "https://www.dailyfx.com/feeds/all"),
+    ("dj_markets", "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"),
     ("forexlive", "https://www.forexlive.com/feed/news"),
     ("investing", "https://www.investing.com/rss/news.rss"),
     ("cnbc", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),
