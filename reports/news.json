@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T13:44:46+00:00",
+ "fetched_at": "2026-11-30T15:01:30+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -139,6 +139,12 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "Canada Q3 annualized GDP 2.2% vs 1.5% expected",
+     "published": "Mon, 30 Nov 2026 13:30:09 GMT",
+     "link": "https://investinglive.com/news/canada-q3-gdp-2-2-vs-1-5-expected/",
+     "summary": "Prior was +3.3% (revised to 4.1%) GDP q/q +0.5% vs +0.8% prior (revised to +1.0%) Sept GDP m/m -0.3% vs -0.1% expected Prior m/m 0.0% Oct flash estimate +0.2% Household saving rate 3.0% vs 3.5% prior GDP deflator -0.1% q/q The headline beats estimates, but the monthly numbers are weaker. September fell 0.3%, the bigges"
+    },
+    {
      "title": "investingLive European session wrap: Dollar stands firm as markets eye the November close",
      "published": "Mon, 30 Nov 2026 12:46:21 GMT",
      "link": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-stands-firm-as-markets-eye-the-november-close/",
@@ -148,7 +154,7 @@
      "title": "Germany November preliminary CPI +2.6% vs +2.7% y/y expected",
      "published": "Mon, 30 Nov 2026 13:00:08 GMT",
      "link": "https://investinglive.com/news/germany-november-preliminary-cpi-2-6-vs-2-7-y-y-expected/",
-     "summary": "Prior +2.8% HICP +2.7% vs +2.7% y/y expected Prior +2.8% Core CPI Y/Y +xx% vs +2.1% prior more to come This article was written by Giuseppe Dellamotta at investinglive.com."
+     "summary": "Prior +2.8% HICP +2.7% vs +2.7% y/y expected Prior +2.8% Core CPI Y/Y +2.2% vs +2.1% prior This just confirms what we've already seen with the state readings earlier in the session and that is headline inflation moderating further. Base effects are part of the reason here but there's also the re-implementation of speci"
     },
     {
      "title": "Cyber Monday trading deals 2026: TradingView, Bookmap, Finviz and prop firms",
@@ -179,12 +185,6 @@
      "published": "Mon, 30 Nov 2026 07:00:15 GMT",
      "link": "https://investinglive.com/news/german-retail-sales-rebound-in-october-but-fall-short-of-expectations/",
      "summary": "Germany October retail sales +0.5% vs +1.5% m/m expected Prior -2.0%; revised to -1.8% Germany October retail sales -2.1% vs -1.5% y/y expected Prior -2.3%; revised to -2.0% German retail sales may have bounced back in October but still missed on estimates, falling short of the expected 1.5% monthly rebound anticipated"
-    },
-    {
-     "title": "Germany's inflation woes deepen as import prices jump 12.2% in October",
-     "published": "Mon, 30 Nov 2026 07:00:26 GMT",
-     "link": "https://investinglive.com/news/germany-s-inflation-woes-deepen-as-import-prices-jump-12-2-in-october/",
-     "summary": "Germany October import prices +1.8% vs +1.1% m/m expected Prior +2.1% Germany October import prices +12.2% vs +11.7% y/y expected Prior +10.4% German import prices continue to push up in October, with the annual estimate now topping 12% compared to the same month last year. This marks the strongest year-on-year increas"
     }
    ]
   },
@@ -192,44 +192,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Cyber Monday online spend set to hit over $15 billion, Adobe Analytics forecasts",
-     "published": "2026-11-30 13:18:42",
-     "link": "https://www.investing.com/news/economic-indicators/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts-5056019"
+     "title": "Cms Energy stock hits 52-week low at 18.11 USD",
+     "published": "2026-11-30 14:52:08",
+     "link": "https://www.investing.com/news/company-news/cms-energy-stock-hits-52week-low-at-1811-usd-93CH-5056290"
     },
     {
-     "title": "FTSE 100 today: Stocks edge up as miners lead, eye slim November gain",
-     "published": "2026-11-30 13:18:09",
-     "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-on-global-rally-miners-lead-gains-5055108"
+     "title": "Abivax stock rating reiterated by BTIG amid valuation concerns",
+     "published": "2026-11-30 14:51:06",
+     "link": "https://www.investing.com/news/analyst-ratings/abivax-stock-rating-reiterated-by-btig-amid-valuation-concerns-93CH-5056288"
     },
     {
-     "title": "Earnings call transcript: Chagee posts strong Q3 2026 growth as stock rises premarket",
-     "published": "2026-11-30 13:14:23",
-     "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-chagee-posts-strong-q3-2026-growth-as-stock-rises-premarket-93CH-5056011"
+     "title": "Costco stock price target raised to $1,275 by BTIG on growth outlook",
+     "published": "2026-11-30 14:51:03",
+     "link": "https://www.investing.com/news/analyst-ratings/costco-stock-price-target-raised-to-1275-by-btig-on-growth-outlook-93CH-5056287"
     },
     {
-     "title": "German inflation slows slightly in November",
-     "published": "2026-11-30 13:13:30",
-     "link": "https://www.investing.com/news/economy-news/german-inflation-slows-slightly-in-november-5056008"
+     "title": "Why is Micron Technology stock surging today?",
+     "published": "2026-11-30 14:49:31",
+     "link": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-surging-today-93CH-5056284"
+    },
+    {
+     "title": "Why is CoreWeave stock surging today?",
+     "published": "2026-11-30 14:49:21",
+     "link": "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-surging-today-93CH-5056283"
+    },
+    {
+     "title": "FX options set to expire at New York cut on Nov. 30",
+     "published": "2026-11-30 14:48:43",
+     "link": "https://www.investing.com/news/forex-news/fx-options-set-to-expire-at-new-york-cut-on-nov-30-93CH-5056282"
     },
     {
      "title": "Sweden\u2019s PM stays in power, relying again on far right",
-     "published": "2026-11-30 13:13:14",
+     "published": "2026-11-30 14:48:40",
      "link": "https://www.investing.com/news/economy-news/swedish-parliament-expected-to-approve-centrerights-kristersson-as-new-prime-minister-5055408"
     },
     {
-     "title": "Spain\u2019s conservatives win election as far right\u2019s rise reverberates in Europe",
-     "published": "2026-11-30 13:12:44",
-     "link": "https://www.investing.com/news/economy-news/spains-conservatives-win-election-as-farright-surge-reverberates-across-europe-5055252"
-    },
-    {
-     "title": "MARA completes Long Ridge Energy acquisition, boosts power capacity",
-     "published": "2026-11-30 13:12:40",
-     "link": "https://www.investing.com/news/company-news/mara-completes-long-ridge-energy-acquisition-boosts-power-capacity-93CH-5055994"
-    },
-    {
-     "title": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
-     "published": "2026-11-30 13:06:42",
-     "link": "https://www.investing.com/news/stock-market-news/chip-startup-nuvacore-raises-more-than-200-million-at-22-billion-valuation-to-build-new-cpu-5055980"
+     "title": "Why is Anthropic stock surging today?",
+     "published": "2026-11-30 14:46:37",
+     "link": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-surging-today-93CH-5056281"
     }
    ]
   },
@@ -258,7 +258,7 @@
      "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
      "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-     "published": "Mon, 30 Nov 2026 12:36:13 GMT"
+     "published": "Mon, 30 Nov 2026 14:40:45 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
@@ -270,7 +270,7 @@
      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
      "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
-     "published": "Mon, 30 Nov 2026 10:30:01 GMT"
+     "published": "Mon, 30 Nov 2026 15:00:21 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
@@ -343,6 +343,12 @@
    "url": "https://cointelegraph.com/rss",
    "items": [
     {
+     "title": "Core Scientific secures $1.125B loan for AI data center expansion",
+     "published": "Mon, 30 Nov 2026 14:04:50 +0000",
+     "link": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
      "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
      "published": "Mon, 30 Nov 2026 13:28:33 +0000",
      "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -356,7 +362,7 @@
     },
     {
      "title": "WLFI crash puts World Liberty\u2019s Dolomite borrowing under scrutiny",
-     "published": "Mon, 30 Nov 2026 12:15:05 +0000",
+     "published": "Mon, 30 Nov 2026 14:50:10 +0000",
      "link": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
@@ -383,18 +389,24 @@
      "published": "Mon, 30 Nov 2026 09:16:07 +0000",
      "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
-    },
-    {
-     "title": "Here\u2019s what happened in crypto today",
-     "published": "Mon, 30 Nov 2026 05:08:37 +0000",
-     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
     }
    ]
   },
   "marketwatch": {
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
+    {
+     "title": "This biotech\u2019s stock rocketed 69% after lung-cancer drug outperforms Merck\u2019s Keytruda",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 14:51:00 GMT"
+    },
+    {
+     "title": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 14:49:00 GMT"
+    },
     {
      "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
      "summary": "",
@@ -430,18 +442,6 @@
      "summary": "",
      "link": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories",
      "published": "Mon, 30 Nov 2026 10:01:00 GMT"
-    },
-    {
-     "title": "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 05:01:00 GMT"
-    },
-    {
-     "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 03:30:00 GMT"
     }
    ]
   }
