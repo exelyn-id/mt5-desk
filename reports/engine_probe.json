@@ -17,7 +17,9 @@
     "day_baseline_source": "run_start"
   },
   "positions": [],
-  "orders": [],
+  "orders": [
+    "TradeOrder(ticket=5538955507, time_setup=1796109667, time_setup_msc=1796109667678, time_done=0, time_done_msc=0, time_expiration=1796120460, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.11, volume_current=0.11, price_open=92.254, sl=91.839, tp=93.167, price_current=91.84, price_stoplimit=0.0, symbol='UKOILm', comment='hermes-break', external_id='')"
+  ],
   "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
@@ -171,14 +173,24 @@
     "losses": 0,
     "net_today": 0,
     "open_positions": 0,
-    "pending_orders": 0,
+    "pending_orders": 1,
     "balance": 941.43,
     "equity": 941.43,
     "day_start_balance_est": 941.43,
     "last_entry_age_min": null,
-    "open_risks": [],
-    "heat_by_factor": {},
-    "heat_total_pct": 0.0
+    "open_risks": [
+      {
+        "symbol": "UKOILm",
+        "side": "BUY",
+        "risk": 45.65,
+        "factor": "netral",
+        "kind": "pending"
+      }
+    ],
+    "heat_by_factor": {
+      "netral": 45.65
+    },
+    "heat_total_pct": 4.85
   },
   "calendar_probe": {
     "blocked": false,
