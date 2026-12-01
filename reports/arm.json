@@ -1,0 +1,30 @@
+{
+ "stage": "blocked: bqs 25 < 60",
+ "symbol": "USDJPYm",
+ "side": "BUY",
+ "bid": 159.641,
+ "ask": 159.651,
+ "atr_m15": 0.050714,
+ "cost_atr": 0.197,
+ "equity": 941.43,
+ "dc": {
+  "high": 159.662,
+  "low": 159.505
+ },
+ "rsi": 60.4,
+ "h1_score": 0.05,
+ "trigger": 159.668,
+ "sl": 159.592,
+ "tp": 159.835,
+ "stop_distance": 0.076,
+ "target_distance": 0.167,
+ "bqs": {
+  "total": 25.0,
+  "pass": false,
+  "touches": 0,
+  "parts": {
+   "touches": 0,
+   "fresh_level": 25
+  }
+ }
+}
