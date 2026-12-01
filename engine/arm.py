@@ -43,6 +43,7 @@ def main():
     exp_min = int(os.environ.get("EXPIRY_MIN") or 180)
     risk = float(os.environ.get("RISK") or 0.05)
     max_cost = float(os.environ.get("MAX_COST_ATR") or 0.30)
+    max_tick_age = float(os.environ.get("MAX_TICK_AGE_MIN") or 5)
     if not sym or side not in ("BUY", "SELL"):
         return {"stage": "bad input", "symbol": sym, "side": side}
 
@@ -76,6 +77,12 @@ def main():
            "dc": {k: round(x, 6) for k, x in v["dc"].items()}, "rsi": round(v["rsi"], 1) if v["rsi"] else None}
 
     out["h1_score"] = h1_score
+    tick_age = guard.tick_age_min(mt5, sym)
+    out["tick_age_min"] = tick_age
+    if tick_age is not None and tick_age > max_tick_age:
+        out["stage"] = ("blocked: last quote %.0f min old - market likely closed "
+                        "for this symbol" % tick_age)
+        return out
     if cost > max_cost:
         out["stage"] = "too expensive: spread is %.2f ATR" % cost
         return out
