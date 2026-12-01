@@ -1,28 +1,4 @@
 {
-  "5541674234": {
-    "symbol": "EURAUDm",
-    "side": "SELL",
-    "entry": 1.63843,
-    "r_distance": 0.0015799999999999148,
-    "opened_at": 1796132757.804246,
-    "sl0": 1.64001,
-    "tp0": 1.63497,
-    "source": "breakout_pending",
-    "pending_order": 5541674234,
-    "method": {
-      "rule_version": "v2",
-      "bqs": 70.0,
-      "bqs_parts": {
-        "touches": 0,
-        "h1_aligned_strong": 30,
-        "fresh_level": 25,
-        "day_extreme": 15
-      },
-      "touches": 0,
-      "factor": "netral"
-    },
-    "max_r": 1.519
-  },
   "5542815154": {
     "symbol": "TSLAm",
     "side": "BUY",

@@ -4,70 +4,28 @@
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 974.36,
-    "balance": 901.11,
+    "equity": 903.55,
+    "balance": 903.55,
     "currency": "USD",
     "leverage": 2000,
     "trade_allowed": true
   },
   "state": {
     "day": "2026-12-01",
-    "day_start_equity": 974.36,
+    "day_start_equity": 903.55,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
-  "positions": [
-    "TradePosition(ticket=5541674234, time=1796136903, time_msc=1796136903923, time_update=1796136903, time_update_msc=1796136903923, type=1, magic=20261127, identifier=5541674234, reason=3, volume=0.46, price_open=1.63843, sl=1.64001, tp=1.63497, price_current=1.6360299999999999, swap=0.0, profit=73.25, symbol='EURAUDm', comment='hermes-break', external_id='')"
+  "positions": [],
+  "orders": [
+    "TradeOrder(ticket=5542815154, time_setup=1796138484, time_setup_msc=1796138484677, time_done=0, time_done_msc=0, time_expiration=1796149260, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.14, volume_current=0.14, price_open=422.19, sl=419.07, tp=429.04, price_current=418.92, price_stoplimit=0.0, symbol='TSLAm', comment='hermes-break', external_id='')"
   ],
-  "orders": [],
-  "exit_actions": [
-    {
-      "ticket": "5541674234",
-      "symbol": "EURAUDm",
-      "r": 1.52,
-      "sl": 1.64001,
-      "tp": 1.63497,
-      "profit": 73.25,
-      "action": "breakeven",
-      "new_sl": 1.63835,
-      "result": {
-        "retcode": 10009,
-        "deal": 0,
-        "order": 0,
-        "volume": 0.46,
-        "price": 1.6360299999999999,
-        "bid": 1.63586,
-        "ask": 1.63603,
-        "comment": "ok",
-        "request_id": 2759105121,
-        "retcode_external": 0,
-        "request": [
-          6,
-          20261127,
-          0,
-          "EURAUDm",
-          0.0,
-          0.0,
-          0.0,
-          1.63835,
-          1.63497,
-          0,
-          0,
-          0,
-          0,
-          0,
-          "hermes-be",
-          5541674234,
-          0
-        ]
-      }
-    }
-  ],
+  "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
     "history_probe": {
-      "wide": 58,
-      "today": 7
+      "wide": 59,
+      "today": 8
     },
     "server_offset_h": 0.0,
     "recent_deals": [
@@ -205,38 +163,48 @@
         "vol": 0.62,
         "profit": -55.57,
         "cmt": "[sl 27323.98]"
+      },
+      {
+        "t": "12-01 15:14",
+        "sym": "EURAUDm",
+        "entry": 1,
+        "dir": "buy",
+        "vol": 0.46,
+        "profit": 2.44,
+        "cmt": "[sl 1.63835]"
       }
     ],
     "entries_today": 4,
-    "closed_today": 3,
+    "closed_today": 4,
     "results_today": [
       12.9,
       2.35,
-      -55.57
+      -55.57,
+      2.44
     ],
-    "loss_streak": 1,
-    "wins": 2,
+    "loss_streak": 0,
+    "wins": 3,
     "losses": 1,
-    "net_today": -40.32,
-    "open_positions": 1,
-    "pending_orders": 0,
-    "balance": 901.11,
-    "equity": 974.36,
+    "net_today": -37.88,
+    "open_positions": 0,
+    "pending_orders": 1,
+    "balance": 903.55,
+    "equity": 903.55,
     "day_start_balance_est": 941.43,
-    "last_entry_age_min": 8.4,
+    "last_entry_age_min": 30.9,
     "open_risks": [
       {
-        "symbol": "EURAUDm",
-        "side": "SELL",
-        "risk": 2.44,
+        "symbol": "TSLAm",
+        "side": "BUY",
+        "risk": 43.68,
         "factor": "netral",
-        "kind": "position"
+        "kind": "pending"
       }
     ],
     "heat_by_factor": {
-      "netral": 2.44
+      "netral": 43.68
     },
-    "heat_total_pct": 0.25
+    "heat_total_pct": 4.83
   },
   "calendar_probe": {
     "blocked": false,
@@ -244,10 +212,10 @@
     "checked": 107,
     "error": null
   },
-  "day_drawdown": -0.035,
+  "day_drawdown": 0.0402,
   "day_baseline": {
     "used": 941.43,
-    "from_state": 974.36,
+    "from_state": 903.55,
     "source": "balance minus realised today"
   },
   "exits_only": true
