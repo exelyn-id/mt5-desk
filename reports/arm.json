@@ -1,32 +1,213 @@
 {
- "stage": "blocked: bqs 55 < 60",
- "symbol": "GBPZARm",
- "side": "SELL",
- "bid": 22.57635,
- "ask": 22.5831,
- "atr_m15": 0.026333,
- "cost_atr": 0.256,
+ "stage": "cannot size",
+ "symbol": "JP225m",
+ "side": "BUY",
+ "bid": 60546.4,
+ "ask": 60549.5,
+ "atr_m15": 134.092857,
+ "cost_atr": 0.023,
  "equity": 941.43,
  "dc": {
-  "high": 22.61844,
-  "low": 22.5371
+  "high": 60771.4,
+  "low": 60169.0
  },
- "rsi": 49.7,
- "h1_score": -0.85,
- "tick_age_min": 0.0,
- "trigger": 22.53394,
- "sl": 22.57344,
- "tp": 22.44704,
- "stop_distance": 0.0395,
- "target_distance": 0.0869,
+ "rsi": 59.0,
+ "h1_score": 0.85,
+ "tick_age_min": -0.0,
+ "trigger": 60787.5,
+ "sl": 60586.4,
+ "tp": 61230.0,
+ "stop_distance": 201.1,
+ "target_distance": 442.5,
  "bqs": {
-  "total": 55.0,
-  "pass": false,
+  "total": 100.0,
+  "pass": true,
   "touches": 0,
   "parts": {
    "touches": 0,
    "h1_aligned_strong": 30,
-   "fresh_level": 25
+   "fresh_level": 25,
+   "expansion_bar": 20,
+   "day_extreme": 15,
+   "cheap_spread": 10
   }
+ },
+ "events": {
+  "currencies": [
+   "USD"
+  ],
+  "blocked": false,
+  "reason": "ok"
+ },
+ "daily": {
+  "history_window": "epoch filter over 12 days",
+  "history_probe": {
+   "wide": 51,
+   "today": 0
+  },
+  "server_offset_h": -0.0,
+  "recent_deals": [
+   {
+    "t": "11-27 11:51",
+    "sym": "USTECm",
+    "entry": 0,
+    "dir": "buy",
+    "vol": 1.66,
+    "profit": 0.0,
+    "cmt": "hermes-disc"
+   },
+   {
+    "t": "11-27 11:58",
+    "sym": "USTECm",
+    "entry": 1,
+    "dir": "sell",
+    "vol": 1.19,
+    "profit": 48.35,
+    "cmt": "hermes-trim"
+   },
+   {
+    "t": "11-27 14:24",
+    "sym": "USTECm",
+    "entry": 1,
+    "dir": "sell",
+    "vol": 0.47,
+    "profit": 2.12,
+    "cmt": "[sl 26574.67]"
+   },
+   {
+    "t": "11-27 15:36",
+    "sym": "USDJPYm",
+    "entry": 0,
+    "dir": "buy",
+    "vol": 0.9,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "11-27 15:47",
+    "sym": "EURUSDm",
+    "entry": 0,
+    "dir": "sell",
+    "vol": 0.39,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "11-27 16:37",
+    "sym": "USDJPYm",
+    "entry": 1,
+    "dir": "sell",
+    "vol": 0.9,
+    "profit": -47.96,
+    "cmt": "[sl 159.501]"
+   },
+   {
+    "t": "11-27 17:29",
+    "sym": "EURUSDm",
+    "entry": 1,
+    "dir": "buy",
+    "vol": 0.39,
+    "profit": -20.28,
+    "cmt": "hermes-timeout"
+   },
+   {
+    "t": "11-30 09:31",
+    "sym": "AUDUSDm",
+    "entry": 0,
+    "dir": "sell",
+    "vol": 0.56,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "11-30 09:57",
+    "sym": "USDJPYm",
+    "entry": 0,
+    "dir": "buy",
+    "vol": 0.65,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "11-30 11:38",
+    "sym": "USDJPYm",
+    "entry": 1,
+    "dir": "sell",
+    "vol": 0.65,
+    "profit": -42.34,
+    "cmt": "[sl 159.659]"
+   },
+   {
+    "t": "11-30 13:39",
+    "sym": "EURUSDm",
+    "entry": 0,
+    "dir": "sell",
+    "vol": 0.48,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "11-30 13:39",
+    "sym": "AUDUSDm",
+    "entry": 1,
+    "dir": "buy",
+    "vol": 0.56,
+    "profit": 91.84,
+    "cmt": "[tp 0.66014]"
+   },
+   {
+    "t": "11-30 16:34",
+    "sym": "EURUSDm",
+    "entry": 1,
+    "dir": "buy",
+    "vol": 0.48,
+    "profit": 96.0,
+    "cmt": "[tp 1.08709]"
+   },
+   {
+    "t": "11-30 18:31",
+    "sym": "BTCUSDm",
+    "entry": 0,
+    "dir": "sell",
+    "vol": 0.08,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "11-30 21:59",
+    "sym": "BTCUSDm",
+    "entry": 1,
+    "dir": "buy",
+    "vol": 0.08,
+    "profit": -49.09,
+    "cmt": "[sl 58944.91]"
+   }
+  ],
+  "entries_today": 0,
+  "closed_today": 0,
+  "results_today": [],
+  "loss_streak": 0,
+  "wins": 0,
+  "losses": 0,
+  "net_today": 0,
+  "open_positions": 0,
+  "pending_orders": 1,
+  "balance": 941.43,
+  "equity": 941.43,
+  "day_start_balance_est": 941.43,
+  "last_entry_age_min": null,
+  "open_risks": [
+   {
+    "symbol": "UKOILm",
+    "side": "BUY",
+    "risk": 45.65,
+    "factor": "netral",
+    "kind": "pending"
+   }
+  ],
+  "heat_by_factor": {
+   "netral": 45.65
+  },
+  "heat_total_pct": 4.85
  }
 }
