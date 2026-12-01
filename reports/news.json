@@ -1,73 +1,7 @@
 {
- "fetched_at": "2026-12-01T12:01:35+00:00",
+ "fetched_at": "2026-12-01T12:31:44+00:00",
  "calendar": {
-  "upcoming_high_impact": [
-   {
-    "title": "RBA Gov Bullock Speaks",
-    "country": "AUD",
-    "date": "2026-12-01T03:15:00-05:00",
-    "impact": "High",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "title": "GDP q/q",
-    "country": "AUD",
-    "date": "2026-12-01T19:30:00-05:00",
-    "impact": "High",
-    "forecast": "0.5%",
-    "previous": "0.4%"
-   },
-   {
-    "title": "CPI m/m",
-    "country": "CHF",
-    "date": "2026-12-02T02:30:00-05:00",
-    "impact": "High",
-    "forecast": "-0.2%",
-    "previous": "0.2%"
-   },
-   {
-    "title": "Employment Change",
-    "country": "CAD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "19.2K",
-    "previous": "-4.7K"
-   },
-   {
-    "title": "Unemployment Rate",
-    "country": "CAD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "6.7%",
-    "previous": "6.7%"
-   },
-   {
-    "title": "Average Hourly Earnings m/m",
-    "country": "USD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "0.3%",
-    "previous": "0.4%"
-   },
-   {
-    "title": "Non-Farm Employment Change",
-    "country": "USD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "94K",
-    "previous": "165K"
-   },
-   {
-    "title": "Unemployment Rate",
-    "country": "USD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "4.1%",
-    "previous": "4.1%"
-   }
-  ],
-  "total": 107
+  "error": "HTTP Error 429: Too Many Requests"
  },
  "feeds": {
   "dailyfx": {
@@ -184,44 +118,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Morning Bid: Final hurdles of wild 2026",
-     "published": "2026-12-01 11:43:03",
-     "link": "https://www.investing.com/news/commodities-news/morning-bid-final-hurdles-of-wild-2026-5058086"
+     "title": "Rosenblatt reiterates Rubrik stock Buy rating after Q3 beat and raise",
+     "published": "2026-12-01 12:20:54",
+     "link": "https://www.investing.com/news/analyst-ratings/rosenblatt-reiterates-rubrik-stock-buy-rating-after-q3-beat-and-raise-93CH-5058301"
     },
     {
-     "title": "Wall St futures climb amid report Trump mulling Nvidia stake",
-     "published": "2026-12-01 11:42:19",
-     "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133"
+     "title": "Marker Therapeutics wins $4.2M federal grant for lymphoma therapy",
+     "published": "2026-12-01 12:20:32",
+     "link": "https://www.investing.com/news/company-news/marker-therapeutics-wins-42m-federal-grant-for-lymphoma-therapy-93CH-5058300"
     },
     {
-     "title": "Why is Forward Air stock slipping today?",
-     "published": "2026-12-01 11:41:59",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-forward-air-stock-slipping-today-93CH-5058108"
+     "title": "Prada and Versace owner to rebrand as 1913 Group",
+     "published": "2026-12-01 12:18:38",
+     "link": "https://www.investing.com/news/stock-market-news/prada-owner-to-rebrand-as-1913-group-5057951"
     },
     {
-     "title": "Why is Meta Platforms stock gaining today?",
-     "published": "2026-12-01 11:41:22",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-meta-platforms-stock-gaining-today-93CH-5058105"
+     "title": "China\u2019s BYD sales growth slows as export momentum weakens",
+     "published": "2026-12-01 12:18:22",
+     "link": "https://www.investing.com/news/stock-market-news/chinas-byd-sales-growth-slows-as-export-momentum-weakens-5058298"
     },
     {
-     "title": "Mizuho cuts Microchip Technology stock price target to $85 on spinoff",
-     "published": "2026-12-01 11:41:08",
-     "link": "https://www.investing.com/news/analyst-ratings/mizuho-cuts-microchip-technology-stock-price-target-to-85-on-spinoff-93CH-5058104"
+     "title": "Rubrik stock rating reiterated by Cantor Fitzgerald after earnings beat",
+     "published": "2026-12-01 12:15:18",
+     "link": "https://www.investing.com/news/analyst-ratings/rubrik-stock-rating-reiterated-by-cantor-fitzgerald-after-earnings-beat-93CH-5058290"
     },
     {
-     "title": "Bloom Energy stock price target held at $351 by Mizuho on SpaceX fuel cell deal",
-     "published": "2026-12-01 11:40:58",
-     "link": "https://www.investing.com/news/analyst-ratings/bloom-energy-stock-price-target-held-at-351-by-mizuho-on-spacex-fuel-cell-deal-93CH-5058103"
+     "title": "Meta Platforms stock rating upgraded by Scotiabank on improved AI risk/reward",
+     "published": "2026-12-01 12:15:05",
+     "link": "https://www.investing.com/news/analyst-ratings/meta-platforms-stock-rating-upgraded-by-scotiabank-on-improved-ai-riskreward-93CH-5058287"
     },
     {
-     "title": "Mizuho cuts Rubrik stock price target to $120 from $125 after F3Q results",
-     "published": "2026-12-01 11:40:54",
-     "link": "https://www.investing.com/news/analyst-ratings/mizuho-cuts-rubrik-stock-price-target-to-120-from-125-after-f3q-results-93CH-5058102"
+     "title": "MSC Industrial stock rating upgraded by William Blair on valuation",
+     "published": "2026-12-01 12:15:01",
+     "link": "https://www.investing.com/news/analyst-ratings/msc-industrial-stock-rating-upgraded-by-william-blair-on-valuation-93CH-5058267"
     },
     {
-     "title": "Ladenburg Thalmann upgrades Hawaiian Electric stock rating to Neutral on valuation",
-     "published": "2026-12-01 11:40:49",
-     "link": "https://www.investing.com/news/analyst-ratings/ladenburg-thalmann-upgrades-hawaiian-electric-stock-rating-to-neutral-on-valuation-93CH-5058100"
+     "title": "Century Therapeutics stock initiated at Overweight by Cantor Fitzgerald on iPSC cell therapy potential",
+     "published": "2026-12-01 12:14:55",
+     "link": "https://www.investing.com/news/analyst-ratings/century-therapeutics-stock-initiated-at-overweight-by-cantor-fitzgerald-on-ipsc-cell-therapy-potential-93CH-5058266"
     }
    ]
   },
@@ -253,16 +187,16 @@
      "published": "Tue, 01 Dec 2026 05:50:51 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-     "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-     "summary": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
-     "published": "Tue, 01 Dec 2026 08:33:20 GMT"
-    },
-    {
      "link": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
      "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
      "summary": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
      "published": "Tue, 01 Dec 2026 11:53:11 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+     "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+     "summary": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
+     "published": "Tue, 01 Dec 2026 08:33:20 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html",
@@ -271,28 +205,16 @@
      "published": "Tue, 01 Dec 2026 11:08:58 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-     "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-     "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
-     "published": "Tue, 01 Dec 2026 09:32:00 GMT"
+     "link": "https://www.cnbc.com/2026/12/01/advent-calendars-retail-sales-trend.html",
+     "title": "Advent calendars are bigger than ever \u2014 now that they contain wine, tinned fish and lingerie",
+     "summary": "Advent calendars are booming in categories like food, toys and beauty. Retail experts credit a trend toward self-gifting, social media and little indulgences.",
+     "published": "Tue, 01 Dec 2026 12:01:01 GMT"
     }
    ]
   },
   "bbc_business": {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "items": [
-    {
-     "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-     "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-     "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 07:59:30 GMT"
-    },
-    {
-     "title": "How Nvidia became a money-making machine worth trillions",
-     "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-     "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 10:22:28 GMT"
-    },
     {
      "title": "Thames Water's lenders submit last ditch rescue plan",
      "summary": "The lenders offer to write off 40% of Thames Water's \u00a317bn debt, inject new funds and set aside \u00a31.5bn to pay for future fines.",
@@ -304,6 +226,18 @@
      "summary": "It says the results do not have consequences for today\u2019s security systems but raise questions about the future of online security.",
      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
      "published": "Tue, 01 Dec 2026 08:40:34 GMT"
+    },
+    {
+     "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+     "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+     "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 12:13:15 GMT"
+    },
+    {
+     "title": "How Nvidia became a money-making machine worth trillions",
+     "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+     "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 10:22:28 GMT"
     },
     {
      "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
@@ -334,6 +268,12 @@
   "cointelegraph": {
    "url": "https://cointelegraph.com/rss",
    "items": [
+    {
+     "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+     "published": "Tue, 01 Dec 2026 12:11:42 +0000",
+     "link": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
     {
      "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
      "published": "Tue, 01 Dec 2026 10:55:01 +0000",
@@ -375,18 +315,24 @@
      "published": "Tue, 01 Dec 2026 03:43:47 +0000",
      "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
-    },
-    {
-     "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
-     "published": "Tue, 01 Dec 2026 05:20:12 +0000",
-     "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
     }
    ]
   },
   "marketwatch": {
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
+    {
+     "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 12:15:00 GMT"
+    },
+    {
+     "title": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 12:15:00 GMT"
+    },
     {
      "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
      "summary": "",
@@ -422,18 +368,6 @@
      "summary": "",
      "link": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
      "published": "Tue, 01 Dec 2026 10:03:00 GMT"
-    },
-    {
-     "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 22:30:00 GMT"
-    },
-    {
-     "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 22:29:00 GMT"
     }
    ]
   }
