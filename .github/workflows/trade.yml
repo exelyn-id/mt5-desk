@@ -14,7 +14,7 @@ on:
       mode:
         description: "analyze = market read only, trade = risk engine"
         type: choice
-        options: [analyze, arm, detail, manual, pending, picks, retune, scan, session, trade]
+        options: [analyze, arm, detail, manual, pending, picks, retune, scan, session, trade, universe]
         default: trade
       symbols:
         description: "comma separated, used by detail mode"
@@ -249,6 +249,7 @@ jobs:
           if [ "${{ inputs.mode }}" = "picks" ]; then SCRIPT=picks.py; OUT=reports/picks.json; fi
           if [ "${{ inputs.mode }}" = "pending" ]; then SCRIPT=pending.py; OUT=reports/pending.json; fi
           if [ "${{ inputs.mode }}" = "arm" ]; then SCRIPT=arm.py; OUT=reports/arm.json; fi
+          if [ "${{ inputs.mode }}" = "universe" ]; then SCRIPT=universe.py; OUT=reports/universe.json; fi
           if [ "${{ inputs.mode }}" = "session" ]; then SCRIPT=trader.py; OUT=reports/engine_probe.json; export EXITS_ONLY=1; fi
           export SYMBOLS="${{ inputs.symbols }}"
           export SYMBOL="${{ inputs.symbol }}" SIDE="${{ inputs.side }}" SL="${{ inputs.sl }}" TP="${{ inputs.tp }}" VOLUME="${{ inputs.volume }}"
@@ -260,6 +261,7 @@ jobs:
             timeout 420 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > "$OUT" 2>/tmp/probe_err.log
           echo "probe exit=$?"
           head -60 "$OUT"
+          if [ "${{ inputs.mode }}" = "universe" ]; then SCRIPT=universe.py; OUT=reports/universe.json; fi
           if [ "${{ inputs.mode }}" = "session" ]; then
             echo "== session scan =="
             unset EXITS_ONLY
