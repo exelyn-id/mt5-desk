@@ -222,18 +222,11 @@ def main():
     out["state"] = state
 
     # always show what is actually open at the broker
-    # this build's position/order objects do not answer o["field"]; a bare
-    # string fallback here is what crashed the entry path with
-    # AttributeError: 'str' object has no attribute 'get'
     def _d(o):
-        for fn in (lambda: {f: getattr(o, f) for f in o._fields},
-                   lambda: dict(o._asdict()),
-                   lambda: dict(o)):
-            try:
-                return fn()
-            except Exception:
-                continue
-        return {"repr": str(o)}
+        try:
+            return {k: o[k] for k in o._asdict()}
+        except Exception:
+            return str(o)
     out["positions"] = [_d(p) for p in (mt5.positions_get() or [])]
     out["orders"] = [_d(o) for o in (mt5.orders_get() or [])][:10]
 
@@ -249,9 +242,16 @@ def main():
     dstats = guard.stats(mt5)
     out["daily"] = dstats
 
-    # daily drawdown is reported even during an exits-only pass
-    dd = 1 - (equity / state["day_start_equity"]) if state["day_start_equity"] else 0
+    # daily drawdown is reported even during an exits-only pass.
+    # The baseline is balance minus today's realised result, which is what the
+    # day actually started with; equity-at-first-run can be hours late and can
+    # even sit above the starting equity, hiding a real drawdown.
+    base = dstats.get("day_start_balance_est") or state["day_start_equity"]
+    dd = 1 - (equity / base) if base else 0
     out["day_drawdown"] = round(dd, 4)
+    out["day_baseline"] = {"used": round(base, 2) if base else None,
+                           "from_state": state["day_start_equity"],
+                           "source": "balance minus realised today" if dstats.get("day_start_balance_est") else "run start"}
 
     if os.environ.get("EXITS_ONLY") == "1":
         # managed what is open, then stop: no new entries in this pass
@@ -273,7 +273,7 @@ def main():
         out["blocked"] = dstats
         return out
 
-    open_syms = {p.get("symbol") for p in out["positions"] if isinstance(p, dict)}
+    open_syms = {p.get("symbol") for p in out["positions"]}
     ranked = []
     for name in CANDIDATES:
         if name in open_syms:
