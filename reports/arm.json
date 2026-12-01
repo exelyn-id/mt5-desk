@@ -1,32 +1,33 @@
 {
  "stage": "cannot size",
- "symbol": "JP225m",
+ "symbol": "UK100m",
  "side": "BUY",
- "bid": 60571.4,
- "ask": 60574.5,
- "atr_m15": 132.664286,
- "cost_atr": 0.023,
+ "bid": 10764.22,
+ "ask": 10765.2,
+ "atr_m15": 9.341429,
+ "cost_atr": 0.105,
  "equity": 941.43,
  "dc": {
-  "high": 60771.4,
-  "low": 60169.0
+  "high": 10782.7,
+  "low": 10740.45
  },
- "rsi": 57.5,
+ "rsi": 63.4,
  "h1_score": 0.85,
  "tick_age_min": -0.0,
- "trigger": 60787.3,
- "sl": 60588.3,
- "tp": 61225.1,
- "stop_distance": 199.0,
- "target_distance": 437.8,
+ "trigger": 10783.82,
+ "sl": 10769.81,
+ "tp": 10814.65,
+ "stop_distance": 14.01,
+ "target_distance": 30.83,
  "bqs": {
-  "total": 80.0,
+  "total": 100.0,
   "pass": true,
   "touches": 0,
   "parts": {
    "touches": 0,
    "h1_aligned_strong": 30,
    "fresh_level": 25,
+   "expansion_bar": 20,
    "day_extreme": 15,
    "cheap_spread": 10
   }
