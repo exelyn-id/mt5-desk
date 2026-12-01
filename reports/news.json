@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T15:01:52+00:00",
+ "fetched_at": "2026-12-01T16:02:05+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -131,6 +131,24 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "JOLTS job openings 7.739M vs 7.450M estimate. Higher than expectations.",
+     "published": "Tue, 01 Dec 2026 15:00:39 GMT",
+     "link": "https://investinglive.com/news/jolts-job-openings-7-739m-vs-7-450m-estimate-higher-than-expectations/",
+     "summary": "The BLS JOLTs job opening data for the month of October 2026 shows: This article was written by Greg Michalowski at investinglive.com."
+    },
+    {
+     "title": "November USA final S&P Global PMI 53.8 vs 54.5 prelim",
+     "published": "Tue, 01 Dec 2026 14:47:09 GMT",
+     "link": "https://investinglive.com/news/november-usa-final-s-p-global-pmi-53-8-vs-54-5-prelim/",
+     "summary": "Weakest reading since March, but the 16th straight month above 50 Output growth was the joint-slowest since February New orders rose at the slowest pace in eight months New export orders fell again Supplier delivery times lengthened the most since August 2022 Stocks of purchases fell for the first time in nine months I"
+    },
+    {
+     "title": "November Canada S&P Global PMI 50.1 vs 49.6 prior",
+     "published": "Tue, 01 Dec 2026 14:33:05 GMT",
+     "link": "https://investinglive.com/news/november-canada-s-p-global-pmi-50-1-vs-49-6-prior/",
+     "summary": "Output fell for a second month, at the fastest pace in more than a year New orders fell for a third straight month New export orders fell for a sixth month, at a marked pace Supplier delivery times lengthened considerably Stocks of purchases and buying activity fell the most this year Input cost inflation was the lowes"
+    },
+    {
      "title": "investingLive European news wrap: RBA Bullock expects economic slowdown; Eurozone CPI eases",
      "published": "Tue, 01 Dec 2026 12:27:56 GMT",
      "link": "https://investinglive.com/news/investinglive-european-news-wrap-rba-bullock-expects-economic-slowdown-eurozone-cpi-eases/",
@@ -159,24 +177,6 @@
      "published": "Tue, 01 Dec 2026 00:43:20 GMT",
      "link": "https://investinglive.com/news/japan-manufacturing-activity-picks-up-in-november-as-export-orders-surge/",
      "summary": "Japan November manufacturing PMI 53.6 Prior 53.3 The figure marks a slight bounce from October's seven-month low reading, continuing to signal a solid improvement in the health of the manufacturing sector and one that was much firmer than the historical trend. Of note, Japanese firms registered stronger increases in bo"
-    },
-    {
-     "title": "Japan unemployment holds at 2.4%, giving the BOJ little reason to back down",
-     "published": "Mon, 30 Nov 2026 23:44:42 GMT",
-     "link": "https://investinglive.com/news/japan-unemployment-holds-at-2-4-giving-the-boj-little-reason-to-back-down/",
-     "summary": "Japan October unemployment rate 2.4% vs 2.4% expected Prior 2.4% There's no surprise with the data but sometimes, no news is good news. And that will especially be the case for the BOJ as policymakers look to build a case for another rate hike later this month. The tight labour market should help to give workers some b"
-    },
-    {
-     "title": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise",
-     "published": "Mon, 30 Nov 2026 21:41:29 GMT",
-     "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/",
-     "summary": "November ends: US stocks gain again as tech rebound gains steam Altman and Amodei both want a speed limit on AI. A look at who it protects WTI crude oil settles at $82.40. Sellers lean against the 100-bar MA on the 4-hour chart Nvidia board reportedly puts major changes on hold as GPU rental rates fall. Stock price bel"
-    },
-    {
-     "title": "Trump and Netanyahu have been talking about Iran",
-     "published": "Mon, 30 Nov 2026 18:35:56 GMT",
-     "link": "https://investinglive.com/news/trump-and-netanyahu-have-been-talking-about-iran/",
-     "summary": "I don't trust any reporting about the Iran war anymore, as virtually every source has proven themselves to be wrong or some kind of mouthpiece for an agenda. That said, the Iran war has grinded to a stalemate that I don't think anyone wants. Iran is firing on ships and today, the US evidently struck launch sites in Sou"
     }
    ]
   },
@@ -184,44 +184,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Netskope earnings in the spotlight as SASE competition heats up",
-     "published": "2026-12-01 14:44:51",
-     "link": "https://www.investing.com/news/earnings/netskope-earnings-in-the-spotlight-as-sase-competition-heats-up-93CH-5058992"
+     "title": "Central Garden & Pet at BofA Securities Leveraged Finance Conference: growth and margin tests",
+     "published": "2026-12-01 15:52:54",
+     "link": "https://www.investing.com/news/transcripts/central-garden--pet-at-bofa-securities-leveraged-finance-conference-growth-and-margin-tests-93CH-5059150"
     },
     {
-     "title": "Alvotech at Evercore ISI HealthCONx: turnaround hinges on launches",
-     "published": "2026-12-01 14:44:19",
-     "link": "https://www.investing.com/news/transcripts/alvotech-at-evercore-isi-healthconx-turnaround-hinges-on-launches-93CH-5058990"
+     "title": "McGraw Hill at the BofA Securities Leveraged Finance Conference: growth, deleveraging",
+     "published": "2026-12-01 15:52:42",
+     "link": "https://www.investing.com/news/transcripts/mcgraw-hill-at-the-bofa-securities-leveraged-finance-conference-growth-deleveraging-93CH-5059148"
     },
     {
-     "title": "Liberty Live Holdings stock hits all-time high at 108.77 USD",
-     "published": "2026-12-01 14:44:19",
-     "link": "https://www.investing.com/news/company-news/liberty-live-holdings-stock-hits-alltime-high-at-10877-usd-93CH-5058991"
+     "title": "Nasdaq climbs nearly 1% as Nvidia CEO Huang says company complied with U.S. rules",
+     "published": "2026-12-01 15:51:45",
+     "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133"
     },
     {
-     "title": "What to watch in MongoDB earnings: CEO search and Atlas growth",
-     "published": "2026-12-01 14:43:58",
-     "link": "https://www.investing.com/news/earnings/what-to-watch-in-mongodb-earnings-ceo-search-and-atlas-growth-93CH-5058989"
+     "title": "Avenzo at piper sandler healthcare conference: pipeline gains focus",
+     "published": "2026-12-01 15:50:44",
+     "link": "https://www.investing.com/news/transcripts/avenzo-at-piper-sandler-healthcare-conference-pipeline-gains-focus-93CH-5059146"
     },
     {
-     "title": "Who is Luiz Carlos Trabuco, the banker Lula tapped to steer Brazil\u2019s economy?",
-     "published": "2026-12-01 14:43:55",
-     "link": "https://www.investing.com/news/economy-news/who-is-luiz-carlos-trabuco-the-banker-lula-tapped-to-steer-brazils-economy-5058988"
+     "title": "Mexico analysts raise inflation and growth forecasts for 2026-27",
+     "published": "2026-12-01 15:50:21",
+     "link": "https://www.investing.com/news/economy-news/mexico-analysts-raise-inflation-and-growth-forecasts-for-202627-93CH-5059145"
     },
     {
-     "title": "Bitcoin recovers above $60k after falling on Anthropic cryptography fears",
-     "published": "2026-12-01 14:43:44",
-     "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-above-60k-after-falling-on-anthropic-cryptography-fears-5057485"
+     "title": "Greece stocks higher at close of trade; Athens General Composite up 1.61%",
+     "published": "2026-12-01 15:50:04",
+     "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-161-5059144"
     },
     {
-     "title": "SocGen announces Americas hires targeting US expansion",
-     "published": "2026-12-01 14:43:38",
-     "link": "https://www.investing.com/news/stock-market-news/socgen-announces-americas-hires-targeting-usexpansion-5058987"
+     "title": "US Supreme Court scrutinizes Alaska\u2019s seizure of man\u2019s plane over smuggled beers",
+     "published": "2026-12-01 15:49:15",
+     "link": "https://www.investing.com/news/economy-news/excessive-punishment-us-supreme-court-weighs-seizure-of-plane-over-smuggled-beers-5057981"
     },
     {
-     "title": "Oscar Health at Piper Sandler conference: ACA strategy lifts outlook",
-     "published": "2026-12-01 14:43:14",
-     "link": "https://www.investing.com/news/transcripts/oscar-health-at-piper-sandler-conference-aca-strategy-lifts-outlook-93CH-5058986"
+     "title": "Iran will soon carry out plans to counter US blockade, Guards\u2019 navy official says",
+     "published": "2026-12-01 15:48:31",
+     "link": "https://www.investing.com/news/commodities-news/iran-will-soon-carry-out-plans-to-counter-us-blockade-guards-navy-official-says-5059143"
     }
    ]
   },
@@ -232,13 +232,18 @@
      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
      "title": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
      "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
-     "published": "Tue, 01 Dec 2026 14:27:00 GMT"
+     "published": "Tue, 01 Dec 2026 15:20:51 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-     "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-     "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
-     "published": "Tue, 01 Dec 2026 14:32:54 GMT"
+     "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+     "title": "Job openings rose in October to highest level in more than two years",
+     "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+     "published": "Tue, 01 Dec 2026 16:01:39 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+     "title": "Democrats elect Chuck Schumer as Senate majority leader over Chris Van Hollen",
+     "published": "Tue, 01 Dec 2026 15:58:34 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
@@ -250,7 +255,13 @@
      "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
      "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
-     "published": "Tue, 01 Dec 2026 14:27:22 GMT"
+     "published": "Tue, 01 Dec 2026 15:07:46 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+     "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+     "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+     "published": "Tue, 01 Dec 2026 14:32:54 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
@@ -263,18 +274,6 @@
      "title": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
      "summary": "Two indices from JLL measuring bid intensity and credit intensity tell the inside story of how investors are thinking about future deals.",
      "published": "Tue, 01 Dec 2026 13:32:24 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html",
-     "title": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
-     "summary": "Anthropic shares rebounded from a post-IPO low as heavy options trading included several large call purchases tied to further upside.",
-     "published": "Tue, 01 Dec 2026 12:45:01 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/advent-calendars-retail-sales-trend.html",
-     "title": "Advent calendars are bigger than ever \u2014 now that they contain wine, tinned fish and lingerie",
-     "summary": "Advent calendars are booming in categories like food, toys and beauty. Retail experts credit a trend toward self-gifting, social media and little indulgences.",
-     "published": "Tue, 01 Dec 2026 12:01:01 GMT"
     }
    ]
   },
@@ -282,10 +281,10 @@
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "items": [
     {
-     "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
      "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 14:47:42 GMT"
+     "published": "Tue, 01 Dec 2026 15:52:12 GMT"
     },
     {
      "title": "Ford to end car production in Germany after more than 100 years",
@@ -295,9 +294,9 @@
     },
     {
      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-     "summary": "The discount retailer is put on the market just days after the collapse of rival Poundland",
+     "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
      "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 14:33:23 GMT"
+     "published": "Tue, 01 Dec 2026 15:29:23 GMT"
     },
     {
      "title": "How Nvidia became a money-making machine worth trillions",
@@ -388,52 +387,52 @@
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
     {
-     "title": "How I\u2019m saving $1,300 on my health insurance next year",
+     "title": "Job openings hit 2\u00bd-year high. Is hiring also on the upswing?",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 14:52:00 GMT"
+     "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 15:45:00 GMT"
     },
     {
-     "title": "Jensen Huang tells lawmakers Nvidia didn\u2019t believe its restricted chips would go to China",
+     "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 14:49:00 GMT"
+     "link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 15:42:00 GMT"
     },
     {
-     "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday \u2014 and beyond",
+     "title": "Cerebras\u2019s stock soars toward best day ever following Nvidia partnership",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 14:25:00 GMT"
+     "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 15:24:00 GMT"
     },
     {
-     "title": "I\u2019ve been married for 58 years and we\u2019ve shared every penny. Why do so many couples keep their finances separate?",
+     "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 14:00:00 GMT"
+     "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 15:20:00 GMT"
     },
     {
-     "title": "Expensive artificial-intelligence stocks alone won\u2019t pop this market bubble \u2014 history shows what actually triggers a bust",
+     "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 13:54:00 GMT"
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 15:15:00 GMT"
     },
     {
-     "title": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
+     "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents\u2019 Christmas flights and hotel. Is that fair?",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 13:47:00 GMT"
+     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 15:15:00 GMT"
     },
     {
-     "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+     "title": "Trump reportedly wants a U.S. stake in Nvidia. Here\u2019s how past bets have paid off.",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 13:30:00 GMT"
+     "link": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 15:10:00 GMT"
     },
     {
-     "title": "Why the housing slump hasn\u2019t broken the U.S. economy: the stock market has replaced the American dream",
+     "title": "Bloom Energy\u2019s stock is surging as investors cheer a possible SpaceX deal",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 13:16:00 GMT"
+     "link": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 15:06:00 GMT"
     }
    ]
   }
