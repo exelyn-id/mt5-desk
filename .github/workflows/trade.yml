@@ -73,6 +73,12 @@ on:
 permissions:
   contents: write
 
+# two engine runs trading at the same time would double up and fight over the
+# commit; queue them instead of cancelling, because the work is not idempotent
+concurrency:
+  group: mt5-engine
+  cancel-in-progress: false
+
 jobs:
   engine:
     runs-on: ubuntu-24.04
