@@ -1,32 +1,33 @@
 {
- "stage": "blocked: last entry 17 min ago (need 20)",
+ "stage": "armed",
  "symbol": "TSLAm",
  "side": "BUY",
- "bid": 418.63,
- "ask": 418.74,
- "atr_m15": 1.835,
- "cost_atr": 0.06,
+ "bid": 421.26,
+ "ask": 421.37,
+ "atr_m15": 2.077857,
+ "cost_atr": 0.053,
  "equity": 903.55,
  "dc": {
-  "high": 421.0,
+  "high": 421.74,
   "low": 412.96
  },
- "rsi": 67.5,
+ "rsi": 75.6,
  "h1_score": 0.85,
  "tick_age_min": 0.0,
- "trigger": 421.22,
- "sl": 418.47,
- "tp": 427.28,
- "stop_distance": 2.75,
- "target_distance": 6.06,
+ "trigger": 422.19,
+ "sl": 419.07,
+ "tp": 429.04,
+ "stop_distance": 3.12,
+ "target_distance": 6.85,
  "bqs": {
-  "total": 80.0,
+  "total": 100.0,
   "pass": true,
   "touches": 0,
   "parts": {
    "touches": 0,
    "h1_aligned_strong": 30,
    "fresh_level": 25,
+   "expansion_bar": 20,
    "day_extreme": 15,
    "cheap_spread": 10
   }
@@ -208,9 +209,34 @@
   "balance": 903.55,
   "equity": 903.55,
   "day_start_balance_est": 941.43,
-  "last_entry_age_min": 16.7,
+  "last_entry_age_min": 22.8,
   "open_risks": [],
   "heat_by_factor": {},
   "heat_total_pct": 0.0
- }
+ },
+ "spec": {
+  "tick_size": 0.01,
+  "tick_value": 1.0,
+  "point": 0.01,
+  "trade_mode": 4,
+  "vol_min": 0.01,
+  "vol_max": 10.0,
+  "vol_step": 0.01
+ },
+ "volume": 0.14,
+ "risk_usd_planned": 43.68,
+ "attempts": [
+  {
+   "filling": 2,
+   "retcode": 10009,
+   "comment": "ok"
+  }
+ ],
+ "result": {
+  "retcode": 10009,
+  "order": 5542815154,
+  "comment": "ok"
+ },
+ "expires_in_min": 180,
+ "meta_recorded": true
 }
