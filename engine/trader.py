@@ -19,6 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import MetaTrader5 as mt5
 
+import events
 import exits
 import guard
 import ta
@@ -241,6 +242,15 @@ def main():
 
     dstats = guard.stats(mt5)
     out["daily"] = dstats
+    # prove the calendar feed is actually reachable from inside Wine; R5 silently
+    # fails open otherwise, and a safety rule that is quietly off is worse than none
+    try:
+        ev_blocked, ev_why, ev_meta = events.blackout(["USD"])
+        out["calendar_probe"] = {"blocked": ev_blocked, "reason": ev_why,
+                                 "checked": (ev_meta or {}).get("checked"),
+                                 "error": (ev_meta or {}).get("calendar_error")}
+    except Exception as e:
+        out["calendar_probe"] = {"error": str(e)[:120]}
 
     # daily drawdown is reported even during an exits-only pass.
     # The baseline is balance minus today's realised result, which is what the
