@@ -1,33 +1,32 @@
 {
- "stage": "cannot size",
- "symbol": "UK100m",
+ "stage": "armed",
+ "symbol": "JP225m",
  "side": "BUY",
- "bid": 10764.22,
- "ask": 10765.2,
- "atr_m15": 9.341429,
- "cost_atr": 0.105,
+ "bid": 60556.4,
+ "ask": 60559.5,
+ "atr_m15": 134.985714,
+ "cost_atr": 0.023,
  "equity": 941.43,
  "dc": {
-  "high": 10782.7,
-  "low": 10740.45
+  "high": 60771.4,
+  "low": 60169.0
  },
- "rsi": 63.4,
+ "rsi": 55.2,
  "h1_score": 0.85,
- "tick_age_min": -0.0,
- "trigger": 10783.82,
- "sl": 10769.81,
- "tp": 10814.65,
- "stop_distance": 14.01,
- "target_distance": 30.83,
+ "tick_age_min": -0.1,
+ "trigger": 60787.6,
+ "sl": 60585.1,
+ "tp": 61233.1,
+ "stop_distance": 202.5,
+ "target_distance": 445.5,
  "bqs": {
-  "total": 100.0,
+  "total": 80.0,
   "pass": true,
   "touches": 0,
   "parts": {
    "touches": 0,
    "h1_aligned_strong": 30,
    "fresh_level": 25,
-   "expansion_bar": 20,
    "day_extreme": 15,
    "cheap_spread": 10
   }
@@ -209,5 +208,30 @@
    "netral": 45.65
   },
   "heat_total_pct": 4.85
- }
+ },
+ "spec": {
+  "tick_size": 0.1,
+  "tick_value": 0.0006256843422493353,
+  "point": 0.1,
+  "trade_mode": 4,
+  "vol_min": 3.0,
+  "vol_max": 5000.0,
+  "vol_step": 0.01
+ },
+ "volume": 37.15,
+ "risk_usd_planned": 47.07,
+ "attempts": [
+  {
+   "filling": 2,
+   "retcode": 10009,
+   "comment": "ok"
+  }
+ ],
+ "result": {
+  "retcode": 10009,
+  "order": 5539430234,
+  "comment": "ok"
+ },
+ "expires_in_min": 180,
+ "meta_recorded": true
 }
