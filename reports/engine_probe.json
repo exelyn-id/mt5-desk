@@ -18,7 +18,7 @@
   },
   "positions": [],
   "orders": [
-    "TradeOrder(ticket=5539430234, time_setup=1796114267, time_setup_msc=1796114267882, time_done=0, time_done_msc=0, time_expiration=1796125020, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=37.15, volume_current=37.15, price_open=60787.6, sl=60585.1, tp=61233.1, price_current=60679.5, price_stoplimit=0.0, symbol='JP225m', comment='hermes-break', external_id='')"
+    "TradeOrder(ticket=5539430234, time_setup=1796114267, time_setup_msc=1796114267882, time_done=0, time_done_msc=0, time_expiration=1796125020, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=37.15, volume_current=37.15, price_open=60787.6, sl=60585.1, tp=61233.1, price_current=60744.5, price_stoplimit=0.0, symbol='JP225m', comment='hermes-break', external_id='')"
   ],
   "exit_actions": [],
   "daily": {
@@ -182,13 +182,13 @@
       {
         "symbol": "JP225m",
         "side": "BUY",
-        "risk": 47.08,
+        "risk": 47.09,
         "factor": "netral",
         "kind": "pending"
       }
     ],
     "heat_by_factor": {
-      "netral": 47.08
+      "netral": 47.09
     },
     "heat_total_pct": 5.0
   },
