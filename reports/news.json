@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T16:02:05+00:00",
+ "fetched_at": "2026-12-01T17:02:29+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -131,10 +131,22 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "Democrats elect Chuck Schumer as Senate majority leader",
+     "published": "Tue, 01 Dec 2026 15:56:40 GMT",
+     "link": "https://investinglive.com/news/democrats-elect-chuck-schumer-as-senate-majority-leader/",
+     "summary": "Current minority leader Chuck Schumer faced a challenge from Chris Van Hollen for Senate majority leader starting in January but it looks like the 76-year old New York Senator has fended off the challenge. Punchbowl reports the news so it's not yet official. Schumer's camp had at least 17 public pledges to 7 for Van Ho"
+    },
+    {
+     "title": "US ISM manufacturing PMI for November 55.4 versus 55.0 expected",
+     "published": "Tue, 01 Dec 2026 15:01:06 GMT",
+     "link": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/",
+     "summary": "Prior month 54.5 Details of the report. Prices paid: 70.2 vs 72.0 expected. Prior 75.2 Employment: 54.2 vs 52.5 expected. Prior 52.4 November components compared with October Production 54.8 vs 59.0 prior New orders: 56.9 vs 55.5 last month. -- cycle high Supplier deliveries 60.2 vs 59.1 prior Inventories 51.0 vs 51.4 "
+    },
+    {
      "title": "JOLTS job openings 7.739M vs 7.450M estimate. Higher than expectations.",
      "published": "Tue, 01 Dec 2026 15:00:39 GMT",
      "link": "https://investinglive.com/news/jolts-job-openings-7-739m-vs-7-450m-estimate-higher-than-expectations/",
-     "summary": "The BLS JOLTs job opening data for the month of October 2026 shows: This article was written by Greg Michalowski at investinglive.com."
+     "summary": "The BLS JOLTs job opening data for the month of October 2026 shows: October components compared with revised September figures, seasonally adjusted: Hires 5.4 million vs 5.5 million. The hiring rate held at 3.4%. Total separations 5.2 million vs 5.4 million. Quits 3.3 million vs 3.4 million. The quits rate was 2.1%. La"
     },
     {
      "title": "November USA final S&P Global PMI 53.8 vs 54.5 prelim",
@@ -165,18 +177,6 @@
      "published": "Tue, 01 Dec 2026 07:22:09 GMT",
      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-97/",
      "summary": "EUROPEAN SESSION In the European session, the main highlight is the Eurozone CPI report. The HICP Y/Y is expected at 3.8% vs 4.0% prior, while the Core CPI Y/Y is seen at 2.6% vs 2.6% prior. The easing in headline inflation is widely expected given the significant drop in commodity prices in November. This is also what"
-    },
-    {
-     "title": "investingLive Asia-Pacific session wrap: Stocks find a spring in their step to start December",
-     "published": "Tue, 01 Dec 2026 04:49:03 GMT",
-     "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-stocks-find-a-spring-in-their-step-to-start-december/",
-     "summary": "Headlines: Asian stocks find their feet as Wall Street optimism builds to start December The yuan's quiet march higher continues as PBOC sets strongest fixing since July 2022 Stocks chart of the day: S&P 500 rebound runs into a familiar wall as buyers face their next big test Gold chart of the day: Buyers are strugglin"
-    },
-    {
-     "title": "Japan manufacturing activity picks up in November as export orders surge",
-     "published": "Tue, 01 Dec 2026 00:43:20 GMT",
-     "link": "https://investinglive.com/news/japan-manufacturing-activity-picks-up-in-november-as-export-orders-surge/",
-     "summary": "Japan November manufacturing PMI 53.6 Prior 53.3 The figure marks a slight bounce from October's seven-month low reading, continuing to signal a solid improvement in the health of the manufacturing sector and one that was much firmer than the historical trend. Of note, Japanese firms registered stronger increases in bo"
     }
    ]
   },
@@ -184,44 +184,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Central Garden & Pet at BofA Securities Leveraged Finance Conference: growth and margin tests",
-     "published": "2026-12-01 15:52:54",
-     "link": "https://www.investing.com/news/transcripts/central-garden--pet-at-bofa-securities-leveraged-finance-conference-growth-and-margin-tests-93CH-5059150"
+     "title": "Ollie\u2019s Bargain Outlet options imply 8.4% move on earnings",
+     "published": "2026-12-01 16:53:47",
+     "link": "https://www.investing.com/news/stock-market-news/ollies-bargain-outlet-options-imply-84-move-on-earnings-93CH-5059258"
     },
     {
-     "title": "McGraw Hill at the BofA Securities Leveraged Finance Conference: growth, deleveraging",
-     "published": "2026-12-01 15:52:42",
-     "link": "https://www.investing.com/news/transcripts/mcgraw-hill-at-the-bofa-securities-leveraged-finance-conference-growth-deleveraging-93CH-5059148"
+     "title": "MiniMed at evercore healthconx: growth bets after medtronic split",
+     "published": "2026-12-01 16:53:11",
+     "link": "https://www.investing.com/news/transcripts/minimed-at-evercore-healthconx-growth-bets-after-medtronic-split-93CH-5059257"
     },
     {
-     "title": "Nasdaq climbs nearly 1% as Nvidia CEO Huang says company complied with U.S. rules",
-     "published": "2026-12-01 15:51:45",
-     "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133"
+     "title": "AutoZone options imply 4.5% move around Dec. 8 earnings",
+     "published": "2026-12-01 16:53:00",
+     "link": "https://www.investing.com/news/stock-market-news/autozone-options-imply-45-move-around-dec-8-earnings-93CH-5059256"
     },
     {
-     "title": "Avenzo at piper sandler healthcare conference: pipeline gains focus",
-     "published": "2026-12-01 15:50:44",
-     "link": "https://www.investing.com/news/transcripts/avenzo-at-piper-sandler-healthcare-conference-pipeline-gains-focus-93CH-5059146"
+     "title": "InterGroup raises annual salary for president and COO David C. Gonzalez",
+     "published": "2026-12-01 16:52:37",
+     "link": "https://www.investing.com/news/sec-filings/intergroup-raises-annual-salary-for-president-and-coo-david-c-gonzalez-93CH-5059255"
     },
     {
-     "title": "Mexico analysts raise inflation and growth forecasts for 2026-27",
-     "published": "2026-12-01 15:50:21",
-     "link": "https://www.investing.com/news/economy-news/mexico-analysts-raise-inflation-and-growth-forecasts-for-202627-93CH-5059145"
+     "title": "Sunbelt Rentals options signal 5.2% move ahead of earnings",
+     "published": "2026-12-01 16:52:10",
+     "link": "https://www.investing.com/news/stock-market-news/sunbelt-rentals-options-signal-52-move-ahead-of-earnings-93CH-5059254"
     },
     {
-     "title": "Greece stocks higher at close of trade; Athens General Composite up 1.61%",
-     "published": "2026-12-01 15:50:04",
-     "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-161-5059144"
+     "title": "Academy Sports options signal 7.6% move around Dec. 8 earnings",
+     "published": "2026-12-01 16:51:13",
+     "link": "https://www.investing.com/news/stock-market-news/academy-sports-options-signal-76-move-around-dec-8-earnings-93CH-5059253"
     },
     {
-     "title": "US Supreme Court scrutinizes Alaska\u2019s seizure of man\u2019s plane over smuggled beers",
-     "published": "2026-12-01 15:49:15",
-     "link": "https://www.investing.com/news/economy-news/excessive-punishment-us-supreme-court-weighs-seizure-of-plane-over-smuggled-beers-5057981"
+     "title": "Synopsys options imply 7.5% move around Dec. 8 earnings",
+     "published": "2026-12-01 16:50:17",
+     "link": "https://www.investing.com/news/stock-market-news/synopsys-options-imply-75-move-around-dec-8-earnings-93CH-5059251"
     },
     {
-     "title": "Iran will soon carry out plans to counter US blockade, Guards\u2019 navy official says",
-     "published": "2026-12-01 15:48:31",
-     "link": "https://www.investing.com/news/commodities-news/iran-will-soon-carry-out-plans-to-counter-us-blockade-guards-navy-official-says-5059143"
+     "title": "Guardant Health at Piper Sandler conference: shield gains momentum",
+     "published": "2026-12-01 16:49:56",
+     "link": "https://www.investing.com/news/transcripts/guardant-health-at-piper-sandler-conference-shield-gains-momentum-93CH-5059250"
     }
    ]
   },
@@ -235,15 +235,28 @@
      "published": "Tue, 01 Dec 2026 15:20:51 GMT"
     },
     {
+     "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+     "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+     "summary": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+     "published": "Tue, 01 Dec 2026 16:51:39 GMT"
+    },
+    {
      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
      "title": "Job openings rose in October to highest level in more than two years",
      "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
-     "published": "Tue, 01 Dec 2026 16:01:39 GMT"
+     "published": "Tue, 01 Dec 2026 17:01:17 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-     "title": "Democrats elect Chuck Schumer as Senate majority leader over Chris Van Hollen",
-     "published": "Tue, 01 Dec 2026 15:58:34 GMT"
+     "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+     "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+     "summary": "SpaceX and CoreWeave are turning to special-purpose vehicles and chip-backed loans as AI financing expands beyond corporate bonds.",
+     "published": "Tue, 01 Dec 2026 16:51:28 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+     "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+     "summary": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
+     "published": "Tue, 01 Dec 2026 16:57:54 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
@@ -262,18 +275,6 @@
      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
      "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
      "published": "Tue, 01 Dec 2026 14:32:54 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
-     "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
-     "summary": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
-     "published": "Tue, 01 Dec 2026 14:20:23 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html",
-     "title": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
-     "summary": "Two indices from JLL measuring bid intensity and credit intensity tell the inside story of how investors are thinking about future deals.",
-     "published": "Tue, 01 Dec 2026 13:32:24 GMT"
     }
    ]
   },
@@ -282,9 +283,9 @@
    "items": [
     {
      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-     "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 15:52:12 GMT"
+     "published": "Tue, 01 Dec 2026 17:00:47 GMT"
     },
     {
      "title": "Ford to end car production in Germany after more than 100 years",
@@ -296,7 +297,7 @@
      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
      "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
      "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 15:29:23 GMT"
+     "published": "Tue, 01 Dec 2026 16:28:02 GMT"
     },
     {
      "title": "How Nvidia became a money-making machine worth trillions",
@@ -326,7 +327,7 @@
      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
      "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
      "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 09:43:07 GMT"
+     "published": "Tue, 01 Dec 2026 16:46:54 GMT"
     }
    ]
   },
@@ -387,6 +388,30 @@
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
     {
+     "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 16:39:00 GMT"
+    },
+    {
+     "title": "Don\u2019t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 16:13:00 GMT"
+    },
+    {
+     "title": "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 16:08:00 GMT"
+    },
+    {
+     "title": "More dads are using paternity leave to save their families thousands of dollars \u2014 but they still have to win the \u2018boss lottery\u2019",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 16:03:00 GMT"
+    },
+    {
      "title": "Job openings hit 2\u00bd-year high. Is hiring also on the upswing?",
      "summary": "",
      "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
@@ -409,30 +434,6 @@
      "summary": "",
      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
      "published": "Tue, 01 Dec 2026 15:20:00 GMT"
-    },
-    {
-     "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 15:15:00 GMT"
-    },
-    {
-     "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents\u2019 Christmas flights and hotel. Is that fair?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 15:15:00 GMT"
-    },
-    {
-     "title": "Trump reportedly wants a U.S. stake in Nvidia. Here\u2019s how past bets have paid off.",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 15:10:00 GMT"
-    },
-    {
-     "title": "Bloom Energy\u2019s stock is surging as investors cheer a possible SpaceX deal",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 15:06:00 GMT"
     }
    ]
   }
