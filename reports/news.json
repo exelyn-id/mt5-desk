@@ -1,73 +1,7 @@
 {
- "fetched_at": "2026-12-01T07:31:49+00:00",
+ "fetched_at": "2026-12-01T08:01:16+00:00",
  "calendar": {
-  "upcoming_high_impact": [
-   {
-    "title": "RBA Gov Bullock Speaks",
-    "country": "AUD",
-    "date": "2026-12-01T03:15:00-05:00",
-    "impact": "High",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "title": "GDP q/q",
-    "country": "AUD",
-    "date": "2026-12-01T19:30:00-05:00",
-    "impact": "High",
-    "forecast": "0.5%",
-    "previous": "0.4%"
-   },
-   {
-    "title": "CPI m/m",
-    "country": "CHF",
-    "date": "2026-12-02T02:30:00-05:00",
-    "impact": "High",
-    "forecast": "-0.2%",
-    "previous": "0.2%"
-   },
-   {
-    "title": "Employment Change",
-    "country": "CAD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "19.2K",
-    "previous": "-4.7K"
-   },
-   {
-    "title": "Unemployment Rate",
-    "country": "CAD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "6.7%",
-    "previous": "6.7%"
-   },
-   {
-    "title": "Average Hourly Earnings m/m",
-    "country": "USD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "0.3%",
-    "previous": "0.4%"
-   },
-   {
-    "title": "Non-Farm Employment Change",
-    "country": "USD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "94K",
-    "previous": "165K"
-   },
-   {
-    "title": "Unemployment Rate",
-    "country": "USD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "4.1%",
-    "previous": "4.1%"
-   }
-  ],
-  "total": 107
+  "error": "HTTP Error 429: Too Many Requests"
  },
  "feeds": {
   "dailyfx": {
@@ -184,44 +118,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "FINAL HOUR: Get InvestingPro and new AI picks for 60% off before Cyber Monday ends",
-     "published": "2026-12-01 07:06:12",
-     "link": "https://www.investing.com/news/stock-market-news/final-hour-get-investingpro-and-new-ai-picks-for-60-off-before-cyber-monday-ends-5057563"
+     "title": "Vor Biopharma stock initiated at Outperform by RBC Capital on MG drug potential",
+     "published": "2026-12-01 07:54:54",
+     "link": "https://www.investing.com/news/analyst-ratings/vor-biopharma-stock-initiated-at-outperform-by-rbc-capital-on-mg-drug-potential-93CH-5057623"
     },
     {
-     "title": "UK annual house price growth stalls in November, Nationwide says",
-     "published": "2026-12-01 07:05:53",
-     "link": "https://www.investing.com/news/economic-indicators/uk-annual-house-price-growth-stalls-in-november-nationwide-says-5057562"
+     "title": "Analysis-Toyota and Hyundai risk getting squeezed by \u2019Made in Europe\u2019 rules aimed at China",
+     "published": "2026-12-01 07:54:19",
+     "link": "https://www.investing.com/news/stock-market-news/analysistoyota-and-hyundai-risk-getting-squeezed-by-made-in-europe-rules-aimed-at-china-5057622"
     },
     {
-     "title": "Japan stocks higher at close of trade; Nikkei 225 up 0.46%",
-     "published": "2026-12-01 07:05:04",
-     "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-046-5057561"
+     "title": "Greencore raises annual dividend 92% as operating profit jumps 24%",
+     "published": "2026-12-01 07:51:31",
+     "link": "https://www.investing.com/news/earnings/greencore-raises-annual-dividend-92-as-operating-profit-jumps-24-5057620"
     },
     {
-     "title": "USA Compression director buys $119,900 in common units",
-     "published": "2026-12-01 07:00:49",
-     "link": "https://www.investing.com/news/insider-trading-news/usa-compression-director-buys-119900-in-common-units-93CH-5057557"
+     "title": "HSBC upgrades CEMEX stock rating to Buy on valuation pullback",
+     "published": "2026-12-01 07:48:59",
+     "link": "https://www.investing.com/news/analyst-ratings/hsbc-upgrades-cemex-stock-rating-to-buy-on-valuation-pullback-93CH-5057616"
     },
     {
-     "title": "Paycom Software officer sells $319,136 in company stock",
-     "published": "2026-12-01 07:00:49",
-     "link": "https://www.investing.com/news/insider-trading-news/paycom-software-officer-sells-319136-in-company-stock-93CH-5057558"
+     "title": "Spain\u2019s Vox calls for deportations ahead of coalition talks with election winner PP",
+     "published": "2026-12-01 07:48:16",
+     "link": "https://www.investing.com/news/economy-news/spains-conservatives-win-election-as-farright-surge-reverberates-across-europe-5055252"
     },
     {
-     "title": "Sovereign fund Danantara Indonesia\u2019s chief investment officer steps down",
-     "published": "2026-12-01 07:00:28",
-     "link": "https://www.investing.com/news/stock-market-news/sovereign-fund-danantara-indonesiaschief-investment-officer-steps-down-5057555"
+     "title": "Circle Internet Group officer sells $27,023 in class A stock",
+     "published": "2026-12-01 07:46:12",
+     "link": "https://www.investing.com/news/insider-trading-news/circle-internet-group-officer-sells-27023-in-class-a-stock-93CH-5057614"
     },
     {
-     "title": "Compagnie des Alpes posts 14% EBITDA rise in fiscal 2026",
-     "published": "2026-12-01 06:57:23",
-     "link": "https://www.investing.com/news/stock-market-news/compagnie-des-alpes-posts-14-ebitda-rise-in-fiscal-2026-93CH-5057550"
+     "title": "Best Buy legal chief sells $682,014 in company stock",
+     "published": "2026-12-01 07:45:56",
+     "link": "https://www.investing.com/news/insider-trading-news/best-buy-legal-chief-sells-682014-in-company-stock-93CH-5057613"
     },
     {
-     "title": "Jefferies downgrades Mattel stock rating to Hold on shrinking brands",
-     "published": "2026-12-01 06:55:00",
-     "link": "https://www.investing.com/news/analyst-ratings/jefferies-downgrades-mattel-stock-rating-to-hold-on-shrinking-brands-93CH-5057547"
+     "title": "Samsara officer Adam Eltoukhy sells $265,490 in common stock",
+     "published": "2026-12-01 07:45:53",
+     "link": "https://www.investing.com/news/insider-trading-news/samsara-officer-adam-eltoukhy-sells-265490-in-common-stock-93CH-5057612"
     }
    ]
   },
@@ -285,7 +219,7 @@
      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 07:27:36 GMT"
+     "published": "Tue, 01 Dec 2026 07:59:30 GMT"
     },
     {
      "title": "How gaming chip maker Nvidia became an AI giant worth trillions \u2013 in charts",
@@ -297,7 +231,7 @@
      "title": "Thames Water's lenders submit last ditch rescue plan",
      "summary": "The lenders offer to write off 40% of Thames Water's \u00a317bn debt, inject new funds and set aside \u00a31.5bn to pay for future fines.",
      "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 07:24:33 GMT"
+     "published": "Tue, 01 Dec 2026 07:46:15 GMT"
     },
     {
      "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
@@ -306,16 +240,16 @@
      "published": "Tue, 01 Dec 2026 07:19:57 GMT"
     },
     {
-     "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-     "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-     "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 30 Nov 2026 10:17:10 GMT"
-    },
-    {
      "title": "US issues rare warning over risks of doing business in China",
      "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
      "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
      "published": "Tue, 01 Dec 2026 01:55:03 GMT"
+    },
+    {
+     "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+     "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+     "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 10:17:10 GMT"
     },
     {
      "title": "Should I fix my energy bill? Four things to consider as prices soar",
