@@ -17,7 +17,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import MetaTrader5 as mt5
 
+import events
 import guard
+import method
 
 MAGIC = 20261127
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -86,7 +88,23 @@ def main():
         out["atr_m15"] = round(atr, 6)
         out["stop_in_atr"] = round(abs(trig - sl) / atr, 2) if atr else None
 
-    ok, why, gstats = guard.check(mt5)
+    _bars = [{"open": r["open"], "high": r["high"], "low": r["low"], "close": r["close"]}
+             for r in atr_bars] if atr_bars is not None and len(atr_bars) > 20 else []
+    _atr = out.get("atr_m15")
+    _touches = method.touches(_bars, trig, side, atr=_atr) if _bars else None
+    out["touches"] = _touches
+    if _touches is not None and _touches >= method.REJECT_TOUCHES:
+        out["stage"] = "blocked: level already tested %d times (v2 R1)" % _touches
+        return out
+
+    cur = method.currencies(sym)
+    ev_blocked, ev_why, _ = events.blackout(cur)
+    out["events"] = {"currencies": cur, "blocked": ev_blocked, "reason": ev_why}
+    if ev_blocked:
+        out["stage"] = "blocked: " + ev_why
+        return out
+
+    ok, why, gstats = guard.check(mt5, sym, side, extra_risk=acct.equity * risk)
     out["daily"] = gstats
     if not ok:
         out["stage"] = "blocked: " + why
@@ -136,7 +154,10 @@ def main():
     meta[str(res.order)] = {"symbol": sym, "side": side, "entry": float(round(trig, d)),
                             "r_distance": dist, "opened_at": time.time(),
                             "sl0": sl, "tp0": tp, "source": "pending",
-                            "pending_order": res.order}
+                            "pending_order": res.order, "max_r": 0.0,
+                            "method": {"rule_version": method.RULE_VERSION,
+                                       "touches": _touches,
+                                       "factor": method.factor_of(sym, side)}}
     try:
         os.makedirs(os.path.dirname(META) or ".", exist_ok=True)
         with open(META, "w") as f:
