@@ -4,41 +4,31 @@
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 932.32,
-    "balance": 903.55,
+    "equity": 877.72,
+    "balance": 858.4,
     "currency": "USD",
     "leverage": 2000,
     "trade_allowed": true
   },
   "state": {
     "day": "2026-12-01",
-    "day_start_equity": 932.32,
+    "day_start_equity": 877.72,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
   "positions": [
-    "TradePosition(ticket=5542815154, time=1796141024, time_msc=1796141024314, time_update=1796141024, time_update_msc=1796141024314, type=0, magic=20261127, identifier=5542815154, reason=3, volume=0.14, price_open=422.20000000000005, sl=419.07, tp=429.04, price_current=422.95, swap=0.0, profit=10.5, symbol='TSLAm', comment='hermes-break', external_id='')",
-    "TradePosition(ticket=5543497211, time=1796142673, time_msc=1796142673066, time_update=1796142673, time_update_msc=1796142673066, type=0, magic=20261127, identifier=5543497211, reason=3, volume=0.07, price_open=86.239, sl=85.594, tp=87.657, price_current=86.5, swap=0.0, profit=18.27, symbol='USOILm', comment='hermes-break', external_id='')"
+    "TradePosition(ticket=5542815154, time=1796141024, time_msc=1796141024314, time_update=1796141024, time_update_msc=1796141024314, type=0, magic=20261127, identifier=5542815154, reason=3, volume=0.14, price_open=422.20000000000005, sl=419.07, tp=429.04, price_current=423.58, swap=0.0, profit=19.32, symbol='TSLAm', comment='hermes-break', external_id='')"
   ],
   "orders": [],
   "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
     "history_probe": {
-      "wide": 61,
-      "today": 10
+      "wide": 62,
+      "today": 11
     },
     "server_offset_h": 0.0,
     "recent_deals": [
-      {
-        "t": "11-30 11:38",
-        "sym": "USDJPYm",
-        "entry": 1,
-        "dir": "sell",
-        "vol": 0.65,
-        "profit": -42.34,
-        "cmt": "[sl 159.659]"
-      },
       {
         "t": "11-30 13:39",
         "sym": "EURUSDm",
@@ -173,26 +163,36 @@
         "vol": 0.07,
         "profit": 0.0,
         "cmt": "hermes-break"
+      },
+      {
+        "t": "12-01 17:01",
+        "sym": "USOILm",
+        "entry": 1,
+        "dir": "sell",
+        "vol": 0.07,
+        "profit": -45.15,
+        "cmt": "[sl 85.594]"
       }
     ],
     "entries_today": 6,
-    "closed_today": 4,
+    "closed_today": 5,
     "results_today": [
       12.9,
       2.35,
       -55.57,
-      2.44
+      2.44,
+      -45.15
     ],
-    "loss_streak": 0,
+    "loss_streak": 1,
     "wins": 3,
-    "losses": 1,
-    "net_today": -37.88,
-    "open_positions": 2,
+    "losses": 2,
+    "net_today": -83.03,
+    "open_positions": 1,
     "pending_orders": 0,
-    "balance": 903.55,
-    "equity": 931.97,
+    "balance": 858.4,
+    "equity": 877.44,
     "day_start_balance_est": 941.43,
-    "last_entry_age_min": 3.2,
+    "last_entry_age_min": 38.0,
     "open_risks": [
       {
         "symbol": "TSLAm",
@@ -200,19 +200,12 @@
         "risk": 43.82,
         "factor": "netral",
         "kind": "position"
-      },
-      {
-        "symbol": "USOILm",
-        "side": "BUY",
-        "risk": 45.15,
-        "factor": "netral",
-        "kind": "position"
       }
     ],
     "heat_by_factor": {
-      "netral": 88.97
+      "netral": 43.82
     },
-    "heat_total_pct": 9.55
+    "heat_total_pct": 4.99
   },
   "calendar_probe": {
     "blocked": false,
@@ -220,10 +213,10 @@
     "checked": 107,
     "error": null
   },
-  "day_drawdown": 0.0097,
+  "day_drawdown": 0.0677,
   "day_baseline": {
     "used": 941.43,
-    "from_state": 932.32,
+    "from_state": 877.72,
     "source": "balance minus realised today"
   },
   "exits_only": true
