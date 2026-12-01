@@ -180,6 +180,12 @@
     "heat_by_factor": {},
     "heat_total_pct": 0.0
   },
+  "calendar_probe": {
+    "blocked": false,
+    "reason": "ok",
+    "checked": 107,
+    "error": null
+  },
   "day_drawdown": 0.0,
   "day_baseline": {
     "used": 941.43,
