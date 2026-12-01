@@ -24,5 +24,30 @@
       "factor": "netral"
     },
     "max_r": 0.442
+  },
+  "5543991138": {
+    "symbol": "USTECm",
+    "side": "BUY",
+    "entry": 27501.21,
+    "r_distance": 167.70000000000073,
+    "opened_at": 1796145688.9928927,
+    "sl0": 27333.51,
+    "tp0": 27870.12,
+    "source": "breakout_pending",
+    "pending_order": 5543991138,
+    "method": {
+      "rule_version": "v2",
+      "bqs": 80.0,
+      "bqs_parts": {
+        "touches": 0,
+        "h1_aligned_strong": 30,
+        "fresh_level": 25,
+        "day_extreme": 15,
+        "cheap_spread": 10
+      },
+      "touches": 0,
+      "factor": "netral"
+    },
+    "max_r": 0.0
   }
 }
