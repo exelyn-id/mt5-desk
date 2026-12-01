@@ -20,12 +20,147 @@
   "orders": [],
   "exit_actions": [],
   "daily": {
-    "history_window": null,
+    "history_window": "epoch filter over 4 days",
+    "recent_deals": [
+      {
+        "t": "11-27 11:51",
+        "sym": "USTECm",
+        "entry": 0,
+        "dir": "buy",
+        "vol": 1.66,
+        "profit": 0.0,
+        "cmt": "hermes-disc"
+      },
+      {
+        "t": "11-27 11:58",
+        "sym": "USTECm",
+        "entry": 1,
+        "dir": "sell",
+        "vol": 1.19,
+        "profit": 48.35,
+        "cmt": "hermes-trim"
+      },
+      {
+        "t": "11-27 14:24",
+        "sym": "USTECm",
+        "entry": 1,
+        "dir": "sell",
+        "vol": 0.47,
+        "profit": 2.12,
+        "cmt": "[sl 26574.67]"
+      },
+      {
+        "t": "11-27 15:36",
+        "sym": "USDJPYm",
+        "entry": 0,
+        "dir": "buy",
+        "vol": 0.9,
+        "profit": 0.0,
+        "cmt": "hermes-break"
+      },
+      {
+        "t": "11-27 15:47",
+        "sym": "EURUSDm",
+        "entry": 0,
+        "dir": "sell",
+        "vol": 0.39,
+        "profit": 0.0,
+        "cmt": "hermes-break"
+      },
+      {
+        "t": "11-27 16:37",
+        "sym": "USDJPYm",
+        "entry": 1,
+        "dir": "sell",
+        "vol": 0.9,
+        "profit": -47.96,
+        "cmt": "[sl 159.501]"
+      },
+      {
+        "t": "11-27 17:29",
+        "sym": "EURUSDm",
+        "entry": 1,
+        "dir": "buy",
+        "vol": 0.39,
+        "profit": -20.28,
+        "cmt": "hermes-timeout"
+      },
+      {
+        "t": "11-30 09:31",
+        "sym": "AUDUSDm",
+        "entry": 0,
+        "dir": "sell",
+        "vol": 0.56,
+        "profit": 0.0,
+        "cmt": "hermes-break"
+      },
+      {
+        "t": "11-30 09:57",
+        "sym": "USDJPYm",
+        "entry": 0,
+        "dir": "buy",
+        "vol": 0.65,
+        "profit": 0.0,
+        "cmt": "hermes-break"
+      },
+      {
+        "t": "11-30 11:38",
+        "sym": "USDJPYm",
+        "entry": 1,
+        "dir": "sell",
+        "vol": 0.65,
+        "profit": -42.34,
+        "cmt": "[sl 159.659]"
+      },
+      {
+        "t": "11-30 13:39",
+        "sym": "EURUSDm",
+        "entry": 0,
+        "dir": "sell",
+        "vol": 0.48,
+        "profit": 0.0,
+        "cmt": "hermes-break"
+      },
+      {
+        "t": "11-30 13:39",
+        "sym": "AUDUSDm",
+        "entry": 1,
+        "dir": "buy",
+        "vol": 0.56,
+        "profit": 91.84,
+        "cmt": "[tp 0.66014]"
+      },
+      {
+        "t": "11-30 16:34",
+        "sym": "EURUSDm",
+        "entry": 1,
+        "dir": "buy",
+        "vol": 0.48,
+        "profit": 96.0,
+        "cmt": "[tp 1.08709]"
+      },
+      {
+        "t": "11-30 18:31",
+        "sym": "BTCUSDm",
+        "entry": 0,
+        "dir": "sell",
+        "vol": 0.08,
+        "profit": 0.0,
+        "cmt": "hermes-break"
+      },
+      {
+        "t": "11-30 21:59",
+        "sym": "BTCUSDm",
+        "entry": 1,
+        "dir": "buy",
+        "vol": 0.08,
+        "profit": -49.09,
+        "cmt": "[sl 58944.91]"
+      }
+    ],
     "history_probe": {
-      "naive": 0,
-      "aware": 0,
-      "naive_4d": 31,
-      "aware_4d": 31
+      "wide_4d": 25,
+      "today": 0
     },
     "entries_today": 0,
     "closed_today": 0,
