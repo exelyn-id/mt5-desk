@@ -4,7 +4,7 @@
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 941.43,
+    "equity": 960.91,
     "balance": 941.43,
     "currency": "USD",
     "leverage": 2000,
@@ -12,32 +12,25 @@
   },
   "state": {
     "day": "2026-12-01",
-    "day_start_equity": 941.43,
+    "day_start_equity": 960.91,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
-  "positions": [],
+  "positions": [
+    "TradePosition(ticket=5539430234, time=1796121643, time_msc=1796121643092, time_update=1796121643, time_update_msc=1796121643092, type=0, magic=20261127, identifier=5539430234, reason=3, volume=37.15, price_open=60787.6, sl=60585.1, tp=61233.1, price_current=60871.4, swap=0.0, profit=19.48, symbol='JP225m', comment='hermes-break', external_id='')"
+  ],
   "orders": [
-    "TradeOrder(ticket=5539430234, time_setup=1796114267, time_setup_msc=1796114267882, time_done=0, time_done_msc=0, time_expiration=1796125020, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=37.15, volume_current=37.15, price_open=60787.6, sl=60585.1, tp=61233.1, price_current=60744.5, price_stoplimit=0.0, symbol='JP225m', comment='hermes-break', external_id='')"
+    "TradeOrder(ticket=5540251802, time_setup=1796122902, time_setup_msc=1796122902903, time_done=0, time_done_msc=0, time_expiration=1796133660, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.62, volume_current=0.62, price_open=27312.49, sl=27234.31, tp=27484.5, price_current=27291.41, price_stoplimit=0.0, symbol='USTECm', comment='hermes-break', external_id='')"
   ],
   "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
     "history_probe": {
-      "wide": 51,
-      "today": 0
+      "wide": 52,
+      "today": 1
     },
     "server_offset_h": -0.0,
     "recent_deals": [
-      {
-        "t": "11-27 11:51",
-        "sym": "USTECm",
-        "entry": 0,
-        "dir": "buy",
-        "vol": 1.66,
-        "profit": 0.0,
-        "cmt": "hermes-disc"
-      },
       {
         "t": "11-27 11:58",
         "sym": "USTECm",
@@ -163,34 +156,50 @@
         "vol": 0.08,
         "profit": -49.09,
         "cmt": "[sl 58944.91]"
+      },
+      {
+        "t": "12-01 10:40",
+        "sym": "JP225m",
+        "entry": 0,
+        "dir": "buy",
+        "vol": 37.15,
+        "profit": 0.0,
+        "cmt": "hermes-break"
       }
     ],
-    "entries_today": 0,
+    "entries_today": 1,
     "closed_today": 0,
     "results_today": [],
     "loss_streak": 0,
     "wins": 0,
     "losses": 0,
     "net_today": 0,
-    "open_positions": 0,
+    "open_positions": 1,
     "pending_orders": 1,
     "balance": 941.43,
-    "equity": 941.43,
+    "equity": 960.91,
     "day_start_balance_est": 941.43,
-    "last_entry_age_min": null,
+    "last_entry_age_min": 26.5,
     "open_risks": [
       {
         "symbol": "JP225m",
         "side": "BUY",
-        "risk": 47.09,
+        "risk": 47.08,
+        "factor": "netral",
+        "kind": "position"
+      },
+      {
+        "symbol": "USTECm",
+        "side": "BUY",
+        "risk": 48.47,
         "factor": "netral",
         "kind": "pending"
       }
     ],
     "heat_by_factor": {
-      "netral": 47.09
+      "netral": 95.55
     },
-    "heat_total_pct": 5.0
+    "heat_total_pct": 9.94
   },
   "calendar_probe": {
     "blocked": false,
@@ -198,10 +207,10 @@
     "checked": 107,
     "error": null
   },
-  "day_drawdown": 0.0,
+  "day_drawdown": -0.0207,
   "day_baseline": {
     "used": 941.43,
-    "from_state": 941.43,
+    "from_state": 960.91,
     "source": "balance minus realised today"
   },
   "exits_only": true
