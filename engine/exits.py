@@ -10,12 +10,17 @@ import json
 import os
 import time
 
+import events
+import method
+
 MAGIC = 20261127
 MAX_MINUTES = int(os.environ.get("TIME_STOP_MIN", "90"))
 TRAIL_ATR = float(os.environ.get("TRAIL_ATR", "1.5"))
 BE_AT = float(os.environ.get("BE_AT_R", "1.0"))
 TRAIL_AT = float(os.environ.get("TRAIL_AT_R", "1.5"))
 STALE_AT = float(os.environ.get("STALE_AT_R", "0.3"))
+GIVEBACK_AT = float(os.environ.get("GIVEBACK_AT_R", "0.6"))
+GIVEBACK_BELOW = float(os.environ.get("GIVEBACK_BELOW_R", "0.15"))
 
 
 def _d(o):
@@ -32,13 +37,6 @@ def _d(o):
         return dict(o)
     except Exception:
         return {}
-
-
-def _num(x):
-    try:
-        return float(x or 0)
-    except Exception:
-        return 0.0
 
 
 def _load(path):
@@ -108,7 +106,6 @@ def manage(mt5, meta_path, atr_tf, bars_fn, dry_run=False):
         p = _d(pos) or {"ticket": pos.ticket, "symbol": pos.symbol, "type": pos.type,
                         "volume": pos.volume, "price_open": pos.price_open,
                         "price_current": getattr(pos, "price_current", None),
-                        "time": getattr(pos, "time", None),
                         "magic": getattr(pos, "magic", 0),
                         "sl": pos.sl, "tp": pos.tp, "profit": pos.profit}
         if p.get("magic") not in (MAGIC, None) and p.get("magic") != 0:
@@ -137,14 +134,8 @@ def manage(mt5, meta_path, atr_tf, bars_fn, dry_run=False):
         from ta import atr as _atr
         a = _atr(bars) if bars else None
 
-        # 1) time stop for a trade that never worked. Age from the LATER of the
-        # recorded stamp and the broker's own position time: a pending order can
-        # rest for hours before it fills, and when the meta record is missing the
-        # old code fell back to `now`, so the time stop was silently dead.
-        opened_at = max(_num(m.get("opened_at")), _num(p.get("time"))) or now
-        age_min = (now - opened_at) / 60.0
-        if not (0 <= age_min < 60 * 24 * 14):
-            age_min = 0.0
+        # 1) time stop for a trade that never worked
+        age_min = (now - m.get("opened_at", now)) / 60.0
         if age_min >= MAX_MINUTES and r_now < STALE_AT:
             if dry_run:
                 info.update({"action": "would_close_stale", "age_min": round(age_min, 1)})
@@ -152,6 +143,36 @@ def manage(mt5, meta_path, atr_tf, bars_fn, dry_run=False):
                 continue
             req, res = _close(mt5, pos, "hermes-timeout")
             info.update({"action": "close_stale", "age_min": round(age_min, 1),
+                         "result": res})
+            actions.append(info)
+            continue
+
+        # 1b) protect a winner that turns around (v2 R7)
+        prev_max = float(m.get("max_r") or 0.0)
+        if r_now > prev_max:
+            prev_max = r_now
+            m["max_r"] = round(prev_max, 3)
+            meta[ticket] = m
+        if prev_max >= GIVEBACK_AT and r_now < GIVEBACK_BELOW:
+            if dry_run:
+                info.update({"action": "would_close_giveback", "max_r": round(prev_max, 2)})
+                actions.append(info)
+                continue
+            req, res = _close(mt5, pos, "hermes-giveback")
+            info.update({"action": "close_giveback", "max_r": round(prev_max, 2),
+                         "result": res})
+            actions.append(info)
+            continue
+
+        # 1c) never carry a position through a major print (v2 R5)
+        soon, ev = events.major_within(method.currencies(p["symbol"]))
+        if soon:
+            if dry_run:
+                info.update({"action": "would_close_event", "event": (ev or {}).get("title")})
+                actions.append(info)
+                continue
+            req, res = _close(mt5, pos, "hermes-event")
+            info.update({"action": "close_event", "event": (ev or {}).get("title"),
                          "result": res})
             actions.append(info)
             continue
@@ -185,19 +206,13 @@ def manage(mt5, meta_path, atr_tf, bars_fn, dry_run=False):
                              "atr": round(a, 6), "result": res})
                 actions.append(info)
 
-    open_tickets = {str(x.ticket) for x in (mt5.positions_get() or [])}
+    live = {str(x.ticket) for x in (mt5.positions_get() or [])}
     try:
-        live_orders = {str(x.ticket) for x in (mt5.orders_get() or [])}
+        live |= {str(o.ticket) for o in (mt5.orders_get() or [])}
     except Exception:
-        live_orders = set()
+        pass
     for k in list(meta.keys()):
-        if k in open_tickets or k in live_orders:
-            continue
-        # An armed pending order is not a position yet, and a run that saw no
-        # positions at all (terminal mid-restart) must not erase the record of a
-        # live trade. Drop a record only when it is neither, and a day old.
-        stamp = _num((meta.get(k) or {}).get("opened_at"))
-        if stamp and (now - stamp) > 86400:
+        if k not in live:
             meta.pop(k, None)
     _save(meta_path, meta)
     return actions
