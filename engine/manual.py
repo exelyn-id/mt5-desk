@@ -13,7 +13,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import MetaTrader5 as mt5
 
+import events
 import guard
+import method
 
 MAGIC = 20261127
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -67,7 +69,14 @@ def main():
             out["existing"] = {"ticket": p.ticket, "volume": p.volume, "profit": p.profit}
             return out
 
-    ok, why, gstats = guard.check(mt5)
+    cur = method.currencies(sym)
+    ev_blocked, ev_why, _ = events.blackout(cur)
+    out["events"] = {"currencies": cur, "blocked": ev_blocked, "reason": ev_why}
+    if ev_blocked:
+        out["stage"] = "blocked: " + ev_why
+        return out
+
+    ok, why, gstats = guard.check(mt5, sym, side, extra_risk=acct.equity * risk_frac)
     out["daily"] = gstats
     if not ok:
         out["stage"] = "blocked: " + why
