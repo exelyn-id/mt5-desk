@@ -281,4 +281,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add reports/ state/ 2>/dev/null
           git commit -m "engine probe $(date -u +%FT%TZ)" || echo "nothing to commit"
-          git push || echo "push failed"
+          # a queued run checks out an older SHA, so its push is rejected unless
+          # it rebases first - and that rejection used to be swallowed silently
+          git pull --rebase --autostash origin main || true
+          git push || (git pull --rebase --autostash origin main && sleep 2 && git push) || echo "push failed"
