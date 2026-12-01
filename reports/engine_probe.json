@@ -4,42 +4,32 @@
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 971.48,
-    "balance": 954.33,
+    "equity": 956.68,
+    "balance": 956.68,
     "currency": "USD",
     "leverage": 2000,
     "trade_allowed": true
   },
   "state": {
     "day": "2026-12-01",
-    "day_start_equity": 971.48,
+    "day_start_equity": 956.68,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
-  "positions": [
-    "TradePosition(ticket=5539430234, time=1796121643, time_msc=1796121643092, time_update=1796121643, time_update_msc=1796121643092, type=0, magic=20261127, identifier=5539430234, reason=3, volume=37.15, price_open=60787.6, sl=60797.7, tp=61233.1, price_current=60861.4, swap=0.0, profit=17.15, symbol='JP225m', comment='hermes-break', external_id='')"
-  ],
+  "positions": [],
   "orders": [
-    "TradeOrder(ticket=5541230284, time_setup=1796130165, time_setup_msc=1796130165051, time_done=0, time_done_msc=0, time_expiration=1796140920, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.62, volume_current=0.62, price_open=27406.93, sl=27323.98, tp=27589.41, price_current=27206.16, price_stoplimit=0.0, symbol='USTECm', comment='hermes-break', external_id='')"
+    "TradeOrder(ticket=5541230284, time_setup=1796130165, time_setup_msc=1796130165051, time_done=0, time_done_msc=0, time_expiration=1796140920, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.62, volume_current=0.62, price_open=27406.93, sl=27323.98, tp=27589.41, price_current=27219.41, price_stoplimit=0.0, symbol='USTECm', comment='hermes-break', external_id='')",
+    "TradeOrder(ticket=5541674234, time_setup=1796132757, time_setup_msc=1796132757715, time_done=0, time_done_msc=0, time_expiration=1796143500, type=5, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.46, volume_current=0.46, price_open=1.63843, sl=1.64001, tp=1.63497, price_current=1.6389200000000002, price_stoplimit=0.0, symbol='EURAUDm', comment='hermes-break', external_id='')"
   ],
   "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
     "history_probe": {
-      "wide": 54,
-      "today": 3
+      "wide": 55,
+      "today": 4
     },
-    "server_offset_h": -0.0,
+    "server_offset_h": 0.0,
     "recent_deals": [
-      {
-        "t": "11-27 15:36",
-        "sym": "USDJPYm",
-        "entry": 0,
-        "dir": "buy",
-        "vol": 0.9,
-        "profit": 0.0,
-        "cmt": "hermes-break"
-      },
       {
         "t": "11-27 15:47",
         "sym": "EURUSDm",
@@ -165,6 +155,15 @@
         "vol": 0.62,
         "profit": 12.9,
         "cmt": "hermes-timeout"
+      },
+      {
+        "t": "12-01 13:39",
+        "sym": "JP225m",
+        "entry": 1,
+        "dir": "sell",
+        "vol": 37.15,
+        "profit": 2.35,
+        "cmt": "[sl 60797.7]"
       }
     ],
     "entries_today": 2,
@@ -174,32 +173,32 @@
     "wins": 0,
     "losses": 0,
     "net_today": 0,
-    "open_positions": 1,
-    "pending_orders": 1,
-    "balance": 954.33,
-    "equity": 971.48,
-    "day_start_balance_est": 954.33,
-    "last_entry_age_min": 148.2,
+    "open_positions": 0,
+    "pending_orders": 2,
+    "balance": 956.68,
+    "equity": 956.68,
+    "day_start_balance_est": 956.68,
+    "last_entry_age_min": 164.1,
     "open_risks": [
-      {
-        "symbol": "JP225m",
-        "side": "BUY",
-        "risk": 2.35,
-        "factor": "netral",
-        "kind": "position"
-      },
       {
         "symbol": "USTECm",
         "side": "BUY",
         "risk": 51.43,
         "factor": "netral",
         "kind": "pending"
+      },
+      {
+        "symbol": "EURAUDm",
+        "side": "SELL",
+        "risk": 48.31,
+        "factor": "netral",
+        "kind": "pending"
       }
     ],
     "heat_by_factor": {
-      "netral": 53.78
+      "netral": 99.74
     },
-    "heat_total_pct": 5.54
+    "heat_total_pct": 10.43
   },
   "calendar_probe": {
     "blocked": false,
@@ -207,10 +206,10 @@
     "checked": 107,
     "error": null
   },
-  "day_drawdown": -0.018,
+  "day_drawdown": 0.0,
   "day_baseline": {
-    "used": 954.33,
-    "from_state": 971.48,
+    "used": 956.68,
+    "from_state": 956.68,
     "source": "balance minus realised today"
   },
   "exits_only": true

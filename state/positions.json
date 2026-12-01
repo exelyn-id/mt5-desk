@@ -1,29 +1,4 @@
 {
-  "5539430234": {
-    "symbol": "JP225m",
-    "side": "BUY",
-    "entry": 60787.6,
-    "r_distance": 202.5,
-    "opened_at": 1796114267.993021,
-    "sl0": 60585.1,
-    "tp0": 61233.1,
-    "source": "breakout_pending",
-    "pending_order": 5539430234,
-    "method": {
-      "rule_version": "v2",
-      "bqs": 80.0,
-      "bqs_parts": {
-        "touches": 0,
-        "h1_aligned_strong": 30,
-        "fresh_level": 25,
-        "day_extreme": 15,
-        "cheap_spread": 10
-      },
-      "touches": 0,
-      "factor": "netral"
-    },
-    "max_r": 1.303
-  },
   "5541230284": {
     "symbol": "USTECm",
     "side": "BUY",
