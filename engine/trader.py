@@ -273,6 +273,14 @@ def main():
         out["blocked"] = dstats
         return out
 
+    # method v2 (R9): every entry must rest at a level as a pending order, so the
+    # runner's six-minute latency cannot move the entry price. The legacy market
+    # path stays available only behind an explicit flag.
+    if os.environ.get("ALLOW_MARKET_ENTRY", "0") != "1":
+        out["stage"] = "exits managed; entries only via arm/pending (method v2)"
+        out["method"] = {"rule_version": "v2", "market_entry_disabled": True}
+        return out
+
     open_syms = {p.get("symbol") for p in out["positions"]}
     ranked = []
     for name in CANDIDATES:
