@@ -1,62 +1,76 @@
 {
-  "stage": "exits managed; entries only via arm/pending (method v2)",
-  "execute": false,
+  "stage": "exits managed, entries skipped (EXITS_ONLY)",
+  "execute": true,
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 956.68,
-    "balance": 956.68,
+    "equity": 974.36,
+    "balance": 901.11,
     "currency": "USD",
     "leverage": 2000,
     "trade_allowed": true
   },
   "state": {
     "day": "2026-12-01",
-    "day_start_equity": 956.68,
+    "day_start_equity": 974.36,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
-  "positions": [],
-  "orders": [
-    "TradeOrder(ticket=5541230284, time_setup=1796130165, time_setup_msc=1796130165051, time_done=0, time_done_msc=0, time_expiration=1796140920, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.62, volume_current=0.62, price_open=27406.93, sl=27323.98, tp=27589.41, price_current=27215.91, price_stoplimit=0.0, symbol='USTECm', comment='hermes-break', external_id='')",
-    "TradeOrder(ticket=5541674234, time_setup=1796132757, time_setup_msc=1796132757715, time_done=0, time_done_msc=0, time_expiration=1796143500, type=5, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.46, volume_current=0.46, price_open=1.63843, sl=1.64001, tp=1.63497, price_current=1.63937, price_stoplimit=0.0, symbol='EURAUDm', comment='hermes-break', external_id='')"
+  "positions": [
+    "TradePosition(ticket=5541674234, time=1796136903, time_msc=1796136903923, time_update=1796136903, time_update_msc=1796136903923, type=1, magic=20261127, identifier=5541674234, reason=3, volume=0.46, price_open=1.63843, sl=1.64001, tp=1.63497, price_current=1.6360299999999999, swap=0.0, profit=73.25, symbol='EURAUDm', comment='hermes-break', external_id='')"
   ],
-  "exit_actions": [],
+  "orders": [],
+  "exit_actions": [
+    {
+      "ticket": "5541674234",
+      "symbol": "EURAUDm",
+      "r": 1.52,
+      "sl": 1.64001,
+      "tp": 1.63497,
+      "profit": 73.25,
+      "action": "breakeven",
+      "new_sl": 1.63835,
+      "result": {
+        "retcode": 10009,
+        "deal": 0,
+        "order": 0,
+        "volume": 0.46,
+        "price": 1.6360299999999999,
+        "bid": 1.63586,
+        "ask": 1.63603,
+        "comment": "ok",
+        "request_id": 2759105121,
+        "retcode_external": 0,
+        "request": [
+          6,
+          20261127,
+          0,
+          "EURAUDm",
+          0.0,
+          0.0,
+          0.0,
+          1.63835,
+          1.63497,
+          0,
+          0,
+          0,
+          0,
+          0,
+          "hermes-be",
+          5541674234,
+          0
+        ]
+      }
+    }
+  ],
   "daily": {
     "history_window": "epoch filter over 12 days",
     "history_probe": {
-      "wide": 55,
-      "today": 4
+      "wide": 58,
+      "today": 7
     },
     "server_offset_h": 0.0,
     "recent_deals": [
-      {
-        "t": "11-27 15:47",
-        "sym": "EURUSDm",
-        "entry": 0,
-        "dir": "sell",
-        "vol": 0.39,
-        "profit": 0.0,
-        "cmt": "hermes-break"
-      },
-      {
-        "t": "11-27 16:37",
-        "sym": "USDJPYm",
-        "entry": 1,
-        "dir": "sell",
-        "vol": 0.9,
-        "profit": -47.96,
-        "cmt": "[sl 159.501]"
-      },
-      {
-        "t": "11-27 17:29",
-        "sym": "EURUSDm",
-        "entry": 1,
-        "dir": "buy",
-        "vol": 0.39,
-        "profit": -20.28,
-        "cmt": "hermes-timeout"
-      },
       {
         "t": "11-30 09:31",
         "sym": "AUDUSDm",
@@ -164,44 +178,65 @@
         "vol": 37.15,
         "profit": 2.35,
         "cmt": "[sl 60797.7]"
+      },
+      {
+        "t": "12-01 14:55",
+        "sym": "EURAUDm",
+        "entry": 0,
+        "dir": "sell",
+        "vol": 0.46,
+        "profit": 0.0,
+        "cmt": "hermes-break"
+      },
+      {
+        "t": "12-01 14:58",
+        "sym": "USTECm",
+        "entry": 0,
+        "dir": "buy",
+        "vol": 0.62,
+        "profit": 0.0,
+        "cmt": "hermes-break"
+      },
+      {
+        "t": "12-01 15:00",
+        "sym": "USTECm",
+        "entry": 1,
+        "dir": "sell",
+        "vol": 0.62,
+        "profit": -55.57,
+        "cmt": "[sl 27323.98]"
       }
     ],
-    "entries_today": 2,
-    "closed_today": 2,
+    "entries_today": 4,
+    "closed_today": 3,
     "results_today": [
       12.9,
-      2.35
+      2.35,
+      -55.57
     ],
-    "loss_streak": 0,
+    "loss_streak": 1,
     "wins": 2,
-    "losses": 0,
-    "net_today": 15.25,
-    "open_positions": 0,
-    "pending_orders": 2,
-    "balance": 956.68,
-    "equity": 956.68,
+    "losses": 1,
+    "net_today": -40.32,
+    "open_positions": 1,
+    "pending_orders": 0,
+    "balance": 901.11,
+    "equity": 974.36,
     "day_start_balance_est": 941.43,
-    "last_entry_age_min": 216.9,
+    "last_entry_age_min": 8.4,
     "open_risks": [
-      {
-        "symbol": "USTECm",
-        "side": "BUY",
-        "risk": 51.43,
-        "factor": "netral",
-        "kind": "pending"
-      },
       {
         "symbol": "EURAUDm",
         "side": "SELL",
-        "risk": 48.26,
+        "risk": 2.44,
         "factor": "netral",
-        "kind": "pending"
+        "kind": "position"
       }
     ],
     "heat_by_factor": {
-      "netral": 99.69
+      "netral": 2.44
     },
-    "heat_total_pct": 10.42
+    "heat_total_pct": 0.25
   },
   "calendar_probe": {
     "blocked": false,
@@ -209,14 +244,11 @@
     "checked": 107,
     "error": null
   },
-  "day_drawdown": -0.0162,
+  "day_drawdown": -0.035,
   "day_baseline": {
     "used": 941.43,
-    "from_state": 956.68,
+    "from_state": 974.36,
     "source": "balance minus realised today"
   },
-  "method": {
-    "rule_version": "v2",
-    "market_entry_disabled": true
-  }
+  "exits_only": true
 }
