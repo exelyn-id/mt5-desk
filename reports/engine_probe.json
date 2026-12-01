@@ -1,6 +1,6 @@
 {
-  "stage": "exits managed, entries skipped (EXITS_ONLY)",
-  "execute": true,
+  "stage": "exits managed; entries only via arm/pending (method v2)",
+  "execute": false,
   "decisions": [],
   "account": {
     "login": 414594378,
@@ -18,8 +18,8 @@
   },
   "positions": [],
   "orders": [
-    "TradeOrder(ticket=5541230284, time_setup=1796130165, time_setup_msc=1796130165051, time_done=0, time_done_msc=0, time_expiration=1796140920, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.62, volume_current=0.62, price_open=27406.93, sl=27323.98, tp=27589.41, price_current=27219.41, price_stoplimit=0.0, symbol='USTECm', comment='hermes-break', external_id='')",
-    "TradeOrder(ticket=5541674234, time_setup=1796132757, time_setup_msc=1796132757715, time_done=0, time_done_msc=0, time_expiration=1796143500, type=5, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.46, volume_current=0.46, price_open=1.63843, sl=1.64001, tp=1.63497, price_current=1.6389200000000002, price_stoplimit=0.0, symbol='EURAUDm', comment='hermes-break', external_id='')"
+    "TradeOrder(ticket=5541230284, time_setup=1796130165, time_setup_msc=1796130165051, time_done=0, time_done_msc=0, time_expiration=1796140920, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.62, volume_current=0.62, price_open=27406.93, sl=27323.98, tp=27589.41, price_current=27197.41, price_stoplimit=0.0, symbol='USTECm', comment='hermes-break', external_id='')",
+    "TradeOrder(ticket=5541674234, time_setup=1796132757, time_setup_msc=1796132757715, time_done=0, time_done_msc=0, time_expiration=1796143500, type=5, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.46, volume_current=0.46, price_open=1.63843, sl=1.64001, tp=1.63497, price_current=1.6389399999999998, price_stoplimit=0.0, symbol='EURAUDm', comment='hermes-break', external_id='')"
   ],
   "exit_actions": [],
   "daily": {
@@ -167,18 +167,21 @@
       }
     ],
     "entries_today": 2,
-    "closed_today": 0,
-    "results_today": [],
+    "closed_today": 2,
+    "results_today": [
+      12.9,
+      2.35
+    ],
     "loss_streak": 0,
-    "wins": 0,
+    "wins": 2,
     "losses": 0,
-    "net_today": 0,
+    "net_today": 15.25,
     "open_positions": 0,
     "pending_orders": 2,
     "balance": 956.68,
     "equity": 956.68,
-    "day_start_balance_est": 956.68,
-    "last_entry_age_min": 164.1,
+    "day_start_balance_est": 941.43,
+    "last_entry_age_min": 174.1,
     "open_risks": [
       {
         "symbol": "USTECm",
@@ -206,11 +209,14 @@
     "checked": 107,
     "error": null
   },
-  "day_drawdown": 0.0,
+  "day_drawdown": -0.0162,
   "day_baseline": {
-    "used": 956.68,
+    "used": 941.43,
     "from_state": 956.68,
     "source": "balance minus realised today"
   },
-  "exits_only": true
+  "method": {
+    "rule_version": "v2",
+    "market_entry_disabled": true
+  }
 }
