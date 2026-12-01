@@ -14,6 +14,7 @@ pacing, not about counting opportunities.
 import datetime as dt
 import os
 import time
+import time
 
 MAGIC = 20261127
 MAX_LOSS_STREAK = int(os.environ.get("MAX_LOSS_STREAK", "3"))
@@ -41,21 +42,42 @@ def _server_offset(mt5):
     return 0.0
 
 
+def _deals_since(mt5, start_naive):
+    """MT5's Python API wants naive datetimes; try both and report which worked.
+
+    A silently empty history is the worst failure mode here - the loss-streak
+    rule reads zero and permits trading it should have blocked - so the probe
+    counts go into the report where they can be seen.
+    """
+    probes = {}
+    now_naive, now_aware = dt.datetime.now(), dt.datetime.now(dt.UTC)
+    for label, s, e in (("naive", start_naive, now_naive),
+                        ("aware", start_naive.replace(tzinfo=dt.UTC), now_aware)):
+        try:
+            d = mt5.history_deals_get(s, e)
+            n = len(d) if d is not None else 0
+        except Exception as ex:
+            n = -1
+            probes[label + "_err"] = str(ex)[:70]
+        probes[label] = n
+        if n > 0:
+            return list(d), probes, label
+    # nothing today: probe a wider window so an empty day is distinguishable
+    for label, s, e in (("naive_4d", start_naive - dt.timedelta(days=4), now_naive),
+                        ("aware_4d", start_naive.replace(tzinfo=dt.UTC) - dt.timedelta(days=4), now_aware)):
+        try:
+            d = mt5.history_deals_get(s, e)
+            probes[label] = len(d) if d is not None else 0
+        except Exception as ex:
+            probes[label + "_err"] = str(ex)[:70]
+    return [], probes, None
+
+
 def stats(mt5):
     """Today's own trading, as the terminal recorded it."""
     now = dt.datetime.now(dt.UTC)
-    off = _server_offset(mt5)
-    srv_now_ts = now.timestamp() + off
-    day_start_ts = (srv_now_ts // 86400) * 86400            # midnight, server clock
-    try:
-        # wide server-time window: a cold cache or a clock offset must not hide
-        # the closing deals of positions that exited today
-        q_from = dt.datetime.fromtimestamp(day_start_ts - 8 * 3600, dt.UTC)
-        q_to = dt.datetime.fromtimestamp(srv_now_ts + 8 * 3600, dt.UTC)
-        deals = [d for d in (mt5.history_deals_get(q_from, q_to) or [])
-                 if d.time >= day_start_ts]
-    except Exception:
-        deals = []
+    start_naive = dt.datetime.now().replace(hour=0, minute=0, second=0, microsecond=0)
+    deals, probes, source = _deals_since(mt5, start_naive)
     open_tickets = {p.ticket for p in (mt5.positions_get() or [])}
     try:
         pending = len(mt5.orders_get() or [])
@@ -63,19 +85,14 @@ def stats(mt5):
         pending = 0
 
     per_pos, close_time, entries, last_entry = {}, {}, 0, 0
-    # positions opened under our magic: a closing deal can be booked with magic 0
-    # (broker-side SL/TP), so results are attributed by position id, otherwise a
-    # real loss is invisible to the streak and the daily stop never trips
-    ours = {getattr(d, "position", 0) for d in deals
-            if getattr(d, "magic", 0) == MAGIC and getattr(d, "position", 0)}
     for d in deals:
-        pos = getattr(d, "position", 0)
-        if getattr(d, "magic", 0) != MAGIC and pos not in ours:
+        if getattr(d, "magic", 0) != MAGIC:
             continue
+        pos = getattr(d, "position", 0)
         if pos:
             per_pos[pos] = per_pos.get(pos, 0.0) + (d.profit + d.swap + d.commission)
             close_time[pos] = max(close_time.get(pos, 0), d.time)
-        if getattr(d, "magic", 0) == MAGIC and getattr(d, "entry", None) == 0:   # DEAL_ENTRY_IN
+        if getattr(d, "entry", None) == 0:          # DEAL_ENTRY_IN
             entries += 1
             last_entry = max(last_entry, d.time)
 
@@ -89,18 +106,24 @@ def stats(mt5):
         else:
             break
 
+    acct = mt5.account_info()
+    net = round(sum(results), 2)
+    balance = acct.balance if acct else None
     return {
+        "history_window": source,
+        "history_probe": probes,
         "entries_today": entries,
         "closed_today": len(closed),
         "results_today": results[-8:],
         "loss_streak": streak,
         "wins": sum(1 for v in results if v > 0),
         "losses": sum(1 for v in results if v < 0),
-        "net_today": round(sum(results), 2),
+        "net_today": net,
         "open_positions": len(open_tickets),
         "pending_orders": pending,
-        "last_entry_age_min": round((srv_now_ts - last_entry) / 60.0, 1) if last_entry else None,
-        "server_offset_min": round(off / 60.0, 0),
+        "balance": balance,
+        "day_start_balance_est": round(balance - net, 2) if balance is not None else None,
+        "last_entry_age_min": round((time.time() - last_entry) / 60.0, 1) if last_entry else None,
     }
 
 
