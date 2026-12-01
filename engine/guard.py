@@ -42,42 +42,29 @@ def _server_offset(mt5):
     return 0.0
 
 
-def _deals_since(mt5, start_naive):
-    """MT5's Python API wants naive datetimes; try both and report which worked.
+def _wide_deals(mt5, days=4):
+    """Fetch a few days and filter in Python.
 
-    A silently empty history is the worst failure mode here - the loss-streak
-    rule reads zero and permits trading it should have blocked - so the probe
-    counts go into the report where they can be seen.
+    Passing a range to history_deals_get is unreliable here: a "today" window
+    came back empty while the same call over four days returned 31 deals. So
+    fetch wide, compare Unix timestamps, and never trust the window bounds.
     """
-    probes = {}
-    now_naive, now_aware = dt.datetime.now(), dt.datetime.now(dt.UTC)
-    for label, s, e in (("naive", start_naive, now_naive),
-                        ("aware", start_naive.replace(tzinfo=dt.UTC), now_aware)):
-        try:
-            d = mt5.history_deals_get(s, e)
-            n = len(d) if d is not None else 0
-        except Exception as ex:
-            n = -1
-            probes[label + "_err"] = str(ex)[:70]
-        probes[label] = n
-        if n > 0:
-            return list(d), probes, label
-    # nothing today: probe a wider window so an empty day is distinguishable
-    for label, s, e in (("naive_4d", start_naive - dt.timedelta(days=4), now_naive),
-                        ("aware_4d", start_naive.replace(tzinfo=dt.UTC) - dt.timedelta(days=4), now_aware)):
-        try:
-            d = mt5.history_deals_get(s, e)
-            probes[label] = len(d) if d is not None else 0
-        except Exception as ex:
-            probes[label + "_err"] = str(ex)[:70]
-    return [], probes, None
+    now = dt.datetime.now()
+    try:
+        d = mt5.history_deals_get(now - dt.timedelta(days=days), now)
+    except Exception:
+        d = None
+    return list(d or [])
 
 
 def stats(mt5):
     """Today's own trading, as the terminal recorded it."""
     now = dt.datetime.now(dt.UTC)
-    start_naive = dt.datetime.now().replace(hour=0, minute=0, second=0, microsecond=0)
-    deals, probes, source = _deals_since(mt5, start_naive)
+    day_start_ts = dt.datetime.now(dt.UTC).replace(hour=0, minute=0, second=0, microsecond=0).timestamp()
+    wide = _wide_deals(mt5)
+    deals = [d for d in wide if getattr(d, "time", 0) >= day_start_ts]
+    probes = {"wide_4d": len(wide), "today": len(deals)}
+    source = "epoch filter over %d days" % 4 if wide else None
     open_tickets = {p.ticket for p in (mt5.positions_get() or [])}
     try:
         pending = len(mt5.orders_get() or [])
@@ -106,11 +93,21 @@ def stats(mt5):
         else:
             break
 
+    recent = []
+    for d in wide[-16:]:
+        if getattr(d, "magic", 0) != MAGIC:
+            continue
+        recent.append({"t": dt.datetime.fromtimestamp(d.time, dt.UTC).strftime("%m-%d %H:%M"),
+                       "sym": d.symbol, "entry": d.entry, "dir": "buy" if d.type == 0 else "sell",
+                       "vol": round(d.volume, 2), "profit": round(d.profit + d.swap + d.commission, 2),
+                       "cmt": (d.comment or "")[:22]})
+
     acct = mt5.account_info()
     net = round(sum(results), 2)
     balance = acct.balance if acct else None
     return {
         "history_window": source,
+        "recent_deals": recent,
         "history_probe": probes,
         "entries_today": entries,
         "closed_today": len(closed),
