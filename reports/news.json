@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T09:01:24+00:00",
+ "fetched_at": "2026-12-01T09:31:13+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -184,44 +184,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Spain\u2019s conservative leader Feijoo to speak in first party meeting after election victory",
-     "published": "2026-12-01 08:48:57",
-     "link": "https://www.investing.com/news/economy-news/spains-conservative-leader-feijoo-to-speak-in-first-party-meeting-after-election-victory-5057723"
+     "title": "Spain manufacturing PMI edges up to 52.3 in November",
+     "published": "2026-12-01 09:13:47",
+     "link": "https://www.investing.com/news/economic-indicators/spain-manufacturing-pmi-edges-up-to-523-in-november-93CH-5057780"
     },
     {
-     "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
-     "published": "2026-12-01 08:48:42",
-     "link": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-plans-announcement-around-the-security-of-postquantum-encryption-sources-say-5056376"
+     "title": "Why is Vestas Wind Systems stock surging today?",
+     "published": "2026-12-01 09:10:38",
+     "link": "https://www.investing.com/news/stock-market-news/why-is-vestas-wind-systems-stock-surging-today-93CH-5057742"
     },
     {
-     "title": "Tesla registration data shows mixed November sales in some European markets",
-     "published": "2026-12-01 08:48:26",
-     "link": "https://www.investing.com/news/stock-market-news/tesla-registration-data-shows-mixed-november-sales-in-some-european-markets-5057722"
+     "title": "Italy\u2019s Q3 GDP grows 0.1% quarterly, revised up",
+     "published": "2026-12-01 09:08:08",
+     "link": "https://www.investing.com/news/economic-indicators/italys-q3-gdp-grows-01-quarterly-revised-up-93CH-5057741"
     },
     {
-     "title": "Lindblad Expeditions director Sven-Olof Lindblad sells $1.7M in stock",
-     "published": "2026-12-01 08:46:09",
-     "link": "https://www.investing.com/news/insider-trading-news/lindblad-expeditions-director-svenolof-lindblad-sells-17m-in-stock-93CH-5057721"
+     "title": "German bunds steady ahead of CPI; Spanish bonds ride election relief rally",
+     "published": "2026-12-01 09:07:43",
+     "link": "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566"
     },
     {
-     "title": "Why is Victrex stock sliding today?",
-     "published": "2026-12-01 08:43:26",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-victrex-stock-sliding-today-93CH-5057715"
+     "title": "Why is Deutsche Lufthansa stock sliding today?",
+     "published": "2026-12-01 09:07:04",
+     "link": "https://www.investing.com/news/stock-market-news/why-is-deutsche-lufthansa-stock-sliding-today-93CH-5057740"
     },
     {
-     "title": "Why is Gerresheimer stock surging today?",
-     "published": "2026-12-01 08:42:48",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-gerresheimer-stock-surging-today-93CH-5057714"
+     "title": "ECB\u2019s Lagarde set to lead WEF after rule change at Friday meeting, Bloomberg News reports",
+     "published": "2026-12-01 09:06:36",
+     "link": "https://www.investing.com/news/economy-news/ecbs-lagarde-set-to-lead-wef-after-rule-change-at-friday-meeting-bloomberg-news-reports-5057739"
     },
     {
-     "title": "Sovereign fund Danantara Indonesia\u2019s chief investment officer steps down",
-     "published": "2026-12-01 08:42:46",
-     "link": "https://www.investing.com/news/stock-market-news/sovereign-fund-danantara-indonesiaschief-investment-officer-steps-down-5057555"
+     "title": "Exicure raises $1.1M in private placement to meet Nasdaq rules",
+     "published": "2026-12-01 09:05:07",
+     "link": "https://www.investing.com/news/company-news/exicure-raises-11m-in-private-placement-to-meet-nasdaq-rules-93CH-5057737"
     },
     {
-     "title": "US issues advisory saying China is riskier for business",
-     "published": "2026-12-01 08:42:34",
-     "link": "https://www.investing.com/news/economic-indicators/us-issues-advisory-saying-china-is-riskier-for-business-5056654"
+     "title": "Eurozone manufacturing PMI hits 4.5-year high in November",
+     "published": "2026-12-01 09:04:30",
+     "link": "https://www.investing.com/news/economic-indicators/eurozone-manufacturing-pmi-hits-45year-high-in-november-93CH-5057736"
     }
    ]
   },
@@ -247,6 +247,12 @@
      "published": "Tue, 01 Dec 2026 08:27:32 GMT"
     },
     {
+     "link": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+     "title": "Treasury yields inch higher as investors await jobs data",
+     "summary": "Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.",
+     "published": "Tue, 01 Dec 2026 08:56:44 GMT"
+    },
+    {
      "link": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
      "summary": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
@@ -269,12 +275,6 @@
      "title": "China restricts exports of humanoid robots \u2014 and underlying tech",
      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
      "published": "Tue, 01 Dec 2026 02:56:04 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
-     "title": "Xpeng says its own chip now powers every car it sells \u2014 and eyes sales to rival robot, EV makers",
-     "summary": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies.",
-     "published": "Tue, 01 Dec 2026 06:00:01 GMT"
     }
    ]
   },
@@ -288,16 +288,22 @@
      "published": "Tue, 01 Dec 2026 07:59:30 GMT"
     },
     {
-     "title": "How gaming chip maker Nvidia became an AI giant worth trillions \u2013 in charts",
+     "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 00:04:39 GMT"
+     "published": "Tue, 01 Dec 2026 09:19:50 GMT"
     },
     {
      "title": "Thames Water's lenders submit last ditch rescue plan",
      "summary": "The lenders offer to write off 40% of Thames Water's \u00a317bn debt, inject new funds and set aside \u00a31.5bn to pay for future fines.",
      "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
      "published": "Tue, 01 Dec 2026 08:31:24 GMT"
+    },
+    {
+     "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+     "summary": "It says the results do not have consequences for today\u2019s security systems but raise questions about the future of online security.",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 08:40:34 GMT"
     },
     {
      "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
@@ -315,19 +321,13 @@
      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
      "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
      "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 04:33:47 GMT"
+     "published": "Tue, 01 Dec 2026 09:17:47 GMT"
     },
     {
      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
      "published": "Mon, 30 Nov 2026 10:17:10 GMT"
-    },
-    {
-     "title": "Should I fix my energy bill? Four things to consider as prices soar",
-     "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-     "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 30 Nov 2026 10:13:20 GMT"
     }
    ]
   },
@@ -336,7 +336,7 @@
    "items": [
     {
      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-     "published": "Tue, 01 Dec 2026 08:53:27 +0000",
+     "published": "Tue, 01 Dec 2026 09:02:00 +0000",
      "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
