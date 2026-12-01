@@ -48,7 +48,13 @@ def _server_offset(mt5):
             tk = None
         if tk and getattr(tk, "time", 0):
             off = tk.time - time.time()
-            if abs(off) < 14 * 3600:
+            # A server clock ahead of UTC gives a positive offset. A stale tick
+            # gives a large negative one, and treating that as an offset would
+            # make every quote look fresh - which silently disables the
+            # stale-quote gate on weekends and closed markets.
+            if 0 <= off < 14 * 3600:
+                return off
+            if -300 < off < 0:
                 return off
     return 0.0
 
@@ -82,6 +88,22 @@ def _side_of(obj, is_order=False):
     if is_order:
         return "BUY" if t in (2, 4) else "SELL"
     return "BUY" if t == 0 else "SELL"
+
+
+def tick_age_min(mt5, symbol):
+    """Minutes since the last tick, in server time.
+
+    Share CFDs and energies only quote during their cash session; arming a level
+    on a quote that stopped an hour ago is how you get filled at the open gap
+    instead of at your trigger.
+    """
+    try:
+        tk = mt5.symbol_info_tick(symbol)
+    except Exception:
+        return None
+    if not tk or not getattr(tk, "time", 0):
+        return None
+    return round((time.time() + _server_offset(mt5) - tk.time) / 60.0, 1)
 
 
 def open_risks(mt5):
