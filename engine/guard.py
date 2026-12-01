@@ -33,6 +33,18 @@ HISTORY_DAYS = 12
 _per_unit_cache = {}
 
 
+def _pos_id(d):
+    """Position id of a deal.
+
+    The Windows build names the field `position_id` on TradeDeal; reading
+    `d.position` there returns nothing and silently evaluates to 0, which hides
+    every closed deal - so loss_streak stays 0, net_today stays 0 and the daily
+    drawdown baseline collapses onto the current balance. Prefer position_id and
+    keep `position` only as a fallback for other builds.
+    """
+    return (getattr(d, "position_id", 0) or getattr(d, "position", 0))
+
+
 def _server_offset(mt5):
     """Seconds the broker's server clock runs ahead of UTC.
 
@@ -147,7 +159,7 @@ def stats(mt5):
     for d in deals:
         if getattr(d, "magic", 0) != MAGIC:
             continue
-        pos = getattr(d, "position", 0)
+        pos = _pos_id(d)
         if pos:
             per_pos[pos] = per_pos.get(pos, 0.0) + (d.profit + d.swap + d.commission)
             close_time[pos] = max(close_time.get(pos, 0), d.time)
@@ -216,9 +228,9 @@ def symbol_cooldown(mt5, symbol, open_tickets):
         return False, None
     per, last_t, sym = {}, {}, {}
     for d in deals:
-        if getattr(d, "magic", 0) != MAGIC or not getattr(d, "position", 0):
+        if getattr(d, "magic", 0) != MAGIC or not _pos_id(d):
             continue
-        p = d.position
+        p = _pos_id(d)
         per[p] = per.get(p, 0.0) + (d.profit + d.swap + d.commission)
         last_t[p] = max(last_t.get(p, 0), d.time)
         sym[p] = getattr(d, "symbol", "")
