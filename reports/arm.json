@@ -2,23 +2,23 @@
  "stage": "armed",
  "symbol": "USTECm",
  "side": "BUY",
- "bid": 27290.04,
- "ask": 27291.16,
- "atr_m15": 52.122857,
- "cost_atr": 0.021,
- "equity": 962.08,
+ "bid": 27316.54,
+ "ask": 27317.66,
+ "atr_m15": 55.298571,
+ "cost_atr": 0.02,
+ "equity": 1022.6,
  "dc": {
-  "high": 27294.54,
-  "low": 27019.3
+  "high": 27400.29,
+  "low": 27106.29
  },
- "rsi": 75.7,
+ "rsi": 71.3,
  "h1_score": 0.85,
- "tick_age_min": -0.1,
- "trigger": 27312.49,
- "sl": 27234.31,
- "tp": 27484.5,
- "stop_distance": 78.18,
- "target_distance": 172.01,
+ "tick_age_min": -0.0,
+ "trigger": 27406.93,
+ "sl": 27323.98,
+ "tp": 27589.41,
+ "stop_distance": 82.95,
+ "target_distance": 182.48,
  "bqs": {
   "total": 80.0,
   "pass": true,
@@ -41,29 +41,11 @@
  "daily": {
   "history_window": "epoch filter over 12 days",
   "history_probe": {
-   "wide": 52,
-   "today": 1
+   "wide": 54,
+   "today": 3
   },
   "server_offset_h": -0.0,
   "recent_deals": [
-   {
-    "t": "11-27 11:58",
-    "sym": "USTECm",
-    "entry": 1,
-    "dir": "sell",
-    "vol": 1.19,
-    "profit": 48.35,
-    "cmt": "hermes-trim"
-   },
-   {
-    "t": "11-27 14:24",
-    "sym": "USTECm",
-    "entry": 1,
-    "dir": "sell",
-    "vol": 0.47,
-    "profit": 2.12,
-    "cmt": "[sl 26574.67]"
-   },
    {
     "t": "11-27 15:36",
     "sym": "USDJPYm",
@@ -180,9 +162,27 @@
     "vol": 37.15,
     "profit": 0.0,
     "cmt": "hermes-break"
+   },
+   {
+    "t": "12-01 11:07",
+    "sym": "USTECm",
+    "entry": 0,
+    "dir": "buy",
+    "vol": 0.62,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "12-01 12:36",
+    "sym": "USTECm",
+    "entry": 1,
+    "dir": "sell",
+    "vol": 0.62,
+    "profit": 12.9,
+    "cmt": "hermes-timeout"
    }
   ],
-  "entries_today": 1,
+  "entries_today": 2,
   "closed_today": 0,
   "results_today": [],
   "loss_streak": 0,
@@ -191,23 +191,23 @@
   "net_today": 0,
   "open_positions": 1,
   "pending_orders": 0,
-  "balance": 941.43,
-  "equity": 960.92,
-  "day_start_balance_est": 941.43,
-  "last_entry_age_min": 21.0,
+  "balance": 954.33,
+  "equity": 1022.6,
+  "day_start_balance_est": 954.33,
+  "last_entry_age_min": 114.9,
   "open_risks": [
    {
     "symbol": "JP225m",
     "side": "BUY",
-    "risk": 47.09,
+    "risk": 2.35,
     "factor": "netral",
     "kind": "position"
    }
   ],
   "heat_by_factor": {
-   "netral": 47.09
+   "netral": 2.35
   },
-  "heat_total_pct": 4.9
+  "heat_total_pct": 0.23
  },
  "spec": {
   "tick_size": 0.01,
@@ -219,7 +219,7 @@
   "vol_step": 0.01
  },
  "volume": 0.62,
- "risk_usd_planned": 48.47,
+ "risk_usd_planned": 51.43,
  "attempts": [
   {
    "filling": 2,
@@ -229,7 +229,7 @@
  ],
  "result": {
   "retcode": 10009,
-  "order": 5540251802,
+  "order": 5541230284,
   "comment": "ok"
  },
  "expires_in_min": 180,
