@@ -17,7 +17,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import MetaTrader5 as mt5
 
+import events
 import guard
+import method
 import ta
 
 MAGIC = 20261127
@@ -60,6 +62,12 @@ def main():
     if not v or not v["atr"]:
         return {"stage": "no atr", "symbol": sym}
     atr = v["atr"]
+    _h1 = mt5.copy_rates_from_pos(sym, mt5.TIMEFRAME_H1, 0, 250)
+    h1_bars = [{"open": r["open"], "high": r["high"], "low": r["low"], "close": r["close"]}
+               for r in (_h1 if _h1 is not None else [])]
+    v1 = ta.analyse(h1_bars) if len(h1_bars) >= 60 else None
+    h1_score = round(v1["score"], 2) if v1 else None
+    out["h1_score"] = h1_score
     px = (tk.bid + tk.ask) / 2
     spread = tk.ask - tk.bid
     cost = spread / atr
@@ -107,7 +115,22 @@ def main():
         out["stage"] = "trigger would fire immediately"
         return out
 
-    ok, why, gstats = guard.check(mt5)
+    q = method.bqs(bars, trig, side, atr, h1_score, cost)
+    out["bqs"] = q
+    if not q["pass"]:
+        out["stage"] = "blocked: bqs %.0f < %.0f%s" % (
+            q["total"], method.BQS_MIN,
+            (" - " + q["reject"]) if q.get("reject") else "")
+        return out
+
+    cur = method.currencies(sym)
+    ev_blocked, ev_why, ev_meta = events.blackout(cur)
+    out["events"] = {"currencies": cur, "blocked": ev_blocked, "reason": ev_why}
+    if ev_blocked:
+        out["stage"] = "blocked: " + ev_why
+        return out
+
+    ok, why, gstats = guard.check(mt5, sym, side, extra_risk=acct.equity * risk)
     out["daily"] = gstats
     if not ok:
         out["stage"] = "blocked: " + why
@@ -149,7 +172,9 @@ def main():
     meta = _load(META)
     meta[str(res.order)] = {"symbol": sym, "side": side, "entry": trig, "r_distance": dist,
                             "opened_at": time.time(), "sl0": sl, "tp0": tp,
-                            "source": "breakout_pending", "pending_order": res.order}
+                            "source": "breakout_pending", "pending_order": res.order,
+                            "method": method.record(q, method.factor_of(sym, side)),
+                            "max_r": 0.0}
     try:
         os.makedirs(os.path.dirname(META) or ".", exist_ok=True)
         with open(META, "w") as f:
