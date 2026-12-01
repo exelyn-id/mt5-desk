@@ -1,6 +1,6 @@
 {
-  "stage": "exits managed, entries skipped (EXITS_ONLY)",
-  "execute": true,
+  "stage": "exits managed; entries only via arm/pending (method v2)",
+  "execute": false,
   "decisions": [],
   "account": {
     "login": 414594378,
@@ -18,7 +18,7 @@
   },
   "positions": [],
   "orders": [
-    "TradeOrder(ticket=5538955507, time_setup=1796109667, time_setup_msc=1796109667678, time_done=0, time_done_msc=0, time_expiration=1796120460, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.11, volume_current=0.11, price_open=92.254, sl=91.839, tp=93.167, price_current=91.255, price_stoplimit=0.0, symbol='UKOILm', comment='hermes-break', external_id='')"
+    "TradeOrder(ticket=5538955507, time_setup=1796109667, time_setup_msc=1796109667678, time_done=0, time_done_msc=0, time_expiration=1796120460, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.11, volume_current=0.11, price_open=92.254, sl=91.839, tp=93.167, price_current=91.675, price_stoplimit=0.0, symbol='UKOILm', comment='hermes-break', external_id='')"
   ],
   "exit_actions": [],
   "daily": {
@@ -204,5 +204,8 @@
     "from_state": 941.43,
     "source": "balance minus realised today"
   },
-  "exits_only": true
+  "method": {
+    "rule_version": "v2",
+    "market_entry_disabled": true
+  }
 }
