@@ -18,7 +18,8 @@ import ta
 
 MAX_COST = float(os.environ.get("MAX_SPREAD_ATR", "0.35"))
 TOPN = int(os.environ.get("TOPN", "18"))
-BUDGET = float(os.environ.get("SCAN_BUDGET_S", "210"))
+BUDGET = float(os.environ.get("SCAN_BUDGET_S", "300"))
+SUBSCRIBE_WAIT = float(os.environ.get("SUBSCRIBE_WAIT_S", "6"))
 MIN_BARS = 60
 
 FALLBACK = """EURUSDm GBPUSDm USDJPYm USDCHFm USDCADm AUDUSDm NZDUSDm
@@ -119,6 +120,21 @@ def main():
         return {"stage": "init failed", "last_error": mt5.last_error()}
     acct = mt5.account_info()
     names, how = enumerate_symbols()
+
+    # Subscribe everything first, then wait once. Asking for a tick immediately
+    # after symbol_select returns empty and silently drops the symbol - that is
+    # what made the 88 share CFDs look unavailable for two days.
+    subs = 0
+    for n in names:
+        try:
+            if mt5.symbol_select(n, True):
+                subs += 1
+        except Exception:
+            pass
+    time.sleep(SUBSCRIBE_WAIT)
+    how["subscribed"] = subs
+    how["subscribe_wait_s"] = SUBSCRIBE_WAIT
+
     t0 = time.time()
     rows, skipped, scored_names = [], 0, []
     for n in names:
