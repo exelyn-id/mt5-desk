@@ -1,39 +1,39 @@
 {
- "stage": "armed",
- "symbol": "EURAUDm",
- "side": "SELL",
- "bid": 1.63917,
- "ask": 1.63934,
- "atr_m15": 0.001049,
- "cost_atr": 0.162,
- "equity": 956.68,
+ "stage": "blocked: last entry 17 min ago (need 20)",
+ "symbol": "TSLAm",
+ "side": "BUY",
+ "bid": 418.63,
+ "ask": 418.74,
+ "atr_m15": 1.835,
+ "cost_atr": 0.06,
+ "equity": 903.55,
  "dc": {
-  "high": 1.64419,
-  "low": 1.63856
+  "high": 421.0,
+  "low": 412.96
  },
- "rsi": 20.7,
- "h1_score": -0.85,
+ "rsi": 67.5,
+ "h1_score": 0.85,
  "tick_age_min": 0.0,
- "trigger": 1.63843,
- "sl": 1.64001,
- "tp": 1.63497,
- "stop_distance": 0.00158,
- "target_distance": 0.00346,
+ "trigger": 421.22,
+ "sl": 418.47,
+ "tp": 427.28,
+ "stop_distance": 2.75,
+ "target_distance": 6.06,
  "bqs": {
-  "total": 70.0,
+  "total": 80.0,
   "pass": true,
   "touches": 0,
   "parts": {
    "touches": 0,
    "h1_aligned_strong": 30,
    "fresh_level": 25,
-   "day_extreme": 15
+   "day_extreme": 15,
+   "cheap_spread": 10
   }
  },
  "events": {
   "currencies": [
-   "EUR",
-   "AUD"
+   "USD"
   ],
   "blocked": false,
   "reason": "ok"
@@ -41,38 +41,11 @@
  "daily": {
   "history_window": "epoch filter over 12 days",
   "history_probe": {
-   "wide": 55,
-   "today": 4
+   "wide": 59,
+   "today": 8
   },
   "server_offset_h": 0.0,
   "recent_deals": [
-   {
-    "t": "11-27 15:47",
-    "sym": "EURUSDm",
-    "entry": 0,
-    "dir": "sell",
-    "vol": 0.39,
-    "profit": 0.0,
-    "cmt": "hermes-break"
-   },
-   {
-    "t": "11-27 16:37",
-    "sym": "USDJPYm",
-    "entry": 1,
-    "dir": "sell",
-    "vol": 0.9,
-    "profit": -47.96,
-    "cmt": "[sl 159.501]"
-   },
-   {
-    "t": "11-27 17:29",
-    "sym": "EURUSDm",
-    "entry": 1,
-    "dir": "buy",
-    "vol": 0.39,
-    "profit": -20.28,
-    "cmt": "hermes-timeout"
-   },
    {
     "t": "11-30 09:31",
     "sym": "AUDUSDm",
@@ -180,58 +153,64 @@
     "vol": 37.15,
     "profit": 2.35,
     "cmt": "[sl 60797.7]"
-   }
-  ],
-  "entries_today": 2,
-  "closed_today": 0,
-  "results_today": [],
-  "loss_streak": 0,
-  "wins": 0,
-  "losses": 0,
-  "net_today": 0,
-  "open_positions": 0,
-  "pending_orders": 1,
-  "balance": 956.68,
-  "equity": 956.68,
-  "day_start_balance_est": 956.68,
-  "last_entry_age_min": 158.1,
-  "open_risks": [
+   },
    {
-    "symbol": "USTECm",
-    "side": "BUY",
-    "risk": 51.43,
-    "factor": "netral",
-    "kind": "pending"
+    "t": "12-01 14:55",
+    "sym": "EURAUDm",
+    "entry": 0,
+    "dir": "sell",
+    "vol": 0.46,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "12-01 14:58",
+    "sym": "USTECm",
+    "entry": 0,
+    "dir": "buy",
+    "vol": 0.62,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "12-01 15:00",
+    "sym": "USTECm",
+    "entry": 1,
+    "dir": "sell",
+    "vol": 0.62,
+    "profit": -55.57,
+    "cmt": "[sl 27323.98]"
+   },
+   {
+    "t": "12-01 15:14",
+    "sym": "EURAUDm",
+    "entry": 1,
+    "dir": "buy",
+    "vol": 0.46,
+    "profit": 2.44,
+    "cmt": "[sl 1.63835]"
    }
   ],
-  "heat_by_factor": {
-   "netral": 51.43
-  },
-  "heat_total_pct": 5.38
- },
- "spec": {
-  "tick_size": 1e-05,
-  "tick_value": 0.66455,
-  "point": 1e-05,
-  "trade_mode": 4,
-  "vol_min": 0.01,
-  "vol_max": 200.0,
-  "vol_step": 0.01
- },
- "volume": 0.46,
- "risk_usd_planned": 48.3,
- "attempts": [
-  {
-   "filling": 2,
-   "retcode": 10009,
-   "comment": "ok"
-  }
- ],
- "result": {
-  "retcode": 10009,
-  "order": 5541674234,
-  "comment": "ok"
- },
- "expires_in_min": 180,
- "meta_recorded": true
+  "entries_today": 4,
+  "closed_today": 4,
+  "results_today": [
+   12.9,
+   2.35,
+   -55.57,
+   2.44
+  ],
+  "loss_streak": 0,
+  "wins": 3,
+  "losses": 1,
+  "net_today": -37.88,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "balance": 903.55,
+  "equity": 903.55,
+  "day_start_balance_est": 941.43,
+  "last_entry_age_min": 16.7,
+  "open_risks": [],
+  "heat_by_factor": {},
+  "heat_total_pct": 0.0
+ }
 }
