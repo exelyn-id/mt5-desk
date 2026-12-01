@@ -1,7 +1,73 @@
 {
- "fetched_at": "2026-12-01T12:31:44+00:00",
+ "fetched_at": "2026-12-01T13:31:37+00:00",
  "calendar": {
-  "error": "HTTP Error 429: Too Many Requests"
+  "upcoming_high_impact": [
+   {
+    "title": "RBA Gov Bullock Speaks",
+    "country": "AUD",
+    "date": "2026-12-01T03:15:00-05:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "title": "GDP q/q",
+    "country": "AUD",
+    "date": "2026-12-01T19:30:00-05:00",
+    "impact": "High",
+    "forecast": "0.5%",
+    "previous": "0.4%"
+   },
+   {
+    "title": "CPI m/m",
+    "country": "CHF",
+    "date": "2026-12-02T02:30:00-05:00",
+    "impact": "High",
+    "forecast": "-0.2%",
+    "previous": "0.2%"
+   },
+   {
+    "title": "Employment Change",
+    "country": "CAD",
+    "date": "2026-12-04T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "19.2K",
+    "previous": "-4.7K"
+   },
+   {
+    "title": "Unemployment Rate",
+    "country": "CAD",
+    "date": "2026-12-04T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "6.7%",
+    "previous": "6.7%"
+   },
+   {
+    "title": "Average Hourly Earnings m/m",
+    "country": "USD",
+    "date": "2026-12-04T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "0.3%",
+    "previous": "0.4%"
+   },
+   {
+    "title": "Non-Farm Employment Change",
+    "country": "USD",
+    "date": "2026-12-04T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "94K",
+    "previous": "165K"
+   },
+   {
+    "title": "Unemployment Rate",
+    "country": "USD",
+    "date": "2026-12-04T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "4.1%",
+    "previous": "4.1%"
+   }
+  ],
+  "total": 107
  },
  "feeds": {
   "dailyfx": {
@@ -65,6 +131,12 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "investingLive European news wrap: RBA Bullock expects economic slowdown; Eurozone CPI eases",
+     "published": "Tue, 01 Dec 2026 12:27:56 GMT",
+     "link": "https://investinglive.com/news/investinglive-european-news-wrap-rba-bullock-expects-economic-slowdown-eurozone-cpi-eases/",
+     "summary": "Articles: Solana consolidates near recent lows as a lasting recovery hinges on the Fed and Middle East developments Crude oil is caught between Middle East tensions and weakening demand risks What could slow Anthropic\u2019s momentum? Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected Ethereum's rebound lacks fun"
+    },
+    {
      "title": "Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected",
      "published": "Tue, 01 Dec 2026 10:00:14 GMT",
      "link": "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/",
@@ -105,12 +177,6 @@
      "published": "Mon, 30 Nov 2026 18:35:56 GMT",
      "link": "https://investinglive.com/news/trump-and-netanyahu-have-been-talking-about-iran/",
      "summary": "I don't trust any reporting about the Iran war anymore, as virtually every source has proven themselves to be wrong or some kind of mouthpiece for an agenda. That said, the Iran war has grinded to a stalemate that I don't think anyone wants. Iran is firing on ships and today, the US evidently struck launch sites in Sou"
-    },
-    {
-     "title": "Dallas Fed November manufacturing index 6.8 vs 13.4 prior",
-     "published": "Mon, 30 Nov 2026 15:40:25 GMT",
-     "link": "https://investinglive.com/news/dallas-fed-november-manufacturing-index-6-8-vs-13-4-prior/",
-     "summary": "Production index 4.4 vs 15.4 prior New orders -1.0 vs 9.3 prior Shipments 11.7 vs 8.7 prior Capacity utilization 7.7 vs 13.7 prior Company outlook 3.3 vs 16.1 prior Outlook uncertainty 17.4 vs 7.4 prior Employment 11.6 vs 11.6 prior Hours worked 15.2 vs 10.1 prior Prices paid (raw materials) 41.7 vs 55.7 prior Prices r"
     }
    ]
   },
@@ -118,44 +184,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Rosenblatt reiterates Rubrik stock Buy rating after Q3 beat and raise",
-     "published": "2026-12-01 12:20:54",
-     "link": "https://www.investing.com/news/analyst-ratings/rosenblatt-reiterates-rubrik-stock-buy-rating-after-q3-beat-and-raise-93CH-5058301"
+     "title": "Twist Bioscience at Evercore HealthCONx: AI growth drives scale-up",
+     "published": "2026-12-01 13:21:49",
+     "link": "https://www.investing.com/news/transcripts/twist-bioscience-at-evercore-healthconx-ai-growth-drives-scaleup-93CH-5058593"
     },
     {
-     "title": "Marker Therapeutics wins $4.2M federal grant for lymphoma therapy",
-     "published": "2026-12-01 12:20:32",
-     "link": "https://www.investing.com/news/company-news/marker-therapeutics-wins-42m-federal-grant-for-lymphoma-therapy-93CH-5058300"
+     "title": "Xenon Pharmaceuticals at Evercore ISI HealthCONx: launch nears",
+     "published": "2026-12-01 13:21:41",
+     "link": "https://www.investing.com/news/transcripts/xenon-pharmaceuticals-at-evercore-isi-healthconx-launch-nears-93CH-5058592"
     },
     {
-     "title": "Prada and Versace owner to rebrand as 1913 Group",
-     "published": "2026-12-01 12:18:38",
-     "link": "https://www.investing.com/news/stock-market-news/prada-owner-to-rebrand-as-1913-group-5057951"
+     "title": "Septerna at evercore isi healthconx: 2027 pipeline catalysts build",
+     "published": "2026-12-01 13:21:11",
+     "link": "https://www.investing.com/news/transcripts/septerna-at-evercore-isi-healthconx-2027-pipeline-catalysts-build-93CH-5058591"
     },
     {
-     "title": "China\u2019s BYD sales growth slows as export momentum weakens",
-     "published": "2026-12-01 12:18:22",
-     "link": "https://www.investing.com/news/stock-market-news/chinas-byd-sales-growth-slows-as-export-momentum-weakens-5058298"
+     "title": "Lowe\u2019s stock price target held at $270 by Bernstein ahead of Investor Day",
+     "published": "2026-12-01 13:20:58",
+     "link": "https://www.investing.com/news/analyst-ratings/lowes-stock-price-target-held-at-270-by-bernstein-ahead-of-investor-day-93CH-5058590"
     },
     {
-     "title": "Rubrik stock rating reiterated by Cantor Fitzgerald after earnings beat",
-     "published": "2026-12-01 12:15:18",
-     "link": "https://www.investing.com/news/analyst-ratings/rubrik-stock-rating-reiterated-by-cantor-fitzgerald-after-earnings-beat-93CH-5058290"
+     "title": "PebbleBrook Hotel Trust stock price target raised to $24 by Truist Securities on strong 2027 outlook",
+     "published": "2026-12-01 13:20:57",
+     "link": "https://www.investing.com/news/analyst-ratings/pebblebrook-hotel-trust-stock-price-target-raised-to-24-by-truist-securities-on-strong-2027-outlook-93CH-5058589"
     },
     {
-     "title": "Meta Platforms stock rating upgraded by Scotiabank on improved AI risk/reward",
-     "published": "2026-12-01 12:15:05",
-     "link": "https://www.investing.com/news/analyst-ratings/meta-platforms-stock-rating-upgraded-by-scotiabank-on-improved-ai-riskreward-93CH-5058287"
+     "title": "Powerus delivers 1,500 drone units to U.S. defense contractor",
+     "published": "2026-12-01 13:20:43",
+     "link": "https://www.investing.com/news/company-news/powerus-delivers-1500-drone-units-to-us-defense-contractor-93CH-5058587"
     },
     {
-     "title": "MSC Industrial stock rating upgraded by William Blair on valuation",
-     "published": "2026-12-01 12:15:01",
-     "link": "https://www.investing.com/news/analyst-ratings/msc-industrial-stock-rating-upgraded-by-william-blair-on-valuation-93CH-5058267"
+     "title": "BitGo names Lee Hansen as CFO with equity inducement package",
+     "published": "2026-12-01 13:20:40",
+     "link": "https://www.investing.com/news/company-news/bitgo-names-lee-hansen-as-cfo-with-equity-inducement-package-93CH-5058586"
     },
     {
-     "title": "Century Therapeutics stock initiated at Overweight by Cantor Fitzgerald on iPSC cell therapy potential",
-     "published": "2026-12-01 12:14:55",
-     "link": "https://www.investing.com/news/analyst-ratings/century-therapeutics-stock-initiated-at-overweight-by-cantor-fitzgerald-on-ipsc-cell-therapy-potential-93CH-5058266"
+     "title": "Similarweb launches Cue, an agentic digital growth platform",
+     "published": "2026-12-01 13:20:38",
+     "link": "https://www.investing.com/news/company-news/similarweb-launches-cue-an-agentic-digital-growth-platform-93CH-5058585"
     }
    ]
   },
@@ -172,37 +238,37 @@
      "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
      "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
-     "published": "Tue, 01 Dec 2026 08:30:14 GMT"
+     "published": "Tue, 01 Dec 2026 13:24:03 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html",
-     "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
-     "summary": "Lawmakers worry an affair the Nvidia CEO had may have jeopardized U.S. national security and artificial intelligence dominance.",
-     "published": "Tue, 01 Dec 2026 11:00:01 GMT"
+     "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+     "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+     "summary": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
+     "published": "Tue, 01 Dec 2026 13:19:09 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html",
+     "title": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+     "summary": "Anthropic shares rebounded from a post-IPO low as heavy options trading included several large call purchases tied to further upside.",
+     "published": "Tue, 01 Dec 2026 12:45:01 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+     "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+     "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
+     "published": "Tue, 01 Dec 2026 13:11:51 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html",
+     "title": "Property Play: Bidding for commercial real estate weakens, despite ample credit. Here's why",
+     "summary": "Two indices from JLL measuring bid intensity and credit intensity tell the inside story of how investors are thinking about future deals.",
+     "published": "Tue, 01 Dec 2026 13:18:22 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
      "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
      "summary": "An \"incompatibility\" between network routers caused the Nov. 13 U.S. air traffic shutdown, L3Harris Technologies said.",
      "published": "Tue, 01 Dec 2026 05:50:51 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
-     "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-     "summary": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
-     "published": "Tue, 01 Dec 2026 11:53:11 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-     "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-     "summary": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
-     "published": "Tue, 01 Dec 2026 08:33:20 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html",
-     "title": "NATO member Estonia closes road border with Russia, says other countries may follow",
-     "summary": "Estonia Prime Minister Kristen Michal said he sees little prospect of the border reopening soon and suggested other countries could follow Estonia\u2019s lead.",
-     "published": "Tue, 01 Dec 2026 11:08:58 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/01/advent-calendars-retail-sales-trend.html",
@@ -269,6 +335,18 @@
    "url": "https://cointelegraph.com/rss",
    "items": [
     {
+     "title": "Judge backs six-week deadline to return crypto from Binance hack",
+     "published": "Tue, 01 Dec 2026 13:26:31 +0000",
+     "link": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
+     "title": "Russia\u2019s biggest bank rolls out wallets with BTC, ETH and USDT support",
+     "published": "Tue, 01 Dec 2026 12:54:07 +0000",
+     "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
      "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
      "published": "Tue, 01 Dec 2026 12:11:42 +0000",
      "link": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -303,24 +381,30 @@
      "published": "Tue, 01 Dec 2026 05:09:42 +0000",
      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
-    },
-    {
-     "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-     "published": "Tue, 01 Dec 2026 04:41:59 +0000",
-     "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
-    },
-    {
-     "title": "Anthropic tests 14-day \u2018speed limit\u2019 on AI models building successors",
-     "published": "Tue, 01 Dec 2026 03:43:47 +0000",
-     "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
     }
    ]
   },
   "marketwatch": {
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
+    {
+     "title": "Why the housing slump hasn\u2019t broken the U.S. economy: the stock market has replaced the American dream",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 13:16:00 GMT"
+    },
+    {
+     "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 13:15:00 GMT"
+    },
+    {
+     "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 12:45:00 GMT"
+    },
     {
      "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
      "summary": "",
@@ -334,7 +418,7 @@
      "published": "Tue, 01 Dec 2026 12:15:00 GMT"
     },
     {
-     "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
+     "title": "Stock-market rebounds are a trap, says strategist who warns the bull is out of running room",
      "summary": "",
      "link": "https://www.marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories",
      "published": "Tue, 01 Dec 2026 11:39:00 GMT"
@@ -350,24 +434,6 @@
      "summary": "",
      "link": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
      "published": "Tue, 01 Dec 2026 11:11:00 GMT"
-    },
-    {
-     "title": "Stocks are caught in a \u2018Fed put\u2019 trap. Why the S&P 500\u2019s rally may stall at 7,500.",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 10:50:00 GMT"
-    },
-    {
-     "title": "\u2018We lawyered up\u2019: My sister emptied my parents\u2019 $1.8 million estate. Here\u2019s how she did it.",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 10:15:00 GMT"
-    },
-    {
-     "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 10:03:00 GMT"
     }
    ]
   }
