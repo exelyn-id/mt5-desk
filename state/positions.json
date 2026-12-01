@@ -1,29 +1,4 @@
 {
-  "5538955507": {
-    "symbol": "UKOILm",
-    "side": "BUY",
-    "entry": 92.254,
-    "r_distance": 0.41500000000000625,
-    "opened_at": 1796109667.7818327,
-    "sl0": 91.839,
-    "tp0": 93.167,
-    "source": "breakout_pending",
-    "pending_order": 5538955507,
-    "method": {
-      "rule_version": "v2",
-      "bqs": 80.0,
-      "bqs_parts": {
-        "touches": 0,
-        "h1_aligned_strong": 30,
-        "fresh_level": 25,
-        "day_extreme": 15,
-        "cheap_spread": 10
-      },
-      "touches": 0,
-      "factor": "netral"
-    },
-    "max_r": 0.0
-  },
   "5539430234": {
     "symbol": "JP225m",
     "side": "BUY",
