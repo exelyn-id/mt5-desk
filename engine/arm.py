@@ -67,7 +67,6 @@ def main():
                for r in (_h1 if _h1 is not None else [])]
     v1 = ta.analyse(h1_bars) if len(h1_bars) >= 60 else None
     h1_score = round(v1["score"], 2) if v1 else None
-    out["h1_score"] = h1_score
     px = (tk.bid + tk.ask) / 2
     spread = tk.ask - tk.bid
     cost = spread / atr
@@ -76,6 +75,7 @@ def main():
            "atr_m15": round(atr, 6), "cost_atr": round(cost, 3), "equity": acct.equity,
            "dc": {k: round(x, 6) for k, x in v["dc"].items()}, "rsi": round(v["rsi"], 1) if v["rsi"] else None}
 
+    out["h1_score"] = h1_score
     if cost > max_cost:
         out["stage"] = "too expensive: spread is %.2f ATR" % cost
         return out
