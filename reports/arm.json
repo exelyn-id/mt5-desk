@@ -1,33 +1,32 @@
 {
  "stage": "armed",
- "symbol": "TSLAm",
+ "symbol": "USOILm",
  "side": "BUY",
- "bid": 421.26,
- "ask": 421.37,
- "atr_m15": 2.077857,
- "cost_atr": 0.053,
- "equity": 903.55,
+ "bid": 85.797,
+ "ask": 85.811,
+ "atr_m15": 0.429786,
+ "cost_atr": 0.033,
+ "equity": 922.45,
  "dc": {
-  "high": 421.74,
-  "low": 412.96
+  "high": 86.187,
+  "low": 82.816
  },
- "rsi": 75.6,
- "h1_score": 0.85,
+ "rsi": 81.1,
+ "h1_score": 0.7,
  "tick_age_min": 0.0,
- "trigger": 422.19,
- "sl": 419.07,
- "tp": 429.04,
- "stop_distance": 3.12,
- "target_distance": 6.85,
+ "trigger": 86.239,
+ "sl": 85.594,
+ "tp": 87.657,
+ "stop_distance": 0.645,
+ "target_distance": 1.418,
  "bqs": {
-  "total": 100.0,
+  "total": 80.0,
   "pass": true,
   "touches": 0,
   "parts": {
    "touches": 0,
    "h1_aligned_strong": 30,
    "fresh_level": 25,
-   "expansion_bar": 20,
    "day_extreme": 15,
    "cheap_spread": 10
   }
@@ -42,20 +41,11 @@
  "daily": {
   "history_window": "epoch filter over 12 days",
   "history_probe": {
-   "wide": 59,
-   "today": 8
+   "wide": 60,
+   "today": 9
   },
   "server_offset_h": 0.0,
   "recent_deals": [
-   {
-    "t": "11-30 09:31",
-    "sym": "AUDUSDm",
-    "entry": 0,
-    "dir": "sell",
-    "vol": 0.56,
-    "profit": 0.0,
-    "cmt": "hermes-break"
-   },
    {
     "t": "11-30 09:57",
     "sym": "USDJPYm",
@@ -190,9 +180,18 @@
     "vol": 0.46,
     "profit": 2.44,
     "cmt": "[sl 1.63835]"
+   },
+   {
+    "t": "12-01 16:03",
+    "sym": "TSLAm",
+    "entry": 0,
+    "dir": "buy",
+    "vol": 0.14,
+    "profit": 0.0,
+    "cmt": "hermes-break"
    }
   ],
-  "entries_today": 4,
+  "entries_today": 5,
   "closed_today": 4,
   "results_today": [
    12.9,
@@ -204,27 +203,37 @@
   "wins": 3,
   "losses": 1,
   "net_today": -37.88,
-  "open_positions": 0,
+  "open_positions": 1,
   "pending_orders": 0,
   "balance": 903.55,
-  "equity": 903.55,
+  "equity": 922.45,
   "day_start_balance_est": 941.43,
-  "last_entry_age_min": 22.8,
-  "open_risks": [],
-  "heat_by_factor": {},
-  "heat_total_pct": 0.0
+  "last_entry_age_min": 23.3,
+  "open_risks": [
+   {
+    "symbol": "TSLAm",
+    "side": "BUY",
+    "risk": 43.82,
+    "factor": "netral",
+    "kind": "position"
+   }
+  ],
+  "heat_by_factor": {
+   "netral": 43.82
+  },
+  "heat_total_pct": 4.75
  },
  "spec": {
-  "tick_size": 0.01,
+  "tick_size": 0.001,
   "tick_value": 1.0,
-  "point": 0.01,
+  "point": 0.001,
   "trade_mode": 4,
   "vol_min": 0.01,
-  "vol_max": 10.0,
+  "vol_max": 100.0,
   "vol_step": 0.01
  },
- "volume": 0.14,
- "risk_usd_planned": 43.68,
+ "volume": 0.07,
+ "risk_usd_planned": 45.15,
  "attempts": [
   {
    "filling": 2,
@@ -234,7 +243,7 @@
  ],
  "result": {
   "retcode": 10009,
-  "order": 5542815154,
+  "order": 5543497211,
   "comment": "ok"
  },
  "expires_in_min": 180,
