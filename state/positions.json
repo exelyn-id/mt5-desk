@@ -23,7 +23,7 @@
       "touches": 0,
       "factor": "netral"
     },
-    "max_r": 0.205
+    "max_r": 0.24
   },
   "5543497211": {
     "symbol": "USOILm",
@@ -48,6 +48,6 @@
       "touches": 0,
       "factor": "netral"
     },
-    "max_r": 0.0
+    "max_r": 0.405
   }
 }
