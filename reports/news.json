@@ -1,15 +1,7 @@
 {
- "fetched_at": "2026-11-30T17:02:16+00:00",
+ "fetched_at": "2026-12-01T02:56:06+00:00",
  "calendar": {
   "upcoming_high_impact": [
-   {
-    "title": "GDP m/m",
-    "country": "CAD",
-    "date": "2026-11-30T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "-0.1%",
-    "previous": "0.0%"
-   },
    {
     "title": "RBA Gov Bullock Speaks",
     "country": "AUD",
@@ -31,7 +23,7 @@
     "country": "CHF",
     "date": "2026-12-02T02:30:00-05:00",
     "impact": "High",
-    "forecast": "-0.3%",
+    "forecast": "-0.2%",
     "previous": "0.2%"
    },
    {
@@ -39,7 +31,7 @@
     "country": "CAD",
     "date": "2026-12-04T08:30:00-05:00",
     "impact": "High",
-    "forecast": "20.3K",
+    "forecast": "19.2K",
     "previous": "-4.7K"
    },
    {
@@ -63,7 +55,7 @@
     "country": "USD",
     "date": "2026-12-04T08:30:00-05:00",
     "impact": "High",
-    "forecast": "92K",
+    "forecast": "94K",
     "previous": "165K"
    },
    {
@@ -75,7 +67,7 @@
     "previous": "4.1%"
    }
   ],
-  "total": 106
+  "total": 107
  },
  "feeds": {
   "dailyfx": {
@@ -139,6 +131,30 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "Japan manufacturing activity picks up in November as export orders surge",
+     "published": "Tue, 01 Dec 2026 00:43:20 GMT",
+     "link": "https://investinglive.com/news/japan-manufacturing-activity-picks-up-in-november-as-export-orders-surge/",
+     "summary": "Japan November manufacturing PMI 53.6 Prior 53.3 The figure marks a slight bounce from October's seven-month low reading, continuing to signal a solid improvement in the health of the manufacturing sector and one that was much firmer than the historical trend. Of note, Japanese firms registered stronger increases in bo"
+    },
+    {
+     "title": "Japan unemployment holds at 2.4%, giving the BOJ little reason to back down",
+     "published": "Mon, 30 Nov 2026 23:44:42 GMT",
+     "link": "https://investinglive.com/news/japan-unemployment-holds-at-2-4-giving-the-boj-little-reason-to-back-down/",
+     "summary": "Japan October unemployment rate 2.4% vs 2.4% expected Prior 2.4% There's no surprise with the data but sometimes, no news is good news. And that will especially be the case for the BOJ as policymakers look to build a case for another rate hike later this month. The tight labour market should help to give workers some b"
+    },
+    {
+     "title": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise",
+     "published": "Mon, 30 Nov 2026 21:41:29 GMT",
+     "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/",
+     "summary": "November ends: US stocks gain again as tech rebound gains steam Altman and Amodei both want a speed limit on AI. A look at who it protects WTI crude oil settles at $82.40. Sellers lean against the 100-bar MA on the 4-hour chart Nvidia board reportedly puts major changes on hold as GPU rental rates fall. Stock price bel"
+    },
+    {
+     "title": "Trump and Netanyahu have been talking about Iran",
+     "published": "Mon, 30 Nov 2026 18:35:56 GMT",
+     "link": "https://investinglive.com/news/trump-and-netanyahu-have-been-talking-about-iran/",
+     "summary": "I don't trust any reporting about the Iran war anymore, as virtually every source has proven themselves to be wrong or some kind of mouthpiece for an agenda. That said, the Iran war has grinded to a stalemate that I don't think anyone wants. Iran is firing on ships and today, the US evidently struck launch sites in Sou"
+    },
+    {
      "title": "Dallas Fed November manufacturing index 6.8 vs 13.4 prior",
      "published": "Mon, 30 Nov 2026 15:40:25 GMT",
      "link": "https://investinglive.com/news/dallas-fed-november-manufacturing-index-6-8-vs-13-4-prior/",
@@ -161,30 +177,6 @@
      "published": "Mon, 30 Nov 2026 13:00:08 GMT",
      "link": "https://investinglive.com/news/germany-november-preliminary-cpi-2-6-vs-2-7-y-y-expected/",
      "summary": "Prior +2.8% HICP +2.7% vs +2.7% y/y expected Prior +2.8% Core CPI Y/Y +2.2% vs +2.1% prior This just confirms what we've already seen with the state readings earlier in the session and that is headline inflation moderating further. Base effects are part of the reason here but there's also the re-implementation of speci"
-    },
-    {
-     "title": "Cyber Monday trading deals 2026: TradingView, Bookmap, Finviz and prop firms",
-     "published": "Mon, 30 Nov 2026 09:40:42 GMT",
-     "link": "https://investinglive.com/news/cyber-monday-trading-deals-2026-tradingview-bookmap-finviz-and-prop-firms/",
-     "summary": "Black Friday may officially be behind us, but Cyber Monday 2026 still offers some substantial discounts on trading platforms, stock research services, backtesting software, trading journals and prop-firm evaluations. Some of these deals are genuinely attractive. Others deserve a closer look at the renewal price, additi"
-    },
-    {
-     "title": "German state inflation readings hint at a softer November CPI print",
-     "published": "Mon, 30 Nov 2026 09:07:03 GMT",
-     "link": "https://investinglive.com/news/german-state-inflation-readings-hint-at-a-softer-november-cpi-print/",
-     "summary": "The state readings released around the same time: Bavaria November CPI +2.6% vs +2.8% y/y prior North Rhine Westphalia November CPI +2.5% vs +2.7% y/y prior Saxony November CPI +2.8% vs +2.9% y/y prior Baden-Wuerttemberg CPI +2.5% vs +2.7% y/y prior Headline inflation is seen moderating further across German states in "
-    },
-    {
-     "title": "Swiss economy comes back down to earth in Q3 as GDP misses estimates",
-     "published": "Mon, 30 Nov 2026 08:00:20 GMT",
-     "link": "https://investinglive.com/news/swiss-economy-comes-back-down-to-earth-in-q3-as-gdp-misses-estimates/",
-     "summary": "Switzerland Q3 GDP -0.1% vs +0.2% q/q expected Prior +1.9%; revised to +1.7% Switzerland Q3 GDP +2.7% vs +3.2% y/y expected Prior +2.8%; revised to +2.5% The headline estimate seems poor but after adjusting for seasonality and sporting events, the Swiss economy did grow by 0.,2% in the third quarter of the year at leas"
-    },
-    {
-     "title": "What are the main events for today?",
-     "published": "Mon, 30 Nov 2026 07:31:19 GMT",
-     "link": "https://investinglive.com/news/what-are-the-main-events-for-today-96/",
-     "summary": "EUROPEAN SESSION In the European session, the main highlight is the German inflation data which is expected to ease due to the significant selloff in energy prices during November. The data won't change anything for the ECB, though, as the central bank will still deliver a 25 bps rate hike in December and has already c"
     }
    ]
   },
@@ -192,44 +184,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Earnings call transcript: Atlas Engineered Products misses Q3 2026 estimates",
-     "published": "2026-11-30 16:54:00",
-     "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-atlas-engineered-products-misses-q3-2026-estimates-93CH-5056438"
+     "title": "Earnings call transcript: Cango posts Q3 2026 revenue drop as AI starts monetizing",
+     "published": "2026-12-01 02:49:16",
+     "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-cango-posts-q3-2026-revenue-drop-as-ai-starts-monetizing-93CH-5057317"
     },
     {
-     "title": "C.H. Robinson Worldwide files updated financials related to pending RXO merger",
-     "published": "2026-11-30 16:52:53",
-     "link": "https://www.investing.com/news/sec-filings/ch-robinson-worldwide-files-updated-financials-related-to-pending-rxo-merger-93CH-5056437"
+     "title": "FAA says Airbus A220 jets cannot take off in freezing fog",
+     "published": "2026-12-01 02:48:43",
+     "link": "https://www.investing.com/news/stock-market-news/faa-says-airbus-a220s-cannot-take-off-in-freezing-fog-5057030"
     },
     {
-     "title": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
-     "published": "2026-11-30 16:49:04",
-     "link": "https://www.investing.com/news/stock-market-news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-5056432"
+     "title": "Medline executive William Abrams sells $5 million in stock",
+     "published": "2026-12-01 02:46:15",
+     "link": "https://www.investing.com/news/insider-trading-news/medline-executive-william-abrams-sells-5-million-in-stock-93CH-5057316"
     },
     {
-     "title": "Stocks set to end rough November on a high note",
-     "published": "2026-11-30 16:37:07",
-     "link": "https://www.investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790"
+     "title": "NOW OR NEVER: InvestingPro under $1.75 a week (60% off)",
+     "published": "2026-12-01 02:38:04",
+     "link": "https://www.investing.com/news/stock-market-news/now-or-never-investingpro-under-175-a-week-60-off-5057306"
     },
     {
-     "title": "Targa strikes $13.3 billion deal for Kinetik, boosting Permian gas processing",
-     "published": "2026-11-30 16:36:52",
-     "link": "https://www.investing.com/news/stock-market-news/targa-to-buy-kinetik-in-133-billion-deal-to-expand-permian-gas-footprint-5055440"
+     "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+     "published": "2026-12-01 02:37:13",
+     "link": "https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294"
     },
     {
-     "title": "Poland stocks higher at close of trade; WIG30 up 0.51%",
-     "published": "2026-11-30 16:35:04",
-     "link": "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-051-5056425"
+     "title": "Australian housing market suffers its worst downturn in four decades",
+     "published": "2026-12-01 02:37:00",
+     "link": "https://www.investing.com/news/economy-news/australian-housing-market-suffers-its-worst-downturn-in-four-decades-5055702"
     },
     {
-     "title": "VinFast to buy Mexico auto plant from Mercedes, Nissan for $370M",
-     "published": "2026-11-30 16:32:35",
-     "link": "https://www.investing.com/news/company-news/vinfast-to-buy-mexico-auto-plant-from-mercedes-nissan-for-370m-93CH-5056424"
+     "title": "Why is Akeso stock surging today?",
+     "published": "2026-12-01 02:27:32",
+     "link": "https://www.investing.com/news/stock-market-news/why-is-akeso-stock-surging-today-93CH-5057295"
     },
     {
-     "title": "Oil gains but heads for first monthly loss since June on Middle East exports",
-     "published": "2026-11-30 16:30:45",
-     "link": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808"
+     "title": "Australia Q3 current account deficit widens more than expected",
+     "published": "2026-12-01 02:22:22",
+     "link": "https://www.investing.com/news/economic-indicators/australia-q3-current-account-deficit-widens-more-than-expected-5057293"
     }
    ]
   },
@@ -237,52 +229,52 @@
    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
    "items": [
     {
-     "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
-     "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-     "summary": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
-     "published": "Mon, 30 Nov 2026 16:01:13 GMT"
+     "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+     "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+     "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+     "published": "Mon, 30 Nov 2026 22:34:10 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-     "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-     "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
-     "published": "Mon, 30 Nov 2026 16:50:21 GMT"
+     "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+     "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+     "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
+     "published": "Tue, 01 Dec 2026 01:12:25 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+     "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+     "summary": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
+     "published": "Tue, 01 Dec 2026 02:39:40 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+     "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+     "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+     "published": "Mon, 30 Nov 2026 22:02:52 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-     "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+     "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
      "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
-     "published": "Mon, 30 Nov 2026 15:32:44 GMT"
+     "published": "Mon, 30 Nov 2026 21:16:20 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-     "title": "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
-     "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
-     "published": "Mon, 30 Nov 2026 13:39:19 GMT"
+     "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+     "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+     "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+     "published": "Mon, 30 Nov 2026 22:00:35 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-     "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-     "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial\u2019s WLFI token tumbled more than 50%.",
-     "published": "Mon, 30 Nov 2026 15:26:52 GMT"
+     "link": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
+     "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+     "summary": "The rebound in Anthropic shares changes everything for the AI trade, CNBC's Jim Cramer said Monday.",
+     "published": "Mon, 30 Nov 2026 23:27:29 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
      "title": "Trump allies are battling over an \u2018extinction-level event\u2019 for U.S. hemp industry",
      "summary": "A $38.7 billion hemp industry faces extinction as marijuana and alcohol giants battle hemp businesses for influence in Trump's Washington.",
      "published": "Mon, 30 Nov 2026 11:00:01 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-     "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-     "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-     "published": "Mon, 30 Nov 2026 14:40:45 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-     "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-     "summary": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
-     "published": "Mon, 30 Nov 2026 08:01:01 GMT"
     }
    ]
   },
@@ -290,16 +282,22 @@
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "items": [
     {
+     "title": "How gaming chip maker Nvidia became an AI giant worth trillions \u2013 in charts",
+     "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+     "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 00:04:39 GMT"
+    },
+    {
      "title": "Should I fix my energy bill? Four things to consider as prices soar",
      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
      "published": "Mon, 30 Nov 2026 10:13:20 GMT"
     },
     {
-     "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-     "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 30 Nov 2026 15:11:54 GMT"
+     "title": "US issues rare warning over risks of doing business in China",
+     "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+     "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 01:55:03 GMT"
     },
     {
      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
@@ -308,16 +306,10 @@
      "published": "Mon, 30 Nov 2026 10:17:10 GMT"
     },
     {
-     "title": "Are you paying too much tax? Here's how to check",
-     "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-     "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 30 Nov 2026 09:33:20 GMT"
-    },
-    {
-     "title": "Graduates from poor backgrounds earn \u00a36,000 a year less over their careers, think tank says",
-     "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-     "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 30 Nov 2026 00:02:13 GMT"
+     "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+     "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 15:11:54 GMT"
     },
     {
      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
@@ -326,16 +318,16 @@
      "published": "Fri, 27 Nov 2026 00:02:19 GMT"
     },
     {
-     "title": "Flights resume at Edinburgh Airport after EasyJet plane incident",
-     "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-     "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 30 Nov 2026 15:40:24 GMT"
+     "title": "East Midlands Railway to enter public ownership in May",
+     "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+     "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 18:28:22 GMT"
     },
     {
-     "title": "Some Scots in higher council tax bands to get \u00a3100 energy payment",
-     "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
-     "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 30 Nov 2026 16:04:08 GMT"
+     "title": "Are you paying too much tax? Here's how to check",
+     "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+     "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 09:33:20 GMT"
     }
    ]
   },
@@ -343,51 +335,51 @@
    "url": "https://cointelegraph.com/rss",
    "items": [
     {
+     "title": "Anthropic tests 14-day \u2018speed limit\u2019 on AI models building successors",
+     "published": "Tue, 01 Dec 2026 00:48:37 +0000",
+     "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
+     "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+     "published": "Mon, 30 Nov 2026 23:59:35 +0000",
+     "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
      "title": "Here\u2019s what happened in crypto today",
-     "published": "Mon, 30 Nov 2026 16:39:33 +0000",
+     "published": "Mon, 30 Nov 2026 23:01:32 +0000",
      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Core Scientific secures $1.125B loan for AI data center expansion",
-     "published": "Mon, 30 Nov 2026 14:04:50 +0000",
-     "link": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "USD1 recovered its peg, but can Gate\u2019s customers get their tokens back on time?",
+     "published": "Mon, 30 Nov 2026 22:50:36 +0000",
+     "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-     "published": "Mon, 30 Nov 2026 13:28:33 +0000",
-     "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Mercado Bitcoin restores more trading services after $49M hack",
+     "published": "Mon, 30 Nov 2026 22:43:47 +0000",
+     "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
-     "published": "Mon, 30 Nov 2026 13:13:49 +0000",
-     "link": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+     "published": "Mon, 30 Nov 2026 22:27:17 +0000",
+     "link": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "WLFI crash puts World Liberty\u2019s Dolomite borrowing under scrutiny",
-     "published": "Mon, 30 Nov 2026 15:15:10 +0000",
-     "link": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+     "published": "Mon, 30 Nov 2026 21:32:30 +0000",
+     "link": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
-     "published": "Mon, 30 Nov 2026 11:21:47 +0000",
-     "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
-    },
-    {
-     "title": "Worst November since 2018: Three things to know in Bitcoin this week",
-     "published": "Mon, 30 Nov 2026 10:50:13 +0000",
-     "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
-    },
-    {
-     "title": "French Senate advances 2027 budget with higher proposed crypto fines",
-     "published": "Mon, 30 Nov 2026 10:06:19 +0000",
-     "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "XRP Ledger\u2019s tokenized fund market posts 10x annual growth, led by credit funds",
+     "published": "Mon, 30 Nov 2026 19:36:33 +0000",
+     "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     }
    ]
@@ -396,52 +388,52 @@
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
     {
-     "title": "This is how the AI boom could end badly",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 16:44:00 GMT"
-    },
-    {
-     "title": "My husband maintains his dad\u2019s house while his sister lives there rent-free. Can we evict her when their father dies?",
+     "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
      "summary": "",
      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 16:30:00 GMT"
+     "published": "Mon, 30 Nov 2026 22:30:00 GMT"
     },
     {
-     "title": "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
+     "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 16:02:00 GMT"
+     "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 22:29:00 GMT"
     },
     {
-     "title": "Chip stocks could be \u2018stuck in limbo for a while.\u2019 Here\u2019s why.",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 15:48:00 GMT"
-    },
-    {
-     "title": "Before buying cheap tech stocks, consider this warning sign",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 15:39:00 GMT"
-    },
-    {
-     "title": "Dads are using paternity leave to save their families thousands of dollars \u2014 but it\u2019s still a \u2018boss lottery\u2019",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 15:10:00 GMT"
-    },
-    {
-     "title": "This biotech\u2019s stock rocketed 69% after lung-cancer drug outperforms Merck\u2019s Keytruda",
+     "title": "This biotech\u2019s stock rocketed 92% after lung-cancer drug outperforms Merck\u2019s Keytruda",
      "summary": "",
      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 14:51:00 GMT"
+     "published": "Mon, 30 Nov 2026 22:08:00 GMT"
     },
     {
-     "title": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
+     "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-     "published": "Mon, 30 Nov 2026 14:49:00 GMT"
+     "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 22:00:00 GMT"
+    },
+    {
+     "title": "These were the worst-performing stocks during a November marked by market mood swings",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 21:56:00 GMT"
+    },
+    {
+     "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn\u2019t so clear.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 21:50:00 GMT"
+    },
+    {
+     "title": "The S&P 500\u2019s 200-day moving average used to predict bear markets. Not anymore \u2014 here\u2019s what broke it.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 21:48:00 GMT"
+    },
+    {
+     "title": "Micron\u2019s stock took a beating in November. Here\u2019s how December could change its fortunes.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+     "published": "Mon, 30 Nov 2026 21:36:00 GMT"
     }
    ]
   }
