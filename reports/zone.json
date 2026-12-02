@@ -1,14 +1,14 @@
 {
- "stage": "blocked: 1.29 ATR above EMA20 (chasing)",
+ "stage": "blocked: 1.41 ATR above EMA20 (chasing)",
  "symbol": "UK100m",
  "side": "BUY",
- "bid": 10817.4,
- "ask": 10818.38,
+ "bid": 10824.41,
+ "ask": 10825.39,
  "equity": 819.88,
- "atr_m15": 7.226429,
- "atr_m5": 6.210714,
- "cost_atr": 0.136,
- "rsi_m15": 65.3,
+ "atr_m15": 9.55,
+ "atr_m5": 8.141429,
+ "cost_atr": 0.103,
+ "rsi_m15": 61.4,
  "h1": 0.85,
- "dist_ema20_atr": 1.29
+ "dist_ema20_atr": 1.41
 }
