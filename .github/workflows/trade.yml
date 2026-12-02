@@ -14,7 +14,7 @@ on:
       mode:
         description: "analyze = market read only, trade = risk engine"
         type: choice
-        options: [analyze, arm, detail, manual, pending, picks, retune, scan, session, trade, universe]
+        options: [analyze, arm, detail, manual, pending, picks, retune, scan, session, trade, universe, zone]
         default: trade
       symbols:
         description: "comma separated, used by detail mode"
@@ -250,6 +250,7 @@ jobs:
           if [ "${{ inputs.mode }}" = "pending" ]; then SCRIPT=pending.py; OUT=reports/pending.json; fi
           if [ "${{ inputs.mode }}" = "arm" ]; then SCRIPT=arm.py; OUT=reports/arm.json; fi
           if [ "${{ inputs.mode }}" = "universe" ]; then SCRIPT=universe.py; OUT=reports/universe.json; fi
+          if [ "${{ inputs.mode }}" = "zone" ]; then SCRIPT=zone_entry.py; OUT=reports/zone.json; fi
           if [ "${{ inputs.mode }}" = "session" ]; then SCRIPT=trader.py; OUT=reports/engine_probe.json; export EXITS_ONLY=1; fi
           export SYMBOLS="${{ inputs.symbols }}"
           export SYMBOL="${{ inputs.symbol }}" SIDE="${{ inputs.side }}" SL="${{ inputs.sl }}" TP="${{ inputs.tp }}" VOLUME="${{ inputs.volume }}"
@@ -262,6 +263,7 @@ jobs:
           echo "probe exit=$?"
           head -60 "$OUT"
           if [ "${{ inputs.mode }}" = "universe" ]; then SCRIPT=universe.py; OUT=reports/universe.json; fi
+          if [ "${{ inputs.mode }}" = "zone" ]; then SCRIPT=zone_entry.py; OUT=reports/zone.json; fi
           if [ "${{ inputs.mode }}" = "session" ]; then
             echo "== session scan =="
             unset EXITS_ONLY
