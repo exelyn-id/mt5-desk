@@ -1,28 +1,14 @@
 {
- "stage": "blocked: R:R 1.91 to structural target < 2.20",
- "symbol": "BTCUSDm",
+ "stage": "blocked: -1.59 ATR below EMA20 (chasing)",
+ "symbol": "EURUSDm",
  "side": "SELL",
- "bid": 60017.55,
- "ask": 60023.95,
+ "bid": 1.0835,
+ "ask": 1.08358,
  "equity": 765.42,
- "atr_m15": 332.205,
- "atr_m5": 168.415,
- "cost_atr": 0.019,
- "rsi_m15": 54.0,
+ "atr_m15": 0.000887,
+ "atr_m5": 0.0004,
+ "cost_atr": 0.09,
+ "rsi_m15": 42.0,
  "h1": -0.85,
- "dist_ema20_atr": 1.09,
- "zones_found": 29,
- "zones_active_near": 4,
- "zone": {
-  "kind": "fvg",
-  "top": 60133.31,
-  "bottom": 60022.36,
-  "fresh": false,
-  "touched": 4,
-  "note": "3-candle bearish imbalance"
- },
- "stop": 60175.41375,
- "stop_atr15": 0.46,
- "target": 59729.77,
- "rr": 1.91
+ "dist_ema20_atr": -1.59
 }
