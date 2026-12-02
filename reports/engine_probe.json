@@ -29,7 +29,7 @@
       "tp": 429.04,
       "profit": 4.2,
       "action": "close_stale",
-      "age_min": 1010.2,
+      "age_min": 1036.6,
       "result": {
         "retcode": 10018,
         "deal": 0,
@@ -39,7 +39,7 @@
         "bid": 0.0,
         "ask": 0.0,
         "comment": "Market closed",
-        "request_id": 838473560,
+        "request_id": 3417518786,
         "retcode_external": 0,
         "request": [
           1,
