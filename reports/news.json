@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T07:32:02+00:00",
+ "fetched_at": "2026-12-02T08:02:20+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -115,6 +115,18 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "Switzerland November CPI +1.4% vs +1.4% y/y expected",
+     "published": "Wed, 02 Dec 2026 07:30:06 GMT",
+     "link": "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/",
+     "summary": "Prior 1.5% CPI M/M -0.3% vs -0.2% expected Prior +0.2% Core CPI Y/Y +0.6% vs +0.5% prior The monthly CPI fell by 0.3% in November, while the annual inflation rate eased to 1.4%. The monthly decline was driven by lower prices for hotels, petrol and international package holidays. Prices also decreased for fruiting veget"
+    },
+    {
+     "title": "What are the main events for today?",
+     "published": "Wed, 02 Dec 2026 07:15:36 GMT",
+     "link": "https://investinglive.com/news/what-are-the-main-events-for-today-98/",
+     "summary": "EUROPEAN SESSION In the European session, the only highlight is the Swiss CPI report which is expected to show an easing in headline annual inflation to 1.4% vs 1.5% in the prior month. Like for everyone else, the largest contributor will be of course lower energy prices in November, so it won't be a surprise. Core inf"
+    },
+    {
      "title": "investingLive Asia-Pacific session wrap: Rising yields put Wall Street's recovery to the test",
      "published": "Wed, 02 Dec 2026 05:23:33 GMT",
      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-rising-yields-put-wall-street-s-recovery-to-the-test/",
@@ -149,18 +161,6 @@
      "published": "Tue, 01 Dec 2026 21:56:40 GMT",
      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-usd-jpy-jumps-as-the-ai-rebound-continues/",
      "summary": "US ISM manufacturing PMI for November 55.4 versus 55.0 expected JOLTS job openings 7.739M vs 7.450M estimate. Higher than expectations. November USA final S&P Global PMI 53.8 vs 54.5 prelim November Canada S&P Global PMI 50.1 vs 49.6 prior BoE's Breeden: We've seen a lot of downside news on inflation since the November"
-    },
-    {
-     "title": "Democrats elect Chuck Schumer as Senate majority leader",
-     "published": "Tue, 01 Dec 2026 15:56:40 GMT",
-     "link": "https://investinglive.com/news/democrats-elect-chuck-schumer-as-senate-majority-leader/",
-     "summary": "Current minority leader Chuck Schumer faced a challenge from Chris Van Hollen for Senate majority leader starting in January but it looks like the 76-year old New York Senator has fended off the challenge. Punchbowl reports the news so it's not yet official. Schumer's camp had at least 17 public pledges to 7 for Van Ho"
-    },
-    {
-     "title": "US ISM manufacturing PMI for November 55.4 versus 55.0 expected",
-     "published": "Tue, 01 Dec 2026 15:01:06 GMT",
-     "link": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/",
-     "summary": "Prior month 54.5 Details of the report. Prices paid: 70.2 vs 72.0 expected. Prior 75.2 Employment: 54.2 vs 52.5 expected. Prior 52.4 November components compared with October Production 54.8 vs 59.0 prior New orders: 56.9 vs 55.5 last month. -- cycle high Supplier deliveries 60.2 vs 59.1 prior Inventories 51.0 vs 51.4 "
     }
    ]
   },
@@ -168,44 +168,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Target stock rating downgraded to Sell by Roth/MKM on FY\u201927 earnings risks",
-     "published": "2026-12-02 07:23:18",
-     "link": "https://www.investing.com/news/analyst-ratings/target-stock-rating-downgraded-to-sell-by-rothmkm-on-fy27-earnings-risks-93CH-5060498"
+     "title": "Earnings call transcript: Fubon Financial posts record 9M26 profit in q3 2026",
+     "published": "2026-12-02 07:45:17",
+     "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-fubon-financial-posts-record-9m26-profit-in-q3-2026-93CH-5060529"
     },
     {
-     "title": "Roth/MKM initiates Lycos Energy stock with Buy on growth outlook",
-     "published": "2026-12-02 07:22:56",
-     "link": "https://www.investing.com/news/analyst-ratings/rothmkm-initiates-lycos-energy-stock-with-buy-on-growth-outlook-93CH-5060497"
+     "title": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters",
+     "published": "2026-12-02 07:43:31",
+     "link": "https://www.investing.com/news/stock-market-news/asian-stocks-lose-momentum-as-nvidia-scrutiny-revives-ai-trade-jitters-5060310"
     },
     {
-     "title": "Kering aims to double jewellery business by 2030",
-     "published": "2026-12-02 07:18:24",
-     "link": "https://www.investing.com/news/stock-market-news/kering-aims-to-double-jewellery-business-by-2030-5060493"
+     "title": "Baird upgrades Vestis stock rating to Outperform on turnaround progress",
+     "published": "2026-12-02 07:43:02",
+     "link": "https://www.investing.com/news/analyst-ratings/baird-upgrades-vestis-stock-rating-to-outperform-on-turnaround-progress-93CH-5060526"
     },
     {
-     "title": "Kering aims to double jewelry business by 2030, targets double-digit margin",
-     "published": "2026-12-02 07:17:47",
-     "link": "https://www.investing.com/news/earnings/kering-aims-to-double-jewelry-business-by-2030-targets-doubledigit-margin-5060491"
+     "title": "Baird upgrades Vestis stock rating to Outperform on turnaround progress",
+     "published": "2026-12-02 07:42:58",
+     "link": "https://www.investing.com/news/analyst-ratings/baird-upgrades-vestis-stock-rating-to-outperform-on-turnaround-progress-93CH-5060525"
     },
     {
-     "title": "SES SA stock gets Buy rating, EUR8 price target from UBS on defence upside",
-     "published": "2026-12-02 07:17:04",
-     "link": "https://www.investing.com/news/analyst-ratings/ses-sa-stock-gets-buy-rating-eur8-price-target-from-ubs-on-defence-upside-93CH-5060490"
+     "title": "CEMEX stock rating upgraded by RBC Capital on valuation, Mexico recovery",
+     "published": "2026-12-02 07:42:55",
+     "link": "https://www.investing.com/news/analyst-ratings/cemex-stock-rating-upgraded-by-rbc-capital-on-valuation-mexico-recovery-93CH-5060524"
     },
     {
-     "title": "Gold Fields raises cash component in sweetened Northern Star takeover proposal",
-     "published": "2026-12-02 07:14:40",
-     "link": "https://www.investing.com/news/stock-market-news/gold-fields-raises-cash-component-in-sweetened-northern-star-takeover-proposal-5060480"
+     "title": "Zara owner Inditex reports strong start to peak trading season",
+     "published": "2026-12-02 07:42:37",
+     "link": "https://www.investing.com/news/stock-market-news/zara-owner-inditex-reports-strong-start-to-peak-season-trading-5060442"
     },
     {
-     "title": "Grupo Aeroportuario del Pacifico stock rating upgraded by Morgan Stanley on valuation reset",
-     "published": "2026-12-02 07:11:09",
-     "link": "https://www.investing.com/news/analyst-ratings/grupo-aeroportuario-del-pacifico-stock-rating-upgraded-by-morgan-stanley-on-valuation-reset-93CH-5060477"
+     "title": "Swiss CPI drops 0.3% in November, annual inflation at 1.4%",
+     "published": "2026-12-02 07:40:17",
+     "link": "https://www.investing.com/news/economic-indicators/swiss-cpi-drops-03-in-november-annual-inflation-at-14-93CH-5060521"
     },
     {
-     "title": "Bilibili stock rating reinstated at Buy by Goldman Sachs on growth outlook",
-     "published": "2026-12-02 07:05:08",
-     "link": "https://www.investing.com/news/analyst-ratings/bilibili-stock-rating-reinstated-at-buy-by-goldman-sachs-on-growth-outlook-93CH-5060474"
+     "title": "Swiss CPI drops 0.3% in November, annual inflation at 1.4%",
+     "published": "2026-12-02 07:40:17",
+     "link": "https://www.investing.com/news/economic-indicators/swiss-cpi-drops-03-in-november-annual-inflation-at-14-93CH-5060522"
     }
    ]
   },
