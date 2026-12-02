@@ -105,6 +105,55 @@ def bqs(bars, level, side, atr, h1_score, cost_atr):
     return {"total": round(s, 1), "pass": s >= BQS_MIN, "touches": t, "parts": parts}
 
 
+LQS_MIN = float(os.environ.get("LQS_MIN", "70"))
+
+
+def chase_ok(side, rsi_m15, dist_ema_atr, rsi_max=70.0, dist_max=1.2):
+    """G1: the gate that would have blocked every entry of 1 December.
+
+    Those entries scored 80-100 on momentum while sitting 2.4-2.9 ATR above the
+    mean at RSI 75-83. Location has veto power now, so no score can override it.
+    """
+    if rsi_m15 is None or dist_ema_atr is None:
+        return False, "no rsi/ema data"
+    if side == "BUY":
+        if rsi_m15 > rsi_max:
+            return False, "rsi %.1f > %.0f (chasing)" % (rsi_m15, rsi_max)
+        if dist_ema_atr > dist_max:
+            return False, "%.2f ATR above EMA20 (chasing)" % dist_ema_atr
+    else:
+        if rsi_m15 < 100.0 - rsi_max:
+            return False, "rsi %.1f < %.0f (chasing)" % (rsi_m15, 100.0 - rsi_max)
+        if dist_ema_atr < -dist_max:
+            return False, "%.2f ATR below EMA20 (chasing)" % dist_ema_atr
+    return True, "ok"
+
+
+def lqs(zone, h1_score, side, m5_shift, rsi_m15, cost_atr):
+    """Location quality, 0-100. Zone and structure, not momentum."""
+    s, parts = 0.0, {}
+    if zone and not zone.get("invalid"):
+        s += 30
+        parts["zone_active"] = 30
+        if zone.get("fresh"):
+            parts["zone_fresh"] = True
+    if h1_score is not None and abs(h1_score) >= 0.7 and ((h1_score > 0) == (side == "BUY")):
+        s += 25
+        parts["h1_aligned"] = 25
+    if m5_shift:
+        s += 20
+        parts["m5_structure_shift"] = 20
+    if rsi_m15 is not None:
+        lo, hi = (40, 65) if side == "BUY" else (35, 60)
+        if lo <= rsi_m15 <= hi:
+            s += 15
+            parts["rsi_mid"] = 15
+    if cost_atr is not None and cost_atr <= 0.15:
+        s += 10
+        parts["cheap_spread"] = 10
+    return {"total": round(s, 1), "pass": s >= LQS_MIN, "parts": parts}
+
+
 def record(bqs_res, factor):
     """Compact tag written next to every entry for later validation."""
     return {"rule_version": RULE_VERSION, "bqs": bqs_res.get("total"),
