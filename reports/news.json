@@ -1,23 +1,7 @@
 {
- "fetched_at": "2026-12-01T17:02:29+00:00",
+ "fetched_at": "2026-12-02T07:01:39+00:00",
  "calendar": {
   "upcoming_high_impact": [
-   {
-    "title": "RBA Gov Bullock Speaks",
-    "country": "AUD",
-    "date": "2026-12-01T03:15:00-05:00",
-    "impact": "High",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "title": "GDP q/q",
-    "country": "AUD",
-    "date": "2026-12-01T19:30:00-05:00",
-    "impact": "High",
-    "forecast": "0.5%",
-    "previous": "0.4%"
-   },
    {
     "title": "CPI m/m",
     "country": "CHF",
@@ -55,7 +39,7 @@
     "country": "USD",
     "date": "2026-12-04T08:30:00-05:00",
     "impact": "High",
-    "forecast": "94K",
+    "forecast": "92K",
     "previous": "165K"
    },
    {
@@ -131,6 +115,42 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "investingLive Asia-Pacific session wrap: Rising yields put Wall Street's recovery to the test",
+     "published": "Wed, 02 Dec 2026 05:23:33 GMT",
+     "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-rising-yields-put-wall-street-s-recovery-to-the-test/",
+     "summary": "Headlines: Strong US labour data gets dollar bulls dreaming of a payrolls beat Intervention risks gather for USD/JPY as dollar bulls tempt fate again PBOC sets yuan fixing at 6.7079 today but Beijing's message remains the same Japan is ready to take decisive action on forex if needed, finance minister says Japan may be"
+    },
+    {
+     "title": "Japan may be ready to turn the page on deflation, government adviser suggests",
+     "published": "Wed, 02 Dec 2026 05:02:04 GMT",
+     "link": "https://investinglive.com/news/japan-may-be-ready-to-turn-the-page-on-deflation-government-adviser-suggests/",
+     "summary": "Its not the first time we're hearing this and it won't be the last surely. Japan's government economic adviser, Toshihiro Nagahama, is out with some interesting remarks to Reuters today: The possibility of Japan reverting to deflation is quite low There is scope to revise the joint policy statement between the governme"
+    },
+    {
+     "title": "PBOC sets yuan fixing at 6.7079 today but Beijing's message remains the same",
+     "published": "Wed, 02 Dec 2026 01:24:43 GMT",
+     "link": "https://investinglive.com/news/pboc-sets-yuan-fixing-at-6-7079-today-but-beijing-s-message-remains-the-same/",
+     "summary": "After setting the strongest yuan fixing since July 2022 yesterday, the PBOC is taking a small breather today by setting the mid-point rate at 6.7079 against the dollar. That's a touch higher than 6.7069 fix yesterday but I wouldn't read too much into that. That especially after the dollar strengthened across the board "
+    },
+    {
+     "title": "Australia Q3 GDP disappoints as growth becomes increasingly uneven",
+     "published": "Wed, 02 Dec 2026 00:30:26 GMT",
+     "link": "https://investinglive.com/news/australia-q3-gdp-disappoints-as-growth-becomes-increasingly-uneven/",
+     "summary": "Australia Q3 GDP +0.3% vs +0.5% q/q expected Prior +0.4% Australia Q3 GDP +1.9% vs +2.1% y/y expected Prior +2.1% That's a bit of a bummer as the economy faces a bit of a slowdown in Q3, with the seasonally adjusted figures missing on estimates above. That being said, I wouldn't read the softer headline numbers as an o"
+    },
+    {
+     "title": "Strong US labour data gets dollar bulls dreaming of a payrolls beat",
+     "published": "Tue, 01 Dec 2026 23:02:14 GMT",
+     "link": "https://investinglive.com/news/strong-us-labour-data-gets-dollar-bulls-dreaming-of-a-payrolls-beat/",
+     "summary": "We got the first two pieces of the US labour market puzzle this week and dollar bulls are certainly liking what they're seeing so far. That begs the question of whether are we being primed for a stronger-than-expected non-farm payrolls report on Friday? The JOLTS job openings data yesterday showed vacancies rising to 7"
+    },
+    {
+     "title": "investingLive Americas market news wrap: USD/JPY jumps as the AI rebound continues",
+     "published": "Tue, 01 Dec 2026 21:56:40 GMT",
+     "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-usd-jpy-jumps-as-the-ai-rebound-continues/",
+     "summary": "US ISM manufacturing PMI for November 55.4 versus 55.0 expected JOLTS job openings 7.739M vs 7.450M estimate. Higher than expectations. November USA final S&P Global PMI 53.8 vs 54.5 prelim November Canada S&P Global PMI 50.1 vs 49.6 prior BoE's Breeden: We've seen a lot of downside news on inflation since the November"
+    },
+    {
      "title": "Democrats elect Chuck Schumer as Senate majority leader",
      "published": "Tue, 01 Dec 2026 15:56:40 GMT",
      "link": "https://investinglive.com/news/democrats-elect-chuck-schumer-as-senate-majority-leader/",
@@ -141,42 +161,6 @@
      "published": "Tue, 01 Dec 2026 15:01:06 GMT",
      "link": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/",
      "summary": "Prior month 54.5 Details of the report. Prices paid: 70.2 vs 72.0 expected. Prior 75.2 Employment: 54.2 vs 52.5 expected. Prior 52.4 November components compared with October Production 54.8 vs 59.0 prior New orders: 56.9 vs 55.5 last month. -- cycle high Supplier deliveries 60.2 vs 59.1 prior Inventories 51.0 vs 51.4 "
-    },
-    {
-     "title": "JOLTS job openings 7.739M vs 7.450M estimate. Higher than expectations.",
-     "published": "Tue, 01 Dec 2026 15:00:39 GMT",
-     "link": "https://investinglive.com/news/jolts-job-openings-7-739m-vs-7-450m-estimate-higher-than-expectations/",
-     "summary": "The BLS JOLTs job opening data for the month of October 2026 shows: October components compared with revised September figures, seasonally adjusted: Hires 5.4 million vs 5.5 million. The hiring rate held at 3.4%. Total separations 5.2 million vs 5.4 million. Quits 3.3 million vs 3.4 million. The quits rate was 2.1%. La"
-    },
-    {
-     "title": "November USA final S&P Global PMI 53.8 vs 54.5 prelim",
-     "published": "Tue, 01 Dec 2026 14:47:09 GMT",
-     "link": "https://investinglive.com/news/november-usa-final-s-p-global-pmi-53-8-vs-54-5-prelim/",
-     "summary": "Weakest reading since March, but the 16th straight month above 50 Output growth was the joint-slowest since February New orders rose at the slowest pace in eight months New export orders fell again Supplier delivery times lengthened the most since August 2022 Stocks of purchases fell for the first time in nine months I"
-    },
-    {
-     "title": "November Canada S&P Global PMI 50.1 vs 49.6 prior",
-     "published": "Tue, 01 Dec 2026 14:33:05 GMT",
-     "link": "https://investinglive.com/news/november-canada-s-p-global-pmi-50-1-vs-49-6-prior/",
-     "summary": "Output fell for a second month, at the fastest pace in more than a year New orders fell for a third straight month New export orders fell for a sixth month, at a marked pace Supplier delivery times lengthened considerably Stocks of purchases and buying activity fell the most this year Input cost inflation was the lowes"
-    },
-    {
-     "title": "investingLive European news wrap: RBA Bullock expects economic slowdown; Eurozone CPI eases",
-     "published": "Tue, 01 Dec 2026 12:27:56 GMT",
-     "link": "https://investinglive.com/news/investinglive-european-news-wrap-rba-bullock-expects-economic-slowdown-eurozone-cpi-eases/",
-     "summary": "Articles: Solana consolidates near recent lows as a lasting recovery hinges on the Fed and Middle East developments Crude oil is caught between Middle East tensions and weakening demand risks What could slow Anthropic\u2019s momentum? Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected Ethereum's rebound lacks fun"
-    },
-    {
-     "title": "Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected",
-     "published": "Tue, 01 Dec 2026 10:00:14 GMT",
-     "link": "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/",
-     "summary": "Prior +4.0% Core CPI +2.4% vs +2.6 y/y expected Prior +2.6% Eurozone annual inflation is expected to have eased to 3.7% in November, down from 4.0% in October amid lower energy prices. Looking at the main components, energy inflation is expected to have slowed to 18.1% from 21.0% in October. Services inflation also mod"
-    },
-    {
-     "title": "What are the main events for today?",
-     "published": "Tue, 01 Dec 2026 07:22:09 GMT",
-     "link": "https://investinglive.com/news/what-are-the-main-events-for-today-97/",
-     "summary": "EUROPEAN SESSION In the European session, the main highlight is the Eurozone CPI report. The HICP Y/Y is expected at 3.8% vs 4.0% prior, while the Core CPI Y/Y is seen at 2.6% vs 2.6% prior. The easing in headline inflation is widely expected given the significant drop in commodity prices in November. This is also what"
     }
    ]
   },
@@ -184,44 +168,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Ollie\u2019s Bargain Outlet options imply 8.4% move on earnings",
-     "published": "2026-12-01 16:53:47",
-     "link": "https://www.investing.com/news/stock-market-news/ollies-bargain-outlet-options-imply-84-move-on-earnings-93CH-5059258"
+     "title": "Zara owner Inditex reports strong start to peak season trading",
+     "published": "2026-12-02 06:42:18",
+     "link": "https://www.investing.com/news/stock-market-news/zara-owner-inditex-reports-strong-start-to-peak-season-trading-5060442"
     },
     {
-     "title": "MiniMed at evercore healthconx: growth bets after medtronic split",
-     "published": "2026-12-01 16:53:11",
-     "link": "https://www.investing.com/news/transcripts/minimed-at-evercore-healthconx-growth-bets-after-medtronic-split-93CH-5059257"
+     "title": "Stifel initiates Alaunos Therapeutics stock with Buy on PH pipeline potential",
+     "published": "2026-12-02 06:40:49",
+     "link": "https://www.investing.com/news/analyst-ratings/stifel-initiates-alaunos-therapeutics-stock-with-buy-on-ph-pipeline-potential-93CH-5060446"
     },
     {
-     "title": "AutoZone options imply 4.5% move around Dec. 8 earnings",
-     "published": "2026-12-01 16:53:00",
-     "link": "https://www.investing.com/news/stock-market-news/autozone-options-imply-45-move-around-dec-8-earnings-93CH-5059256"
+     "title": "Stocks wobble while dollar climbs on hawkish Fed bets",
+     "published": "2026-12-02 06:36:50",
+     "link": "https://www.investing.com/news/economy-news/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets-5060229"
     },
     {
-     "title": "InterGroup raises annual salary for president and COO David C. Gonzalez",
-     "published": "2026-12-01 16:52:37",
-     "link": "https://www.investing.com/news/sec-filings/intergroup-raises-annual-salary-for-president-and-coo-david-c-gonzalez-93CH-5059255"
+     "title": "Buffett\u2019s big bet on Japan trading companies helped launch world-beating Nikkei rally",
+     "published": "2026-12-02 06:36:33",
+     "link": "https://www.investing.com/news/stock-market-news/buffetts-big-bet-on-japan-trading-companies-helped-launch-worldbeating-nikkei-rally-5060168"
     },
     {
-     "title": "Sunbelt Rentals options signal 5.2% move ahead of earnings",
-     "published": "2026-12-01 16:52:10",
-     "link": "https://www.investing.com/news/stock-market-news/sunbelt-rentals-options-signal-52-move-ahead-of-earnings-93CH-5059254"
+     "title": "Cooper Companies stock rating cut by Stifel on CVI market share concerns",
+     "published": "2026-12-02 06:35:00",
+     "link": "https://www.investing.com/news/analyst-ratings/cooper-companies-stock-rating-cut-by-stifel-on-cvi-market-share-concerns-93CH-5060440"
     },
     {
-     "title": "Academy Sports options signal 7.6% move around Dec. 8 earnings",
-     "published": "2026-12-01 16:51:13",
-     "link": "https://www.investing.com/news/stock-market-news/academy-sports-options-signal-76-move-around-dec-8-earnings-93CH-5059253"
+     "title": "BitDelta Introduces a New Brand Identity Built Around \u201cTrade Without Compromise\u201d",
+     "published": "2026-12-02 06:34:06",
+     "link": "https://www.investing.com/news/press-releases/bitdelta-introduces-a-new-brand-identity-built-around-trade-without-compromise-5060439"
     },
     {
-     "title": "Synopsys options imply 7.5% move around Dec. 8 earnings",
-     "published": "2026-12-01 16:50:17",
-     "link": "https://www.investing.com/news/stock-market-news/synopsys-options-imply-75-move-around-dec-8-earnings-93CH-5059251"
+     "title": "Siemens and ALSO sign deal to target \u20ac125 bln IoT market",
+     "published": "2026-12-02 06:31:24",
+     "link": "https://www.investing.com/news/stock-market-news/siemens-and-also-sign-deal-to-target-125-bln-iot-market-93CH-5060438"
     },
     {
-     "title": "Guardant Health at Piper Sandler conference: shield gains momentum",
-     "published": "2026-12-01 16:49:56",
-     "link": "https://www.investing.com/news/transcripts/guardant-health-at-piper-sandler-conference-shield-gains-momentum-93CH-5059250"
+     "title": "Nvidia seeks to reassure investors as lawmakers challenge Huang over alleged spy ties",
+     "published": "2026-12-02 06:30:23",
+     "link": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377"
     }
    ]
   },
@@ -229,52 +213,52 @@
    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
    "items": [
     {
+     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+     "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+     "published": "Wed, 02 Dec 2026 01:10:27 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+     "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+     "summary": "Berkshire has accumulated paper gains of nearly 130%, excluding dividends, from its investments in five Japanese trading houses.",
+     "published": "Wed, 02 Dec 2026 04:21:06 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+     "title": "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
+     "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+     "published": "Wed, 02 Dec 2026 03:32:08 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+     "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+     "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
+     "published": "Wed, 02 Dec 2026 06:43:32 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+     "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+     "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
+     "published": "Tue, 01 Dec 2026 23:04:20 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+     "title": "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
+     "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+     "published": "Wed, 02 Dec 2026 04:20:11 GMT"
+    },
+    {
      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
      "title": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
      "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
-     "published": "Tue, 01 Dec 2026 15:20:51 GMT"
+     "published": "Wed, 02 Dec 2026 04:12:42 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-     "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-     "summary": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
-     "published": "Tue, 01 Dec 2026 16:51:39 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-     "title": "Job openings rose in October to highest level in more than two years",
-     "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
-     "published": "Tue, 01 Dec 2026 17:01:17 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
-     "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-     "summary": "SpaceX and CoreWeave are turning to special-purpose vehicles and chip-backed loans as AI financing expands beyond corporate bonds.",
-     "published": "Tue, 01 Dec 2026 16:51:28 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-     "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-     "summary": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
-     "published": "Tue, 01 Dec 2026 16:57:54 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
-     "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
-     "summary": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
-     "published": "Tue, 01 Dec 2026 13:19:09 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
-     "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-     "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
-     "published": "Tue, 01 Dec 2026 15:07:46 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-     "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-     "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
-     "published": "Tue, 01 Dec 2026 14:32:54 GMT"
+     "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+     "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+     "summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
+     "published": "Wed, 02 Dec 2026 06:00:01 GMT"
     }
    ]
   },
@@ -282,10 +266,22 @@
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "items": [
     {
-     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-     "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 17:00:47 GMT"
+     "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+     "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+     "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 00:09:36 GMT"
+    },
+    {
+     "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+     "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+     "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 05:55:50 GMT"
+    },
+    {
+     "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+     "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+     "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 04:45:43 GMT"
     },
     {
      "title": "Ford to end car production in Germany after more than 100 years",
@@ -294,40 +290,28 @@
      "published": "Tue, 01 Dec 2026 13:54:09 GMT"
     },
     {
+     "title": "Could hackers take control of your car?",
+     "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+     "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 00:49:42 GMT"
+    },
+    {
+     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 04:40:45 GMT"
+    },
+    {
      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
      "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
      "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 16:28:02 GMT"
+     "published": "Tue, 01 Dec 2026 22:23:25 GMT"
     },
     {
      "title": "How Nvidia became a money-making machine worth trillions",
      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
      "published": "Tue, 01 Dec 2026 10:22:28 GMT"
-    },
-    {
-     "title": "Thames Water's lenders submit last ditch rescue plan",
-     "summary": "The lenders offer to write off 40% of Thames Water's \u00a317bn debt, inject new funds and set aside \u00a31.5bn to pay for future fines.",
-     "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 10:46:08 GMT"
-    },
-    {
-     "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-     "summary": "It says the results do not have consequences for today\u2019s security systems but raise questions about the future of online security.",
-     "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 08:40:34 GMT"
-    },
-    {
-     "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-     "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
-     "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 11:49:59 GMT"
-    },
-    {
-     "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-     "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
-     "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-     "published": "Tue, 01 Dec 2026 16:46:54 GMT"
     }
    ]
   },
@@ -335,51 +319,51 @@
    "url": "https://cointelegraph.com/rss",
    "items": [
     {
-     "title": "ECB digital euro initiative draws interest from 130 institutions",
-     "published": "Tue, 01 Dec 2026 13:59:49 +0000",
-     "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
-    },
-    {
      "title": "Here\u2019s what happened in crypto today",
-     "published": "Tue, 01 Dec 2026 13:43:58 +0000",
+     "published": "Wed, 02 Dec 2026 05:29:19 +0000",
      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "What if AI breaks Bitcoin\u2019s SHA-256? Satoshi had a plan",
-     "published": "Tue, 01 Dec 2026 01:45:48 +0000",
-     "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+     "published": "Wed, 02 Dec 2026 06:50:01 +0000",
+     "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Judge backs six-week deadline to return crypto from Binance hack",
-     "published": "Tue, 01 Dec 2026 13:27:15 +0000",
-     "link": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+     "published": "Wed, 02 Dec 2026 06:36:25 +0000",
+     "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Russia\u2019s biggest bank rolls out wallets with BTC, ETH and USDT support",
-     "published": "Tue, 01 Dec 2026 12:54:07 +0000",
-     "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+     "published": "Wed, 02 Dec 2026 00:57:04 +0000",
+     "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-     "published": "Tue, 01 Dec 2026 12:11:42 +0000",
-     "link": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Fed\u2019s Bowman warns stablecoin rules may miss GENIUS Act start date",
+     "published": "Tue, 01 Dec 2026 22:35:23 +0000",
+     "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-     "published": "Tue, 01 Dec 2026 10:55:01 +0000",
-     "link": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Binance admits delay in firing executive over suspicious transfers",
+     "published": "Wed, 02 Dec 2026 02:29:46 +0000",
+     "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "French bank\u2019s $133M hack tops November crypto-linked thefts: PeckShield",
-     "published": "Tue, 01 Dec 2026 09:56:11 +0000",
-     "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+     "published": "Wed, 02 Dec 2026 03:59:04 +0000",
+     "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
+     "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+     "published": "Tue, 01 Dec 2026 19:46:52 +0000",
+     "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     }
    ]
@@ -388,52 +372,52 @@
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
     {
-     "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+     "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 16:39:00 GMT"
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 03:15:00 GMT"
     },
     {
-     "title": "Don\u2019t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+     "title": "Warren Buffett, the world\u2019s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 16:13:00 GMT"
+     "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 01:07:00 GMT"
     },
     {
-     "title": "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
+     "title": "Corporate insiders are buying the dip again \u2014 and that\u2019s a good sign for the stock market",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 16:08:00 GMT"
+     "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 01:00:00 GMT"
     },
     {
-     "title": "More dads are using paternity leave to save their families thousands of dollars \u2014 but they still have to win the \u2018boss lottery\u2019",
+     "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents\u2019 Christmas flights and hotel. Is that fair?",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 16:03:00 GMT"
+     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 00:30:00 GMT"
     },
     {
-     "title": "Job openings hit 2\u00bd-year high. Is hiring also on the upswing?",
+     "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 15:45:00 GMT"
-    },
-    {
-     "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 15:42:00 GMT"
-    },
-    {
-     "title": "Cerebras\u2019s stock soars toward best day ever following Nvidia partnership",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 15:24:00 GMT"
+     "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 00:30:00 GMT"
     },
     {
      "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
      "summary": "",
      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-     "published": "Tue, 01 Dec 2026 15:20:00 GMT"
+     "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+     "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 23:45:00 GMT"
+    },
+    {
+     "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+     "published": "Tue, 01 Dec 2026 22:55:00 GMT"
     }
    ]
   }
