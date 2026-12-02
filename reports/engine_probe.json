@@ -1,54 +1,56 @@
 {
-  "stage": "exits managed, entries skipped (EXITS_ONLY)",
-  "execute": true,
+  "stage": "exits managed; entries only via arm/pending (method v2)",
+  "execute": false,
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 882.34,
-    "balance": 858.4,
+    "equity": 827.97,
+    "balance": 859.28,
     "currency": "USD",
     "leverage": 2000,
     "trade_allowed": true
   },
   "state": {
-    "day": "2026-12-01",
-    "day_start_equity": 882.34,
+    "day": "2026-12-02",
+    "day_start_equity": 827.91,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
   "positions": [
-    "TradePosition(ticket=5542815154, time=1796141024, time_msc=1796141024314, time_update=1796141024, time_update_msc=1796141024314, type=0, magic=20261127, identifier=5542815154, reason=3, volume=0.14, price_open=422.20000000000005, sl=419.07, tp=429.04, price_current=423.91, swap=0.0, profit=23.94, symbol='TSLAm', comment='hermes-break', external_id='')"
+    "TradePosition(ticket=5542815154, time=1796141024, time_msc=1796141024314, time_update=1796141024, time_update_msc=1796141024314, type=0, magic=20261127, identifier=5542815154, reason=3, volume=0.14, price_open=422.20000000000005, sl=419.07, tp=429.04, price_current=422.5, swap=0.0, profit=4.2, symbol='TSLAm', comment='hermes-break', external_id='')",
+    "TradePosition(ticket=5543991138, time=1796151619, time_msc=1796151619133, time_update=1796151619, time_update_msc=1796151619133, type=0, magic=20261127, identifier=5543991138, reason=3, volume=0.26, price_open=27501.21, sl=27333.51, tp=27870.12, price_current=27364.39, swap=0.0, profit=-35.57, symbol='USTECm', comment='hermes-break', external_id='')"
   ],
-  "orders": [
-    "TradeOrder(ticket=5543991138, time_setup=1796145688, time_setup_msc=1796145688907, time_done=0, time_done_msc=0, time_expiration=1796156460, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.26, volume_current=0.26, price_open=27501.21, sl=27333.51, tp=27870.12, price_current=27449.16, price_stoplimit=0.0, symbol='USTECm', comment='hermes-break', external_id='')"
+  "orders": [],
+  "exit_actions": [
+    {
+      "ticket": "5542815154",
+      "symbol": "TSLAm",
+      "r": 0.1,
+      "sl": 419.07,
+      "tp": 429.04,
+      "profit": 4.2,
+      "action": "would_close_stale",
+      "age_min": 671.8
+    },
+    {
+      "ticket": "5543991138",
+      "symbol": "USTECm",
+      "r": -0.82,
+      "sl": 27333.51,
+      "tp": 27870.12,
+      "profit": -35.57,
+      "action": "would_close_stale",
+      "age_min": 551.7
+    }
   ],
-  "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
     "history_probe": {
-      "wide": 62,
-      "today": 11
+      "wide": 64,
+      "today": 0
     },
     "server_offset_h": 0.0,
     "recent_deals": [
-      {
-        "t": "11-30 13:39",
-        "sym": "EURUSDm",
-        "entry": 0,
-        "dir": "sell",
-        "vol": 0.48,
-        "profit": 0.0,
-        "cmt": "hermes-break"
-      },
-      {
-        "t": "11-30 13:39",
-        "sym": "AUDUSDm",
-        "entry": 1,
-        "dir": "buy",
-        "vol": 0.56,
-        "profit": 91.84,
-        "cmt": "[tp 0.66014]"
-      },
       {
         "t": "11-30 16:34",
         "sym": "EURUSDm",
@@ -174,27 +176,30 @@
         "vol": 0.07,
         "profit": -45.15,
         "cmt": "[sl 85.594]"
+      },
+      {
+        "t": "12-01 19:00",
+        "sym": "USTECm",
+        "entry": 0,
+        "dir": "buy",
+        "vol": 0.26,
+        "profit": 0.0,
+        "cmt": "hermes-break"
       }
     ],
-    "entries_today": 6,
-    "closed_today": 5,
-    "results_today": [
-      12.9,
-      2.35,
-      -55.57,
-      2.44,
-      -45.15
-    ],
-    "loss_streak": 1,
-    "wins": 3,
-    "losses": 2,
-    "net_today": -83.03,
-    "open_positions": 1,
-    "pending_orders": 1,
-    "balance": 858.4,
-    "equity": 882.34,
-    "day_start_balance_est": 941.43,
-    "last_entry_age_min": 60.2,
+    "entries_today": 0,
+    "closed_today": 0,
+    "results_today": [],
+    "loss_streak": 0,
+    "wins": 0,
+    "losses": 0,
+    "net_today": 0,
+    "open_positions": 2,
+    "pending_orders": 0,
+    "balance": 859.28,
+    "equity": 827.97,
+    "day_start_balance_est": 859.28,
+    "last_entry_age_min": null,
     "open_risks": [
       {
         "symbol": "TSLAm",
@@ -208,13 +213,13 @@
         "side": "BUY",
         "risk": 43.6,
         "factor": "netral",
-        "kind": "pending"
+        "kind": "position"
       }
     ],
     "heat_by_factor": {
       "netral": 87.42
     },
-    "heat_total_pct": 9.91
+    "heat_total_pct": 10.56
   },
   "calendar_probe": {
     "blocked": false,
@@ -222,11 +227,14 @@
     "checked": 107,
     "error": null
   },
-  "day_drawdown": 0.0628,
+  "day_drawdown": 0.0364,
   "day_baseline": {
-    "used": 941.43,
-    "from_state": 882.34,
+    "used": 859.28,
+    "from_state": 827.91,
     "source": "balance minus realised today"
   },
-  "exits_only": true
+  "method": {
+    "rule_version": "v2",
+    "market_entry_disabled": true
+  }
 }
