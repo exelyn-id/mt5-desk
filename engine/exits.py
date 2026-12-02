@@ -12,6 +12,7 @@ import time
 
 import events
 import method
+import zones
 
 MAGIC = 20261127
 MAX_MINUTES = int(os.environ.get("TIME_STOP_MIN", "90"))
@@ -193,7 +194,20 @@ def manage(mt5, meta_path, atr_tf, bars_fn, dry_run=False):
 
         # 3) ATR trail, tighten only
         if r_now >= TRAIL_AT and a:
-            new_sl = cur - TRAIL_ATR * a if is_buy else cur + TRAIL_ATR * a
+            # v3: trail behind the last M5 swing, not a blind ATR multiple, so a
+            # winner is not cut short by a normal pullback candle
+            m5 = bars_fn(p["symbol"], atr_tf, 80)
+            struct = None
+            if m5:
+                struct = zones.last_swing_low(m5) if is_buy else zones.last_swing_high(m5)
+            if struct is None:
+                usable = False
+            elif is_buy:
+                usable = (cur - 3 * a) < struct < cur
+            else:
+                usable = cur < struct < (cur + 3 * a)
+            new_sl = (struct if usable
+                      else (cur - TRAIL_ATR * a if is_buy else cur + TRAIL_ATR * a))
             better = (new_sl > sl) if is_buy else (sl == 0 or new_sl < sl)
             if better:
                 if dry_run:
