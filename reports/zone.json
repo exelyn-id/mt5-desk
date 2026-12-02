@@ -1,14 +1,28 @@
 {
- "stage": "blocked: 1.21 ATR above EMA20 (chasing)",
- "symbol": "USOILm",
+ "stage": "blocked: R:R 0.62 to structural target < 2.20",
+ "symbol": "UKOILm",
  "side": "BUY",
- "bid": 87.26,
- "ask": 87.274,
+ "bid": 95.608,
+ "ask": 95.625,
  "equity": 765.42,
- "atr_m15": 0.344143,
- "atr_m5": 0.165786,
- "cost_atr": 0.041,
- "rsi_m15": 60.7,
+ "atr_m15": 0.3115,
+ "atr_m5": 0.157071,
+ "cost_atr": 0.055,
+ "rsi_m15": 58.7,
  "h1": 0.7,
- "dist_ema20_atr": 1.21
+ "dist_ema20_atr": 0.58,
+ "zones_found": 51,
+ "zones_active_near": 1,
+ "zone": {
+  "kind": "fvg",
+  "top": 95.557,
+  "bottom": 95.489,
+  "fresh": false,
+  "touched": 2,
+  "note": "3-candle bullish imbalance"
+ },
+ "stop": 95.449732,
+ "stop_atr15": 0.34,
+ "target": 95.623,
+ "rr": 0.62
 }
