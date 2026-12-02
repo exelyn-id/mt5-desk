@@ -1,42 +1,14 @@
 {
- "stage": "blocked: lqs 55 < 70",
- "symbol": "AUDJPYm",
+ "stage": "blocked: 1.29 ATR above EMA20 (chasing)",
+ "symbol": "UK100m",
  "side": "BUY",
- "bid": 106.543,
- "ask": 106.554,
+ "bid": 10817.4,
+ "ask": 10818.38,
  "equity": 819.88,
- "atr_m15": 0.086286,
- "atr_m5": 0.0395,
- "cost_atr": 0.127,
- "rsi_m15": 54.1,
- "h1": 0.55,
- "dist_ema20_atr": -0.25,
- "zones_found": 57,
- "zones_active_near": 2,
- "zone": {
-  "kind": "fvg",
-  "top": 106.466,
-  "bottom": 106.438,
-  "fresh": false,
-  "touched": 1,
-  "note": "3-candle bullish imbalance"
- },
- "stop": 106.428125,
- "stop_atr15": 0.44,
- "target": 106.56,
- "rr": 2.48,
- "m5_shift": {
-  "ok": false,
-  "level": 106.713
- },
- "in_zone": false,
- "lqs": {
-  "total": 55.0,
-  "pass": false,
-  "parts": {
-   "zone_active": 30,
-   "rsi_mid": 15,
-   "cheap_spread": 10
-  }
- }
+ "atr_m15": 7.226429,
+ "atr_m5": 6.210714,
+ "cost_atr": 0.136,
+ "rsi_m15": 65.3,
+ "h1": 0.85,
+ "dist_ema20_atr": 1.29
 }
