@@ -1,16 +1,42 @@
 {
- "stage": "blocked: no unmitigated zone within 1.5 ATR of price",
- "symbol": "EURAUDm",
- "side": "SELL",
- "bid": 1.63971,
- "ask": 1.63988,
- "equity": 832.33,
- "atr_m15": 0.001305,
- "atr_m5": 0.000731,
- "cost_atr": 0.13,
- "rsi_m15": 52.1,
- "h1": -0.55,
- "dist_ema20_atr": -0.05,
- "zones_found": 40,
- "zones_active_near": 0
+ "stage": "blocked: lqs 55 < 70",
+ "symbol": "AUDJPYm",
+ "side": "BUY",
+ "bid": 106.543,
+ "ask": 106.554,
+ "equity": 819.88,
+ "atr_m15": 0.086286,
+ "atr_m5": 0.0395,
+ "cost_atr": 0.127,
+ "rsi_m15": 54.1,
+ "h1": 0.55,
+ "dist_ema20_atr": -0.25,
+ "zones_found": 57,
+ "zones_active_near": 2,
+ "zone": {
+  "kind": "fvg",
+  "top": 106.466,
+  "bottom": 106.438,
+  "fresh": false,
+  "touched": 1,
+  "note": "3-candle bullish imbalance"
+ },
+ "stop": 106.428125,
+ "stop_atr15": 0.44,
+ "target": 106.56,
+ "rr": 2.48,
+ "m5_shift": {
+  "ok": false,
+  "level": 106.713
+ },
+ "in_zone": false,
+ "lqs": {
+  "total": 55.0,
+  "pass": false,
+  "parts": {
+   "zone_active": 30,
+   "rsi_mid": 15,
+   "cheap_spread": 10
+  }
+ }
 }
