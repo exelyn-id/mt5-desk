@@ -57,9 +57,17 @@ on:
         type: string
         default: "auto"
       rr:
-        description: "arm mode: reward multiple"
+        description: "arm/zone mode: reward multiple"
         type: string
         default: "2.2"
+      h1_min:
+        description: "zone mode: minimum |H1| bias"
+        type: string
+        default: "0.70"
+      dry:
+        description: "zone mode: 1 = compute the plan, send nothing"
+        type: string
+        default: "0"
       sl_atr:
         description: "arm mode: stop distance in M15 ATR"
         type: string
@@ -257,6 +265,7 @@ jobs:
           export KEEP="${{ inputs.keep }}"
           export TRIGGER="${{ inputs.trigger }}" EXPIRY_MIN="${{ inputs.expiry_min }}" KIND="${{ inputs.kind }}"
           export RR="${{ inputs.rr }}" SL_ATR="${{ inputs.sl_atr }}"
+          export H1_MIN="${{ inputs.h1_min }}" DRY_RUN="${{ inputs.dry }}"
           WINSCRIPT="Z:$(printf '%s' "$PWD/engine/$SCRIPT" | tr '/' '\\')"
           EXECUTE="${{ (inputs.execute == true || github.event_name == 'schedule') && '1' || '0' }}" \
             timeout 420 "$WINE" 'C:\Py312\python.exe' "$WINSCRIPT" > "$OUT" 2>/tmp/probe_err.log
