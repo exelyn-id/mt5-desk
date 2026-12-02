@@ -67,8 +67,17 @@ def main():
     if not mt5.initialize():
         return {"stage": "init failed", "last_error": mt5.last_error()}
     mt5.symbol_select(sym, True)
-    time.sleep(1.0)
-    si, tk, acct = mt5.symbol_info(sym), mt5.symbol_info_tick(sym), mt5.account_info()
+    time.sleep(0.5)
+    # A spec read right after symbol_select can answer trade_tick_size/value == 0
+    # for a symbol that was not already streaming; size then collapses to zero.
+    # Poll until the spec is complete (up to ~4s) before declaring it unsizable.
+    si, tk = None, None
+    for _ in range(8):
+        si, tk = mt5.symbol_info(sym), mt5.symbol_info_tick(sym)
+        if si and tk and tk.bid and si.trade_tick_size and si.trade_tick_value:
+            break
+        time.sleep(0.5)
+    acct = mt5.account_info()
     if not si or not tk or not acct or not tk.bid:
         return {"stage": "no quote", "symbol": sym}
 
@@ -182,7 +191,9 @@ def main():
 
     per_unit = si.trade_tick_value / si.trade_tick_size if si.trade_tick_size else None
     if not per_unit:
-        out["stage"] = "cannot size: no tick value"
+        out["stage"] = ("cannot size: no tick value (tick_size=%s tick_value=%s)"
+                        % (getattr(si, "trade_tick_size", None),
+                           getattr(si, "trade_tick_value", None)))
         return out
     step = si.volume_step or 0.01
     vol = round(risk_usd / (stop_dist * per_unit) / step) * step
