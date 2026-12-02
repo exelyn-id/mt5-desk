@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T12:01:57+00:00",
+ "fetched_at": "2026-12-02T13:31:17+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -115,6 +115,12 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "investingLive European news wrap: Swiss CPI matches expectations, Eurozone unemployment rises",
+     "published": "Wed, 02 Dec 2026 12:34:59 GMT",
+     "link": "https://investinglive.com/news/investinglive-european-news-wrap-swiss-cpi-matches-expectations-eurozone-unemployment-rises/",
+     "summary": "Articles: Zcash remains rangebound amid lack of fresh catalysts as macro headwinds continue to dominate Crude oil extends gains amid prolonged Middle East tensions as Trump rules out a deal with Iran Eurozone unemployment rate rises to 6.6% in October amid gradual labour market cooling Bitcoin remains under pressure ne"
+    },
+    {
      "title": "Eurozone unemployment rate rises to 6.6% in October amid gradual labour market cooling",
      "published": "Wed, 02 Dec 2026 10:14:33 GMT",
      "link": "https://investinglive.com/news/eurozone-unemployment-rate-rises-to-6-6-in-october-amid-gradual-labour-market-cooling/",
@@ -155,12 +161,6 @@
      "published": "Wed, 02 Dec 2026 00:30:26 GMT",
      "link": "https://investinglive.com/news/australia-q3-gdp-disappoints-as-growth-becomes-increasingly-uneven/",
      "summary": "Australia Q3 GDP +0.3% vs +0.5% q/q expected Prior +0.4% Australia Q3 GDP +1.9% vs +2.1% y/y expected Prior +2.1% That's a bit of a bummer as the economy faces a bit of a slowdown in Q3, with the seasonally adjusted figures missing on estimates above. That being said, I wouldn't read the softer headline numbers as an o"
-    },
-    {
-     "title": "Strong US labour data gets dollar bulls dreaming of a payrolls beat",
-     "published": "Tue, 01 Dec 2026 23:02:14 GMT",
-     "link": "https://investinglive.com/news/strong-us-labour-data-gets-dollar-bulls-dreaming-of-a-payrolls-beat/",
-     "summary": "We got the first two pieces of the US labour market puzzle this week and dollar bulls are certainly liking what they're seeing so far. That begs the question of whether are we being primed for a stronger-than-expected non-farm payrolls report on Friday? The JOLTS job openings data yesterday showed vacancies rising to 7"
     }
    ]
   },
@@ -168,44 +168,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Surveys to guide Russia\u2019s next key rate decision after cyberattacks on stats service",
-     "published": "2026-12-02 11:42:57",
-     "link": "https://www.investing.com/news/economy-news/surveys-to-guide-russias-next-key-rate-decision-after-cyberattacks-on-stats-service-5061124"
+     "title": "ADP: US private sector added 76,000 jobs in November",
+     "published": "2026-12-02 13:24:36",
+     "link": "https://www.investing.com/news/company-news/adp-us-private-sector-added-76000-jobs-in-november-93CH-5061619"
     },
     {
-     "title": "VinFast posts record quarterly revenue as EV deliveries double",
-     "published": "2026-12-02 11:42:42",
-     "link": "https://www.investing.com/news/stock-market-news/vinfast-posts-record-quarterly-revenue-as-ev-deliveries-double-5061025"
+     "title": "Magnetar urges Visteon board to boost buybacks and refresh leadership",
+     "published": "2026-12-02 13:24:36",
+     "link": "https://www.investing.com/news/company-news/magnetar-urges-visteon-board-to-boost-buybacks-and-refresh-leadership-93CH-5061620"
     },
     {
-     "title": "Morning Bid: Homage to Omaha",
-     "published": "2026-12-02 11:42:28",
-     "link": "https://www.investing.com/news/commodities-news/morning-bid-homage-to-omaha-5061123"
+     "title": "Scinai expands U.S. customer deal by $2.4M to $7.5M total",
+     "published": "2026-12-02 13:24:32",
+     "link": "https://www.investing.com/news/company-news/scinai-expands-us-customer-deal-by-24m-to-75m-total-93CH-5061618"
     },
     {
-     "title": "Oppenheimer reiterates Axsome Therapeutics stock rating ahead of 2027 growth",
-     "published": "2026-12-02 11:38:51",
-     "link": "https://www.investing.com/news/analyst-ratings/oppenheimer-reiterates-axsome-therapeutics-stock-rating-ahead-of-2027-growth-93CH-5061116"
+     "title": "LivaNova files two FDA PMA supplements for neuromodulation devices",
+     "published": "2026-12-02 13:24:30",
+     "link": "https://www.investing.com/news/company-news/livanova-files-two-fda-pma-supplements-for-neuromodulation-devices-93CH-5061617"
     },
     {
-     "title": "So-Young ADR earnings missed by \u00a53.19, revenue fell short of estimates",
-     "published": "2026-12-02 11:37:37",
-     "link": "https://www.investing.com/news/earnings/soyoung-adr-earnings-missed-by-319-revenue-fell-short-of-estimates-5061115"
+     "title": "Quantinuum claims first fault-tolerant quantum compute with GPU decoding",
+     "published": "2026-12-02 13:24:28",
+     "link": "https://www.investing.com/news/company-news/quantinuum-claims-first-faulttolerant-quantum-compute-with-gpu-decoding-93CH-5061614"
     },
     {
-     "title": "European shares at near 2-week highs as risk sentiment improves",
-     "published": "2026-12-02 11:37:25",
-     "link": "https://www.investing.com/news/stock-market-news/european-shares-pause-near-2week-highs-as-nvidia-scrutiny-ecb-speeches-temper-5060460"
+     "title": "SeaStar Medical names Michael Messinger full-time CFO",
+     "published": "2026-12-02 13:24:28",
+     "link": "https://www.investing.com/news/company-news/seastar-medical-names-michael-messinger-fulltime-cfo-93CH-5061616"
     },
     {
-     "title": "Fly-E Group stockholders approve securities issuance at special meeting",
-     "published": "2026-12-02 11:36:49",
-     "link": "https://www.investing.com/news/sec-filings/flye-group-stockholders-approve-securities-issuance-at-special-meeting-93CH-5061114"
+     "title": "EZGO closes $825,000 private placement at $0.33 per share",
+     "published": "2026-12-02 13:24:27",
+     "link": "https://www.investing.com/news/company-news/ezgo-closes-825000-private-placement-at-033-per-share-93CH-5061613"
     },
     {
-     "title": "China confident in achieving 2026 economic targets, premier says",
-     "published": "2026-12-02 11:36:17",
-     "link": "https://www.investing.com/news/economy-news/china-confident-in-achieving-2026-economic-targets-premier-says-5061113"
+     "title": "Scage Future gets Nasdaq notice over late annual report filing",
+     "published": "2026-12-02 13:24:25",
+     "link": "https://www.investing.com/news/company-news/scage-future-gets-nasdaq-notice-over-late-annual-report-filing-93CH-5061611"
     }
    ]
   },
@@ -213,22 +213,28 @@
    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
    "items": [
     {
-     "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-     "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
-     "published": "Wed, 02 Dec 2026 11:34:16 GMT"
+     "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+     "title": "Jensen Huang accused of \u2018willful blindness\u2019 by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+     "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+     "published": "Wed, 02 Dec 2026 13:21:30 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-     "title": "Macy's posts sixth straight quarter of comparable sales growth",
-     "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
-     "published": "Wed, 02 Dec 2026 11:59:12 GMT"
+     "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+     "title": "Private companies added 76,000 jobs in November, close to expectations",
+     "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+     "published": "Wed, 02 Dec 2026 13:23:36 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
      "title": "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
      "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
-     "published": "Wed, 02 Dec 2026 11:17:47 GMT"
+     "published": "Wed, 02 Dec 2026 12:37:44 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+     "title": "Macy's posts sixth straight quarter of comparable sales growth",
+     "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+     "published": "Wed, 02 Dec 2026 12:58:50 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
@@ -243,22 +249,16 @@
      "published": "Wed, 02 Dec 2026 05:34:20 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-     "title": "Meta\u2019s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
-     "summary": "Meta says the Muse Charm device will cost $299 and come bundled with a Verizon 5G wireless plan.",
-     "published": "Tue, 01 Dec 2026 19:11:39 GMT"
-    },
-    {
      "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
      "title": "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
      "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
      "published": "Wed, 02 Dec 2026 04:20:11 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-     "title": "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
-     "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
-     "published": "Wed, 02 Dec 2026 03:32:08 GMT"
+     "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+     "title": "Meta\u2019s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+     "summary": "Meta says the Muse Charm device will cost $299 and come bundled with a Verizon 5G wireless plan.",
+     "published": "Tue, 01 Dec 2026 19:11:39 GMT"
     }
    ]
   },
@@ -270,6 +270,12 @@
      "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
      "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
      "published": "Wed, 02 Dec 2026 10:56:34 GMT"
+    },
+    {
+     "title": "Where will Warren Buffett's billions go?",
+     "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+     "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 13:11:25 GMT"
     },
     {
      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
@@ -290,34 +296,40 @@
      "published": "Wed, 02 Dec 2026 05:55:50 GMT"
     },
     {
-     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-     "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
-     "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-     "published": "Wed, 02 Dec 2026 10:51:48 GMT"
-    },
-    {
      "title": "Could hackers take control of your car?",
      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
      "published": "Wed, 02 Dec 2026 00:49:42 GMT"
     },
     {
+     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+     "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
+     "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 10:51:48 GMT"
+    },
+    {
      "title": "Ford to end car production in Germany after more than 100 years",
      "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
      "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
      "published": "Tue, 01 Dec 2026 13:54:09 GMT"
-    },
-    {
-     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-     "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-     "published": "Wed, 02 Dec 2026 04:40:45 GMT"
     }
    ]
   },
   "cointelegraph": {
    "url": "https://cointelegraph.com/rss",
    "items": [
+    {
+     "title": "At least a fifth of French adults have dabbled in crypto, AMF finds",
+     "published": "Wed, 02 Dec 2026 12:47:40 +0000",
+     "link": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
+     "title": "Dutch cop jailed for stealing crypto using police records",
+     "published": "Wed, 02 Dec 2026 13:26:10 +0000",
+     "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
     {
      "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
      "published": "Wed, 02 Dec 2026 11:18:31 +0000",
@@ -353,18 +365,6 @@
      "published": "Wed, 02 Dec 2026 06:50:01 +0000",
      "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
-    },
-    {
-     "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-     "published": "Wed, 02 Dec 2026 06:36:25 +0000",
-     "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
-    },
-    {
-     "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-     "published": "Wed, 02 Dec 2026 00:57:04 +0000",
-     "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
     }
    ]
   },
@@ -372,52 +372,52 @@
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
     {
-     "title": "Why Warren Buffett\u2019s death is a pivotal moment for a stock market caught between \u2018gambling\u2019 and artificial intelligence",
+     "title": "ADP says businesses created mild 76,000 new jobs in November. It\u2019s still a low-hire low fire labor market.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 13:27:00 GMT"
+    },
+    {
+     "title": "\u2018He wants to play golf\u2019: My husband and I agreed to retire to a condo by the ocean. Now he\u2019s changed his mind",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 13:15:00 GMT"
+    },
+    {
+     "title": "Domino\u2019s might need more chicken if it wants to win the pizza wars, analyst says",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 12:58:00 GMT"
+    },
+    {
+     "title": "\u2018The casino has gotten very attractive to people\u2019: Warren Buffett has died at a pivotal moment for the stock market",
      "summary": "",
      "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 11:57:00 GMT"
+     "published": "Wed, 02 Dec 2026 12:54:00 GMT"
+    },
+    {
+     "title": "Even a government watchdog is worried about the private-equity risks to your 401(k)",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 12:30:00 GMT"
+    },
+    {
+     "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 12:21:00 GMT"
+    },
+    {
+     "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 12:15:00 GMT"
     },
     {
      "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
      "summary": "",
      "link": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
      "published": "Wed, 02 Dec 2026 11:31:00 GMT"
-    },
-    {
-     "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 11:15:00 GMT"
-    },
-    {
-     "title": "Sticky inflation, an El Ni\u00f1o food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 11:05:00 GMT"
-    },
-    {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 10:15:00 GMT"
-    },
-    {
-     "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 10:06:00 GMT"
-    },
-    {
-     "title": "What luxury real estate buyers want most, according to The Agency founder Mauricio Umansky",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/what-luxury-real-estate-buyers-want-most-according-to-the-agency-founder-mauricio-umansky-bfbc45cf?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 09:58:00 GMT"
-    },
-    {
-     "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 03:15:00 GMT"
     }
    ]
   }
