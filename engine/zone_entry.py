@@ -58,6 +58,8 @@ def main():
     max_dist_atr = float(os.environ.get("ZONE_MAX_DIST_ATR") or 1.5)
     stop_buf_atr5 = float(os.environ.get("STOP_BUF_ATR5") or 0.25)
     max_stop_atr15 = float(os.environ.get("MAX_STOP_ATR15") or 2.5)
+    h1_min = float(os.environ.get("H1_MIN") or 0.70)
+    dry = os.environ.get("DRY_RUN", "0") == "1"
     min_stop_atr5 = float(os.environ.get("MIN_STOP_ATR5") or 0.4)
 
     if not sym or side not in ("BUY", "SELL"):
@@ -94,8 +96,8 @@ def main():
 
     # --- bias and location veto, in this order ---------------------------------
     h1 = v1["score"]
-    if abs(h1) < 0.7 or ((h1 > 0) != (side == "BUY")):
-        out["stage"] = "blocked: H1 bias %.2f not aligned (need |h1| >= 0.70)" % h1
+    if abs(h1) < h1_min or ((h1 > 0) != (side == "BUY")):
+        out["stage"] = "blocked: H1 bias %.2f not aligned (need |h1| >= %.2f)" % (h1, h1_min)
         return out
     ok, why = method.chase_ok(side, v15["rsi"], v15["dist_ema20_atr"])
     if not ok:
@@ -208,6 +210,10 @@ def main():
         req["tp"] = float(round(tp, d))
     out["entry_mode"] = "market_after_shift" if use_market else "limit_at_zone"
     out["limit_price"] = _r(limit_px)
+    if dry:
+        out["stage"] = "dry run: plan complete, no order sent"
+        mt5.shutdown()
+        return out
 
     res, tries = None, []
     for filling in fillings:
