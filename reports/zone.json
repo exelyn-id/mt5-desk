@@ -1,0 +1,14 @@
+{
+ "stage": "blocked: H1 bias -0.55 not aligned (need |h1| >= 0.70)",
+ "symbol": "EURAUDm",
+ "side": "SELL",
+ "bid": 1.6407699999999998,
+ "ask": 1.64094,
+ "equity": 838.7,
+ "atr_m15": 0.001309,
+ "atr_m5": 0.000685,
+ "cost_atr": 0.13,
+ "rsi_m15": 67.9,
+ "h1": -0.55,
+ "dist_ema20_atr": 0.79
+}
