@@ -151,9 +151,27 @@ def main():
         out["stage"] = "blocked: " + why
         return out
 
-    per_unit = si.trade_tick_value / si.trade_tick_size if si.trade_tick_size else None
+    # A symbol that was not already streaming can answer trade_tick_size /
+    # trade_tick_value == 0 on the first read (measured on JP225m and UK100m:
+    # the arm died at cannot size while a polled read returned a sane spec).
+    # Poll before declaring it unsizable, and print the raw values so the next
+    # failure is diagnosable instead of silent.
+    ts = tv = 0
+    per_unit = None
+    for _ in range(10):
+        s2 = mt5.symbol_info(sym)
+        if s2 is not None:
+            ts = getattr(s2, "trade_tick_size", 0) or 0
+            tv = getattr(s2, "trade_tick_value", 0) or 0
+            if ts and tv:
+                per_unit = tv / ts
+                si = s2
+                break
+        mt5.symbol_select(sym, True)
+        time.sleep(0.4)
+    out["spec"] = {"tick_size": ts, "tick_value": tv}
     if not per_unit:
-        out["stage"] = "cannot size"
+        out["stage"] = "cannot size: tick_size=%r tick_value=%r" % (ts, tv)
         return out
     dist = abs(trig - sl)
     step = si.volume_step or 0.01
