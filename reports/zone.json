@@ -1,17 +1,17 @@
 {
- "stage": "blocked: R:R 0.68 to structural target < 2.20",
+ "stage": "blocked: R:R 1.99 to structural target < 2.20",
  "symbol": "US30m",
  "side": "BUY",
- "bid": 51306.5,
- "ask": 51307.5,
+ "bid": 51339.5,
+ "ask": 51340.5,
  "equity": 765.42,
- "atr_m15": 98.564286,
- "atr_m5": 65.428571,
- "cost_atr": 0.01,
- "rsi_m15": 55.8,
+ "atr_m15": 113.021429,
+ "atr_m5": 57.357143,
+ "cost_atr": 0.009,
+ "rsi_m15": 53.1,
  "h1": 0.7,
- "dist_ema20_atr": 0.7,
- "zones_found": 36,
+ "dist_ema20_atr": 0.5,
+ "zones_found": 35,
  "zones_active_near": 2,
  "zone": {
   "kind": "fvg",
@@ -21,8 +21,8 @@
   "touched": 3,
   "note": "3-candle bullish imbalance"
  },
- "stop": 51197.042857,
- "stop_atr15": 0.83,
- "target": 51333.8,
- "rr": 0.68
+ "stop": 51199.060714,
+ "stop_atr15": 0.7,
+ "target": 51436.5,
+ "rr": 1.99
 }
