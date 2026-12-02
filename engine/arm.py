@@ -35,24 +35,6 @@ def _load(p):
         return {}
 
 
-def _specs(mt5, sym, tries=8):
-    """symbol_info() can answer with trade_tick_size/trade_tick_value == 0.
-
-    The contract spec is populated lazily for symbols that were not already
-    streaming, so a single read 0.6 s after symbol_select makes sizing return
-    "cannot size" on instruments whose specs arrive a moment later (Nikkei,
-    UK100). Poll before concluding the symbol cannot be sized.
-    """
-    si = mt5.symbol_info(sym)
-    for _ in range(tries):
-        if si and getattr(si, "trade_tick_size", 0) and getattr(si, "trade_tick_value", 0):
-            return si
-        mt5.symbol_select(sym, True)
-        time.sleep(0.5)
-        si = mt5.symbol_info(sym)
-    return si
-
-
 def main():
     sym = os.environ.get("SYMBOL", "").strip()
     side = os.environ.get("SIDE", "BUY").strip().upper()
@@ -95,6 +77,14 @@ def main():
            "dc": {k: round(x, 6) for k, x in v["dc"].items()}, "rsi": round(v["rsi"], 1) if v["rsi"] else None}
 
     out["h1_score"] = h1_score
+    # v3 G6: a breakout is only allowed while it is not already extended, so the
+    # 1 December pattern (RSI 83, 2.9 ATR above the mean) cannot come back
+    chase_ok, chase_why = method.chase_ok(side, v["rsi"], v["dist_ema20_atr"])
+    out["chase_ok"] = {"ok": chase_ok, "reason": chase_why}
+    if not chase_ok:
+        out["stage"] = "blocked (v3 G1): " + chase_why
+        return out
+
     tick_age = guard.tick_age_min(mt5, sym)
     out["tick_age_min"] = tick_age
     if tick_age is not None and tick_age > max_tick_age:
@@ -161,17 +151,9 @@ def main():
         out["stage"] = "blocked: " + why
         return out
 
-    spec = _specs(mt5, sym)
-    ts, tv = getattr(spec, "trade_tick_size", 0), getattr(spec, "trade_tick_value", 0)
-    per_unit = (tv / ts) if ts else None
-    out["spec"] = {"tick_size": ts, "tick_value": tv,
-                   "point": getattr(spec, "point", None),
-                   "trade_mode": getattr(spec, "trade_mode", None),
-                   "vol_min": getattr(spec, "volume_min", None),
-                   "vol_max": getattr(spec, "volume_max", None),
-                   "vol_step": getattr(spec, "volume_step", None)}
+    per_unit = si.trade_tick_value / si.trade_tick_size if si.trade_tick_size else None
     if not per_unit:
-        out["stage"] = "cannot size: tick_size=%r tick_value=%r" % (ts, tv)
+        out["stage"] = "cannot size"
         return out
     dist = abs(trig - sl)
     step = si.volume_step or 0.01
