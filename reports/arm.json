@@ -1,24 +1,28 @@
 {
- "stage": "armed",
- "symbol": "USTECm",
+ "stage": "cannot size",
+ "symbol": "UK100m",
  "side": "BUY",
- "bid": 27393.54,
- "ask": 27394.66,
- "atr_m15": 111.793571,
- "cost_atr": 0.01,
- "equity": 860.64,
+ "bid": 10829.41,
+ "ask": 10830.39,
+ "atr_m15": 11.176429,
+ "cost_atr": 0.088,
+ "equity": 819.88,
  "dc": {
-  "high": 27487.79,
-  "low": 27119.29
+  "high": 10833.91,
+  "low": 10803.41
  },
- "rsi": 60.6,
- "h1_score": 0.85,
- "tick_age_min": 0.0,
- "trigger": 27501.21,
- "sl": 27333.51,
- "tp": 27870.12,
- "stop_distance": 167.7,
- "target_distance": 368.91,
+ "rsi": 58.8,
+ "h1_score": 0.7,
+ "chase_ok": {
+  "ok": true,
+  "reason": "ok"
+ },
+ "tick_age_min": 0.1,
+ "trigger": 10835.25,
+ "sl": 10818.49,
+ "tp": 10872.13,
+ "stop_distance": 16.76,
+ "target_distance": 36.88,
  "bqs": {
   "total": 80.0,
   "pass": true,
@@ -41,38 +45,11 @@
  "daily": {
   "history_window": "epoch filter over 12 days",
   "history_probe": {
-   "wide": 62,
-   "today": 11
+   "wide": 65,
+   "today": 1
   },
-  "server_offset_h": 0.0,
+  "server_offset_h": -0.0,
   "recent_deals": [
-   {
-    "t": "11-30 13:39",
-    "sym": "EURUSDm",
-    "entry": 0,
-    "dir": "sell",
-    "vol": 0.48,
-    "profit": 0.0,
-    "cmt": "hermes-break"
-   },
-   {
-    "t": "11-30 13:39",
-    "sym": "AUDUSDm",
-    "entry": 1,
-    "dir": "buy",
-    "vol": 0.56,
-    "profit": 91.84,
-    "cmt": "[tp 0.66014]"
-   },
-   {
-    "t": "11-30 16:34",
-    "sym": "EURUSDm",
-    "entry": 1,
-    "dir": "buy",
-    "vol": 0.48,
-    "profit": 96.0,
-    "cmt": "[tp 1.08709]"
-   },
    {
     "t": "11-30 18:31",
     "sym": "BTCUSDm",
@@ -189,27 +166,41 @@
     "vol": 0.07,
     "profit": -45.15,
     "cmt": "[sl 85.594]"
+   },
+   {
+    "t": "12-01 19:00",
+    "sym": "USTECm",
+    "entry": 0,
+    "dir": "buy",
+    "vol": 0.26,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "12-02 02:55",
+    "sym": "USTECm",
+    "entry": 1,
+    "dir": "sell",
+    "vol": 0.26,
+    "profit": -43.6,
+    "cmt": "[sl 27333.51]"
    }
   ],
-  "entries_today": 6,
-  "closed_today": 5,
+  "entries_today": 0,
+  "closed_today": 1,
   "results_today": [
-   12.9,
-   2.35,
-   -55.57,
-   2.44,
-   -45.15
+   -43.6
   ],
   "loss_streak": 1,
-  "wins": 3,
-  "losses": 2,
-  "net_today": -83.03,
+  "wins": 0,
+  "losses": 1,
+  "net_today": -43.6,
   "open_positions": 1,
   "pending_orders": 0,
-  "balance": 858.4,
-  "equity": 860.92,
-  "day_start_balance_est": 941.43,
-  "last_entry_age_min": 50.3,
+  "balance": 815.68,
+  "equity": 819.88,
+  "day_start_balance_est": 859.28,
+  "last_entry_age_min": null,
   "open_risks": [
    {
     "symbol": "TSLAm",
@@ -222,31 +213,6 @@
   "heat_by_factor": {
    "netral": 43.82
   },
-  "heat_total_pct": 5.09
- },
- "spec": {
-  "tick_size": 0.01,
-  "tick_value": 0.01,
-  "point": 0.01,
-  "trade_mode": 4,
-  "vol_min": 0.05,
-  "vol_max": 500.0,
-  "vol_step": 0.01
- },
- "volume": 0.26,
- "risk_usd_planned": 43.6,
- "attempts": [
-  {
-   "filling": 2,
-   "retcode": 10009,
-   "comment": "ok"
-  }
- ],
- "result": {
-  "retcode": 10009,
-  "order": 5543991138,
-  "comment": "ok"
- },
- "expires_in_min": 180,
- "meta_recorded": true
+  "heat_total_pct": 5.34
+ }
 }
