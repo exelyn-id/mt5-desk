@@ -1,14 +1,58 @@
 {
- "stage": "blocked: -1.59 ATR below EMA20 (chasing)",
- "symbol": "EURUSDm",
- "side": "SELL",
- "bid": 1.0835,
- "ask": 1.08358,
+ "stage": "cannot size: no tick value",
+ "symbol": "DE30m",
+ "side": "BUY",
+ "bid": 25813.0,
+ "ask": 25813.7,
  "equity": 765.42,
- "atr_m15": 0.000887,
- "atr_m5": 0.0004,
- "cost_atr": 0.09,
- "rsi_m15": 42.0,
- "h1": -0.85,
- "dist_ema20_atr": -1.59
+ "atr_m15": 37.564286,
+ "atr_m5": 16.928571,
+ "cost_atr": 0.019,
+ "rsi_m15": 56.3,
+ "h1": 0.7,
+ "dist_ema20_atr": 0.78,
+ "zones_found": 42,
+ "zones_active_near": 2,
+ "zone": {
+  "kind": "fvg",
+  "top": 25784.0,
+  "bottom": 25776.0,
+  "fresh": false,
+  "touched": 2,
+  "note": "3-candle bullish imbalance"
+ },
+ "stop": 25771.767857,
+ "stop_atr15": 0.33,
+ "target": 25856.0,
+ "rr": 5.89,
+ "m5_shift": {
+  "ok": false,
+  "level": 25831.0
+ },
+ "in_zone": false,
+ "lqs": {
+  "total": 80.0,
+  "pass": true,
+  "parts": {
+   "zone_active": 30,
+   "h1_aligned": 25,
+   "rsi_mid": 15,
+   "cheap_spread": 10
+  }
+ },
+ "events": {
+  "currencies": [
+   "USD"
+  ],
+  "blocked": false,
+  "reason": "ok"
+ },
+ "daily": {
+  "loss_streak": 2,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "heat_by_factor": {},
+  "heat_total_pct": 0.0,
+  "equity": 765.42
+ }
 }
