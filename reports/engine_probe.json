@@ -1,6 +1,6 @@
 {
-  "stage": "exits managed, entries skipped (EXITS_ONLY)",
-  "execute": true,
+  "stage": "exits managed; entries only via arm/pending (method v2)",
+  "execute": false,
   "decisions": [],
   "account": {
     "login": 414594378,
@@ -195,5 +195,8 @@
     "from_state": 765.42,
     "source": "balance minus realised today"
   },
-  "exits_only": true
+  "method": {
+    "rule_version": "v2",
+    "market_entry_disabled": true
+  }
 }
