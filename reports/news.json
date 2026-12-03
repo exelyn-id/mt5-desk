@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T12:32:25+00:00",
+ "fetched_at": "2026-12-03T13:32:16+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -107,6 +107,12 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "investingLive European news wrap: Bitcoin tumbles -11.3% as quantum computing fears grow",
+     "published": "Thu, 03 Dec 2026 12:31:15 GMT",
+     "link": "https://investinglive.com/news/investinglive-european-news-wrap-bitcoin-tumbles-11-3-as-quantum-computing-fears-grow/",
+     "summary": "Articles: The Nasdaq's \"suckers' rally 3.0\" might be reaching a peak as focus shifts to US NFP and FOMC decision Solana extends losses as quantum computing fears add to mounting macro pressures. What's next? Crude oil pulls back but remains supported as US-Iran fighting in the Strait of Hormuz intensifies Eurozone Octo"
+    },
+    {
      "title": "Eurozone October PPI +1.7% vs +1.5% m/m expected",
      "published": "Thu, 03 Dec 2026 10:00:19 GMT",
      "link": "https://investinglive.com/news/eurozone-october-ppi-1-7-vs-1-5-m-m-expected/",
@@ -147,12 +153,6 @@
      "published": "Wed, 02 Dec 2026 21:19:17 GMT",
      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-2-dec-it-s-a-wrap-dow-rises-for-a-seventh-day-as-nasdaq-slips/",
      "summary": "Warren Buffet is making good on his last promise Gold shows signs of life as the seasonal tailwind picks up WTI crude oil settles at $86.99 as traders eye the 100- and 200-day moving averages ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage European stocks rally as the DAX and IBEX rec"
-    },
-    {
-     "title": "US November ADP employment +76K vs +80K expected",
-     "published": "Wed, 02 Dec 2026 13:15:06 GMT",
-     "link": "https://investinglive.com/news/us-november-adp-employment-76k-vs-80k-expected/",
-     "summary": "Details Prior was +86K (revised to +67K) Goods +3K Services +73K Construction +12K vs +13K prior Manufacturing -5K vs -1K prior Natural resources and mining -4K vs -8K prior Financial activities +13K vs +15K prior Professional and business services -5K vs -27K prior Education and health services +40K vs +28K prior Leis"
     }
    ]
   },
@@ -160,44 +160,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Hershey to buy protein bar maker Built for $2.8 billion",
-     "published": "2026-12-03 12:12:50",
-     "link": "https://www.investing.com/news/stock-market-news/hershey-to-buy-protein-bar-maker-built-in-28-billion-deal-wsj-reports-5064073"
+     "title": "Nocera Moves Into Japan\u2019s AI Data Center Market With 142 MW of Power Receiving Capacity Across Two Sites and a Proposed 25% Preferred Annual Return",
+     "published": "2026-12-03 13:14:09",
+     "link": "https://www.investing.com/news/company-news/nocera-moves-into-japans-ai-data-center-market-with-142-mw-of-power-receiving-capacity-across-two-sites-and-a-proposed-25-preferred-annual-return-5064406"
     },
     {
-     "title": "Cartier Silver to acquire Bolivia lithium project for C$187K",
-     "published": "2026-12-03 12:12:46",
-     "link": "https://www.investing.com/news/company-news/cartier-silver-to-acquire-bolivia-lithium-project-for-c187k-93CH-5064114"
+     "title": "Wall St futures fall as investors await Nvidia CEO Huang\u2019s Senate hearing",
+     "published": "2026-12-03 13:13:08",
+     "link": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
     },
     {
-     "title": "Electra updates Idaho cobalt exploration, eyes refinery feed options",
-     "published": "2026-12-03 12:12:44",
-     "link": "https://www.investing.com/news/company-news/electra-updates-idaho-cobalt-exploration-eyes-refinery-feed-options-93CH-5064112"
+     "title": "Brazil Q3 GDP contraction an early test for next finance minister\u2019s fiscal discipline plans",
+     "published": "2026-12-03 13:12:53",
+     "link": "https://www.investing.com/news/economy-news/brazil-q3-gdp-contraction-an-early-test-for-next-finance-ministers-fiscal-discipline-plans-5064363"
     },
     {
-     "title": "Santacruz Silver to acquire Southern Silver in all-share deal",
-     "published": "2026-12-03 12:12:44",
-     "link": "https://www.investing.com/news/company-news/santacruz-silver-to-acquire-southern-silver-in-allshare-deal-93CH-5064113"
+     "title": "Brown-Forman misses second-quarter sales estimates",
+     "published": "2026-12-03 13:12:39",
+     "link": "https://www.investing.com/news/stock-market-news/brownforman-misses-secondquarter-sales-estimates-5064405"
     },
     {
-     "title": "IonQ signs MoU with India\u2019s C-DAC to explore quantum access",
-     "published": "2026-12-03 12:12:41",
-     "link": "https://www.investing.com/news/company-news/ionq-signs-mou-with-indias-cdac-to-explore-quantum-access-93CH-5064111"
+     "title": "Alpex Acquisition Corp appoints Ziang Wu as chief strategy officer",
+     "published": "2026-12-03 13:12:22",
+     "link": "https://www.investing.com/news/sec-filings/alpex-acquisition-corp-appoints-ziang-wu-as-chief-strategy-officer-93CH-5064404"
     },
     {
-     "title": "Venu Holding adds five executives ahead of two amphitheater openings",
-     "published": "2026-12-03 12:12:40",
-     "link": "https://www.investing.com/news/company-news/venu-holding-adds-five-executives-ahead-of-two-amphitheater-openings-93CH-5064110"
+     "title": "U.S. futures, Bitcoin tumble as AI security warnings dent risk appetite",
+     "published": "2026-12-03 13:10:13",
+     "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959"
     },
     {
-     "title": "From Hormuz to Huang, the most mispronounced words of a difficult year",
-     "published": "2026-12-03 12:12:37",
-     "link": "https://www.investing.com/news/stock-market-news/from-hormuz-to-huang-the-most-mispronounced-words-of-a-difficult-year-5064107"
+     "title": "Carronade to vote against two Cannae directors at Dec. 11 meeting",
+     "published": "2026-12-03 13:08:38",
+     "link": "https://www.investing.com/news/company-news/carronade-to-vote-against-two-cannae-directors-at-dec-11-meeting-93CH-5064382"
     },
     {
-     "title": "Search Minerals plans C$1.4M flow-through private placement",
-     "published": "2026-12-03 12:12:37",
-     "link": "https://www.investing.com/news/company-news/search-minerals-plans-c14m-flowthrough-private-placement-93CH-5064108"
+     "title": "NuRAN Wireless outlines renewable energy strategy for African towers",
+     "published": "2026-12-03 13:08:36",
+     "link": "https://www.investing.com/news/company-news/nuran-wireless-outlines-renewable-energy-strategy-for-african-towers-93CH-5064381"
     }
    ]
   },
@@ -205,16 +205,28 @@
    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
    "items": [
     {
-     "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-     "title": "Bitcoin plunges 13% as quantum security worries grow",
-     "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
-     "published": "Thu, 03 Dec 2026 12:17:50 GMT"
-    },
-    {
      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
      "title": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
      "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
      "published": "Thu, 03 Dec 2026 11:47:35 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+     "title": "Bitcoin plunges 13% as quantum security worries grow",
+     "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+     "published": "Thu, 03 Dec 2026 13:13:34 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+     "title": "Tech companies give markets a scare about encryption. What investors need to know",
+     "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+     "published": "Thu, 03 Dec 2026 13:08:37 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+     "title": "'Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+     "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
+     "published": "Thu, 03 Dec 2026 11:46:16 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
@@ -223,40 +235,34 @@
      "published": "Thu, 03 Dec 2026 12:09:32 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
-     "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-     "summary": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air-defense support.",
-     "published": "Thu, 03 Dec 2026 12:13:24 GMT"
-    },
-    {
      "link": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
      "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
      "summary": "Lockheed says JASSM ACE GL will offer a range of around 560 miles and cost up to half as much as JASSM-ER, with ground, air and surface launch options.",
      "published": "Thu, 03 Dec 2026 11:36:48 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
-     "title": "Bessent says Europe is doing \u2018nothing\u2019 on AI. This French minister spells out why he\u2019s wrong",
-     "summary": "France\u2019s Roland Lescure says Europe can still win the AI race.",
-     "published": "Thu, 03 Dec 2026 12:07:42 GMT"
+     "link": "https://www.cnbc.com/2026/12/03/aca-obamacare-subsidy-cliff-2026-premium-tax-credits.html",
+     "title": "ACA subsidy cliff could cost you thousands at tax time. Here's how to avoid it",
+     "summary": "There are steps consumers can take by year's end \u2014 and even into 2027 \u2014 to avoid crossing an important income threshold.",
+     "published": "Thu, 03 Dec 2026 13:15:02 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-     "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-     "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
-     "published": "Thu, 03 Dec 2026 05:47:02 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html",
-     "title": "Warren Buffett\u2019s wealth grew over decades. Here\u2019s how investors can apply his approach",
-     "summary": "The \"Oracle of Omaha\" was famous for his stock-picking skills, but he said individual investors can still get rich with a diversified approach.",
-     "published": "Thu, 03 Dec 2026 00:13:48 GMT"
+     "link": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
+     "title": "What will happen to Warren Buffett\u2019s $158 billion fortune?",
+     "summary": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
+     "published": "Thu, 03 Dec 2026 12:59:57 GMT"
     }
    ]
   },
   "bbc_business": {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "items": [
+    {
+     "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+     "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+     "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 13:19:58 GMT"
+    },
     {
      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
      "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
@@ -265,7 +271,7 @@
     },
     {
      "title": "Tech companies issue urgent call for advanced security over AI threat",
-     "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+     "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
      "published": "Thu, 03 Dec 2026 10:52:23 GMT"
     },
@@ -282,34 +288,34 @@
      "published": "Thu, 03 Dec 2026 00:01:33 GMT"
     },
     {
-     "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-     "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-     "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-     "published": "Thu, 03 Dec 2026 00:31:07 GMT"
-    },
-    {
      "title": "'It used to be against my morals': The young defence entrepreneurs",
      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
      "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
      "published": "Thu, 03 Dec 2026 00:08:05 GMT"
     },
     {
+     "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+     "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+     "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 00:31:07 GMT"
+    },
+    {
      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
      "published": "Thu, 03 Dec 2026 09:48:56 GMT"
-    },
-    {
-     "title": "'Christmas arrives' for Alstom with \u00a31.7bn rail deal",
-     "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-     "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-     "published": "Thu, 03 Dec 2026 09:50:12 GMT"
     }
    ]
   },
   "cointelegraph": {
    "url": "https://cointelegraph.com/rss",
    "items": [
+    {
+     "title": "Here\u2019s what happened in crypto today",
+     "published": "Thu, 03 Dec 2026 13:27:06 +0000",
+     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
     {
      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
      "published": "Thu, 03 Dec 2026 12:16:20 +0000",
@@ -332,12 +338,6 @@
      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
      "published": "Thu, 03 Dec 2026 08:55:04 +0000",
      "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
-    },
-    {
-     "title": "Here\u2019s what happened in crypto today",
-     "published": "Thu, 03 Dec 2026 06:07:45 +0000",
-     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
@@ -364,52 +364,52 @@
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
     {
+     "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 13:30:00 GMT"
+    },
+    {
+     "title": "Social Security\u2019s full retirement age is now 67 for everyone \u2014 and it may need to change again",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 13:30:00 GMT"
+    },
+    {
+     "title": "Warren Buffett found these three \u2018magic beans\u2019 to grow your wealth",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 13:30:00 GMT"
+    },
+    {
+     "title": "\u2018I\u2019m appalled\u2019: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 13:15:00 GMT"
+    },
+    {
+     "title": "Stocks try to shrug off November\u2019s AI scare \u2014 but bonds are still stressed out",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 13:04:00 GMT"
+    },
+    {
+     "title": "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 13:01:00 GMT"
+    },
+    {
+     "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 12:56:00 GMT"
+    },
+    {
      "title": "Nvidia\u2019s boardroom drama heads to the Senate. This time, the cameras are on.",
      "summary": "",
      "link": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
      "published": "Thu, 03 Dec 2026 12:28:00 GMT"
-    },
-    {
-     "title": "The S&P 500 faces a bumpy road to 8,300 next year \u2014 and cyclicals are ready to take the lead, says Citigroup",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
-     "published": "Thu, 03 Dec 2026 12:11:00 GMT"
-    },
-    {
-     "title": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-     "published": "Thu, 03 Dec 2026 11:16:00 GMT"
-    },
-    {
-     "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns of encryption dangers",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-     "published": "Thu, 03 Dec 2026 10:48:00 GMT"
-    },
-    {
-     "title": "Why Salesforce\u2019s stock is falling hard in the wake of earnings",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-     "published": "Thu, 03 Dec 2026 10:38:00 GMT"
-    },
-    {
-     "title": "\u2018The Hunting Wives\u2019 star Malin Akerman on the private disco in her new Connecticut home",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
-     "published": "Thu, 03 Dec 2026 10:01:00 GMT"
-    },
-    {
-     "title": "Should I move up my wedding just to get on my fianc\u00e9\u2019s health insurance, or will that make it less special?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
-     "published": "Thu, 03 Dec 2026 05:01:00 GMT"
-    },
-    {
-     "title": "Thanks to Warren Buffett, I found three \u2018magic beans\u2019 for my financial independence",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-     "published": "Thu, 03 Dec 2026 04:36:00 GMT"
     }
    ]
   }
