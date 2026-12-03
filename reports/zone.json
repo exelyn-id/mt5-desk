@@ -1,28 +1,14 @@
 {
- "stage": "blocked: R:R 0.87 to structural target < 2.20",
- "symbol": "EURNZDm",
+ "stage": "blocked: rsi 73.7 > 70 (chasing)",
+ "symbol": "GBPNZDm",
  "side": "BUY",
- "bid": 2.00498,
- "ask": 2.0052,
+ "bid": 2.40294,
+ "ask": 2.40318,
  "equity": 821.82,
- "atr_m15": 0.001164,
- "atr_m5": 0.000761,
- "cost_atr": 0.189,
- "rsi_m15": 53.3,
- "h1": 0.7,
- "dist_ema20_atr": 0.66,
- "zones_found": 35,
- "zones_active_near": 2,
- "zone": {
-  "kind": "fvg",
-  "top": 2.00493,
-  "bottom": 2.0048,
-  "fresh": false,
-  "touched": 3,
-  "note": "3-candle bullish imbalance"
- },
- "stop": 2.00461,
- "stop_atr15": 0.28,
- "target": 2.00521,
- "rr": 0.87
+ "atr_m15": 0.001328,
+ "atr_m5": 0.000829,
+ "cost_atr": 0.181,
+ "rsi_m15": 73.7,
+ "h1": 0.85,
+ "dist_ema20_atr": 0.65
 }
