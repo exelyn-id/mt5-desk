@@ -1,28 +1,77 @@
 {
- "stage": "blocked: R:R 0.81 to structural target < 2.20",
- "symbol": "XAUUSDm",
- "side": "BUY",
- "bid": 3667.644,
- "ask": 3667.844,
+ "stage": "limit placed",
+ "symbol": "GBPUSDm",
+ "side": "SELL",
+ "bid": 1.29734,
+ "ask": 1.29744,
  "equity": 765.42,
- "atr_m15": 10.401929,
- "atr_m5": 7.940929,
- "cost_atr": 0.019,
- "rsi_m15": 49.3,
- "h1": 0.85,
- "dist_ema20_atr": 0.47,
- "zones_found": 47,
- "zones_active_near": 2,
+ "atr_m15": 0.000621,
+ "atr_m5": 0.000378,
+ "cost_atr": 0.161,
+ "rsi_m15": 53.1,
+ "h1": -0.7,
+ "dist_ema20_atr": 0.14,
+ "zones_found": 38,
+ "zones_active_near": 1,
  "zone": {
   "kind": "fvg",
-  "top": 3662.504,
-  "bottom": 3655.598,
+  "top": 1.29825,
+  "bottom": 1.29771,
   "fresh": true,
   "touched": 0,
-  "note": "3-candle bullish imbalance"
+  "note": "3-candle bearish imbalance"
  },
- "stop": 3653.612768,
- "stop_atr15": 0.85,
- "target": 3669.723,
- "rr": 0.81
+ "stop": 1.298344,
+ "stop_atr15": 1.02,
+ "target": 1.29608,
+ "rr": 2.57,
+ "m5_shift": {
+  "ok": false,
+  "level": 1.29654
+ },
+ "in_zone": false,
+ "lqs": {
+  "total": 70.0,
+  "pass": true,
+  "parts": {
+   "zone_active": 30,
+   "zone_fresh": true,
+   "h1_aligned": 25,
+   "rsi_mid": 15
+  }
+ },
+ "events": {
+  "currencies": [
+   "USD",
+   "GBP"
+  ],
+  "blocked": false,
+  "reason": "ok"
+ },
+ "daily": {
+  "loss_streak": 0,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "heat_by_factor": {},
+  "heat_total_pct": 0.0,
+  "equity": 765.42
+ },
+ "volume": 0.6,
+ "risk_usd_planned": 38.07,
+ "entry_mode": "limit_at_zone",
+ "limit_price": 1.29771,
+ "attempts": [
+  {
+   "filling": 2,
+   "retcode": 10009,
+   "comment": "ok"
+  }
+ ],
+ "result": {
+  "retcode": 10009,
+  "order": 5557523562,
+  "deal": 0,
+  "price": 0.0
+ },
+ "meta_recorded": true
 }
