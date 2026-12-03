@@ -1,6 +1,6 @@
 {
-  "stage": "exits managed; entries only via arm/pending (method v2)",
-  "execute": false,
+  "stage": "exits managed, entries skipped (EXITS_ONLY)",
+  "execute": true,
   "decisions": [],
   "account": {
     "login": 414594378,
@@ -11,7 +11,7 @@
     "trade_allowed": true
   },
   "state": {
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "day_start_equity": 765.42,
     "trades_today": 0,
     "day_baseline_source": "run_start"
@@ -23,7 +23,7 @@
     "history_window": "epoch filter over 12 days",
     "history_probe": {
       "wide": 66,
-      "today": 2
+      "today": 0
     },
     "server_offset_h": 0.0,
     "recent_deals": [
@@ -164,20 +164,17 @@
       }
     ],
     "entries_today": 0,
-    "closed_today": 2,
-    "results_today": [
-      -43.6,
-      -50.26
-    ],
-    "loss_streak": 2,
+    "closed_today": 0,
+    "results_today": [],
+    "loss_streak": 0,
     "wins": 0,
-    "losses": 2,
-    "net_today": -93.86,
+    "losses": 0,
+    "net_today": 0,
     "open_positions": 0,
     "pending_orders": 0,
     "balance": 765.42,
     "equity": 765.42,
-    "day_start_balance_est": 859.28,
+    "day_start_balance_est": 765.42,
     "last_entry_age_min": null,
     "open_risks": [],
     "heat_by_factor": {},
@@ -189,14 +186,11 @@
     "checked": 107,
     "error": null
   },
-  "day_drawdown": 0.1092,
+  "day_drawdown": 0.0,
   "day_baseline": {
-    "used": 859.28,
+    "used": 765.42,
     "from_state": 765.42,
     "source": "balance minus realised today"
   },
-  "method": {
-    "rule_version": "v2",
-    "market_entry_disabled": true
-  }
+  "exits_only": true
 }
