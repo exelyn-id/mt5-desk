@@ -1,16 +1,26 @@
 {
- "stage": "blocked: no unmitigated zone within 1.5 ATR of price",
- "symbol": "ADBEm",
+ "stage": "blocked: structural stop 2.60 ATR too wide",
+ "symbol": "EBAYm",
  "side": "SELL",
- "bid": 218.25,
- "ask": 218.46,
+ "bid": 106.01,
+ "ask": 106.11,
  "equity": 780.72,
- "atr_m15": 1.733571,
- "atr_m5": 0.487857,
- "cost_atr": 0.121,
- "rsi_m15": 34.6,
+ "atr_m15": 0.805714,
+ "atr_m5": 0.23,
+ "cost_atr": 0.124,
+ "rsi_m15": 32.0,
  "h1": -0.85,
- "dist_ema20_atr": -0.35,
- "zones_found": 40,
- "zones_active_near": 0
+ "dist_ema20_atr": -0.58,
+ "zones_found": 52,
+ "zones_active_near": 1,
+ "zone": {
+  "kind": "fvg",
+  "top": 108.34,
+  "bottom": 106.3,
+  "fresh": false,
+  "touched": 2,
+  "note": "3-candle bearish imbalance"
+ },
+ "stop": 108.3975,
+ "stop_atr15": 2.6
 }
