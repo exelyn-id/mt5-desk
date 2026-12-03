@@ -1,79 +1,16 @@
 {
- "stage": "limit placed",
+ "stage": "blocked: no unmitigated zone within 1.5 ATR of price",
  "symbol": "XAGUSDm",
  "side": "BUY",
- "bid": 45.711,
- "ask": 45.728,
- "equity": 817.02,
- "atr_m15": 0.263929,
- "atr_m5": 0.107714,
- "cost_atr": 0.064,
- "rsi_m15": 57.3,
+ "bid": 45.284,
+ "ask": 45.301,
+ "equity": 780.42,
+ "atr_m15": 0.290143,
+ "atr_m5": 0.119,
+ "cost_atr": 0.059,
+ "rsi_m15": 48.0,
  "h1": 0.85,
- "dist_ema20_atr": 0.54,
- "zones_found": 46,
- "zones_active_near": 4,
- "zone": {
-  "kind": "fvg",
-  "top": 45.702,
-  "bottom": 45.683,
-  "fresh": true,
-  "touched": 0,
-  "note": "3-candle bullish imbalance"
- },
- "stop": 45.656071,
- "stop_atr15": 0.17,
- "target": 45.909,
- "rr": 4.51,
- "m5_shift": {
-  "ok": false,
-  "level": 45.867
- },
- "in_zone": false,
- "lqs": {
-  "total": 80.0,
-  "pass": true,
-  "parts": {
-   "zone_active": 30,
-   "zone_fresh": true,
-   "h1_aligned": 25,
-   "rsi_mid": 15,
-   "cheap_spread": 10
-  }
- },
- "events": {
-  "currencies": [
-   "USD"
-  ],
-  "blocked": false,
-  "reason": "ok"
- },
- "daily": {
-  "loss_streak": 0,
-  "open_positions": 1,
-  "pending_orders": 0,
-  "heat_by_factor": {
-   "long_usd": 1.8
-  },
-  "heat_total_pct": 0.22,
-  "equity": 814.02
- },
- "volume": 0.18,
- "risk_usd_planned": 41.34,
- "entry_mode": "limit_at_zone",
- "limit_price": 45.702,
- "attempts": [
-  {
-   "filling": 2,
-   "retcode": 10009,
-   "comment": "ok"
-  }
- ],
- "result": {
-  "retcode": 10009,
-  "order": 5557859967,
-  "deal": 0,
-  "price": 0.0
- },
- "meta_recorded": true
+ "dist_ema20_atr": -0.84,
+ "zones_found": 45,
+ "zones_active_near": 0
 }
