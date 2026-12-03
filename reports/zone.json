@@ -1,26 +1,14 @@
 {
- "stage": "blocked: stop inside the noise (0.35 ATR M5)",
- "symbol": "GBPAUDm",
- "side": "SELL",
- "bid": 1.95703,
- "ask": 1.95724,
+ "stage": "blocked: rsi 80.1 > 70 (chasing)",
+ "symbol": "ETHBTCm",
+ "side": "BUY",
+ "bid": 0.028503,
+ "ask": 0.028521,
  "equity": 821.82,
- "atr_m15": 0.001172,
- "atr_m5": 0.00078,
- "cost_atr": 0.179,
- "rsi_m15": 48.6,
- "h1": -0.85,
- "dist_ema20_atr": -0.24,
- "zones_found": 44,
- "zones_active_near": 3,
- "zone": {
-  "kind": "fvg",
-  "top": 1.95739,
-  "bottom": 1.95731,
-  "fresh": false,
-  "touched": 1,
-  "note": "3-candle bearish imbalance"
- },
- "stop": 1.957585,
- "stop_atr15": 0.23
+ "atr_m15": 0.000128,
+ "atr_m5": 0.000106,
+ "cost_atr": 0.14,
+ "rsi_m15": 80.1,
+ "h1": 0.85,
+ "dist_ema20_atr": 2.83
 }
