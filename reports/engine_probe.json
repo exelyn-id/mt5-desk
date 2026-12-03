@@ -17,7 +17,9 @@
     "day_baseline_source": "run_start"
   },
   "positions": [],
-  "orders": [],
+  "orders": [
+    "TradeOrder(ticket=5557523562, time_setup=1796282524, time_setup_msc=1796282524498, time_done=0, time_done_msc=0, time_expiration=1796293320, type=3, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.6, volume_current=0.6, price_open=1.29771, sl=1.29834, tp=1.29608, price_current=1.29755, price_stoplimit=0.0, symbol='GBPUSDm', comment='hermes-zone', external_id='')"
+  ],
   "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
@@ -25,7 +27,7 @@
       "wide": 66,
       "today": 0
     },
-    "server_offset_h": 0.0,
+    "server_offset_h": -0.0,
     "recent_deals": [
       {
         "t": "11-30 21:59",
@@ -171,14 +173,24 @@
     "losses": 0,
     "net_today": 0,
     "open_positions": 0,
-    "pending_orders": 0,
+    "pending_orders": 1,
     "balance": 765.42,
     "equity": 765.42,
     "day_start_balance_est": 765.42,
     "last_entry_age_min": null,
-    "open_risks": [],
-    "heat_by_factor": {},
-    "heat_total_pct": 0.0
+    "open_risks": [
+      {
+        "symbol": "GBPUSDm",
+        "side": "SELL",
+        "risk": 37.8,
+        "factor": "long_usd",
+        "kind": "pending"
+      }
+    ],
+    "heat_by_factor": {
+      "long_usd": 37.8
+    },
+    "heat_total_pct": 4.94
   },
   "calendar_probe": {
     "blocked": false,
