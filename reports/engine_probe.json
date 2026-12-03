@@ -4,7 +4,7 @@
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 779.22,
+    "equity": 761.82,
     "balance": 724.02,
     "currency": "USD",
     "leverage": 2000,
@@ -12,57 +12,15 @@
   },
   "state": {
     "day": "2026-12-03",
-    "day_start_equity": 779.22,
+    "day_start_equity": 761.82,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
   "positions": [
-    "TradePosition(ticket=5557523562, time=1796283061, time_msc=1796283061285, time_update=1796283061, time_update_msc=1796283061285, type=1, magic=20261127, identifier=5557523562, reason=3, volume=0.6, price_open=1.29771, sl=1.29768, tp=1.29608, price_current=1.29679, swap=0.0, profit=55.2, symbol='GBPUSDm', comment='hermes-zone', external_id='')"
+    "TradePosition(ticket=5557523562, time=1796283061, time_msc=1796283061285, time_update=1796283061, time_update_msc=1796283061285, type=1, magic=20261127, identifier=5557523562, reason=3, volume=0.6, price_open=1.29771, sl=1.29768, tp=1.29608, price_current=1.29708, swap=0.0, profit=37.8, symbol='GBPUSDm', comment='hermes-zone', external_id='')"
   ],
   "orders": [],
-  "exit_actions": [
-    {
-      "ticket": "5557523562",
-      "symbol": "GBPUSDm",
-      "r": 1.45,
-      "sl": 1.29768,
-      "tp": 1.29608,
-      "profit": 55.2,
-      "action": "breakeven",
-      "new_sl": 1.29768,
-      "result": {
-        "retcode": 10025,
-        "deal": 0,
-        "order": 0,
-        "volume": 0.0,
-        "price": 0.0,
-        "bid": 0.0,
-        "ask": 0.0,
-        "comment": "No changes",
-        "request_id": 0,
-        "retcode_external": 0,
-        "request": [
-          6,
-          20261127,
-          0,
-          "GBPUSDm",
-          0.0,
-          0.0,
-          0.0,
-          1.29768,
-          1.29608,
-          0,
-          0,
-          0,
-          0,
-          0,
-          "hermes-be",
-          5557523562,
-          0
-        ]
-      }
-    }
-  ],
+  "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
     "history_probe": {
@@ -219,9 +177,9 @@
     "open_positions": 1,
     "pending_orders": 0,
     "balance": 724.02,
-    "equity": 779.22,
+    "equity": 760.62,
     "day_start_balance_est": 765.42,
-    "last_entry_age_min": 5.2,
+    "last_entry_age_min": 29.3,
     "open_risks": [
       {
         "symbol": "GBPUSDm",
@@ -234,7 +192,7 @@
     "heat_by_factor": {
       "long_usd": 1.8
     },
-    "heat_total_pct": 0.23
+    "heat_total_pct": 0.24
   },
   "calendar_probe": {
     "blocked": false,
@@ -242,10 +200,10 @@
     "checked": 107,
     "error": null
   },
-  "day_drawdown": -0.018,
+  "day_drawdown": 0.0047,
   "day_baseline": {
     "used": 765.42,
-    "from_state": 779.22,
+    "from_state": 761.82,
     "source": "balance minus realised today"
   },
   "exits_only": true
