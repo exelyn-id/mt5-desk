@@ -1,14 +1,28 @@
 {
- "stage": "blocked: H1 bias -0.55 not aligned (need |h1| >= 0.70)",
- "symbol": "CHFJPYm",
+ "stage": "blocked: R:R 1.04 to structural target < 2.20",
+ "symbol": "EURJPYm",
  "side": "SELL",
- "bid": 188.988,
- "ask": 189.009,
+ "bid": 173.819,
+ "ask": 173.835,
  "equity": 821.82,
- "atr_m15": 0.167,
- "atr_m5": 0.088143,
- "cost_atr": 0.126,
- "rsi_m15": 49.7,
- "h1": -0.55,
- "dist_ema20_atr": 0.24
+ "atr_m15": 0.137857,
+ "atr_m5": 0.083429,
+ "cost_atr": 0.116,
+ "rsi_m15": 31.6,
+ "h1": -0.85,
+ "dist_ema20_atr": -0.69,
+ "zones_found": 47,
+ "zones_active_near": 1,
+ "zone": {
+  "kind": "ob",
+  "top": 174.09,
+  "bottom": 173.917,
+  "fresh": false,
+  "touched": 1,
+  "note": "last up candle before BOS down"
+ },
+ "stop": 174.110857,
+ "stop_atr15": 1.41,
+ "target": 173.715,
+ "rr": 1.04
 }
