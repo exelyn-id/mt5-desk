@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T10:03:07+00:00",
+ "fetched_at": "2026-12-03T10:32:18+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -107,6 +107,12 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "Eurozone October PPI +1.7% vs +1.5% m/m expected",
+     "published": "Thu, 03 Dec 2026 10:00:19 GMT",
+     "link": "https://investinglive.com/news/eurozone-october-ppi-1-7-vs-1-5-m-m-expected/",
+     "summary": "Prior 2.5% PPI Y/Y +13.1% vs +12.6% expected Prior +11.1% This article was written by Giuseppe Dellamotta at investinglive.com."
+    },
+    {
      "title": "What are the main events for today?",
      "published": "Thu, 03 Dec 2026 07:08:13 GMT",
      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-99/",
@@ -147,12 +153,6 @@
      "published": "Wed, 02 Dec 2026 13:15:06 GMT",
      "link": "https://investinglive.com/news/us-november-adp-employment-76k-vs-80k-expected/",
      "summary": "Details Prior was +86K (revised to +67K) Goods +3K Services +73K Construction +12K vs +13K prior Manufacturing -5K vs -1K prior Natural resources and mining -4K vs -8K prior Financial activities +13K vs +15K prior Professional and business services -5K vs -27K prior Education and health services +40K vs +28K prior Leis"
-    },
-    {
-     "title": "investingLive European news wrap: Swiss CPI matches expectations, Eurozone unemployment rises",
-     "published": "Wed, 02 Dec 2026 12:34:59 GMT",
-     "link": "https://investinglive.com/news/investinglive-european-news-wrap-swiss-cpi-matches-expectations-eurozone-unemployment-rises/",
-     "summary": "Articles: Zcash remains rangebound amid lack of fresh catalysts as macro headwinds continue to dominate Crude oil extends gains amid prolonged Middle East tensions as Trump rules out a deal with Iran Eurozone unemployment rate rises to 6.6% in October amid gradual labour market cooling Bitcoin remains under pressure ne"
     }
    ]
   },
@@ -160,44 +160,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Snowflake surges 7% on strong revenue beat, raised guidance",
-     "published": "2026-12-03 09:54:10",
-     "link": "https://www.investing.com/news/stock-market-news/snowflake-surges-8-on-strong-revenue-beat-raised-guidance-5062554"
+     "title": "Bitcoin crashes 10% as AI cryptography warnings rattle crypto market",
+     "published": "2026-12-03 10:15:04",
+     "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388"
     },
     {
-     "title": "Bitcoin Falls 10% In Bearish Trade",
-     "published": "2026-12-03 09:53:00",
-     "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-10-in-bearish-trade-5063770"
+     "title": "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows",
+     "published": "2026-12-03 10:12:57",
+     "link": "https://www.investing.com/news/stock-market-news/stablecoin-demand-bolsters-dollar-lowers-treasury-yields-bis-study-shows-5063781"
     },
     {
-     "title": "Why is Sanofi stock climbing today?",
-     "published": "2026-12-03 09:49:05",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-sanofi-stock-climbing-today-93CH-5063768"
+     "title": "Ford to end car production in Germany after nearly a century",
+     "published": "2026-12-03 10:12:40",
+     "link": "https://www.investing.com/news/stock-market-news/ford-to-end-car-production-in-germany-after-nearly-a-century-5061935"
     },
     {
-     "title": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
-     "published": "2026-12-03 09:48:20",
-     "link": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-on-planned-chip-sale-guardrails-5063758"
+     "title": "Audi, Volkswagen to hold board meetings on US plant next week, source says",
+     "published": "2026-12-03 10:12:24",
+     "link": "https://www.investing.com/news/stock-market-news/audi-volkswagen-to-hold-board-meetings-on-us-plant-next-week-source-says-5063788"
     },
     {
-     "title": "Five Below jumps 9% after third-quarter earnings top estimates",
-     "published": "2026-12-03 09:46:51",
-     "link": "https://www.investing.com/news/earnings/five-below-stock-jumps-on-strong-q3-beat-and-raised-outlook-5062538"
+     "title": "Stellantis eyes Chinese automaker partner for Opel plant in Germany - report",
+     "published": "2026-12-03 10:10:40",
+     "link": "https://www.investing.com/news/stock-market-news/stellantis-eyes-chinese-automaker-partner-for-opel-plant-in-germany--report-93CH-5063787"
     },
     {
-     "title": "JetBlue tech officer Carol Ann Clements sells $7,560 in stock",
-     "published": "2026-12-03 09:46:42",
-     "link": "https://www.investing.com/news/insider-trading-news/jetblue-tech-officer-carol-ann-clements-sells-7560-in-stock-93CH-5063767"
+     "title": "Earnings call transcript: Future PLC shares fall after H2 2026 revenue decline",
+     "published": "2026-12-03 10:09:45",
+     "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-future-plc-shares-fall-after-h2-2026-revenue-decline-93CH-5063786"
     },
     {
-     "title": "France services PMI rises to 47.7 in November but stays in contraction",
-     "published": "2026-12-03 09:45:25",
-     "link": "https://www.investing.com/news/economic-indicators/france-services-pmi-rises-to-477-in-november-but-stays-in-contraction-93CH-5063762"
+     "title": "Gold extends gains as markets brace for key US jobs report",
+     "published": "2026-12-03 10:07:13",
+     "link": "https://www.investing.com/news/economy-news/gold-extends-gains-as-markets-brace-for-key-us-jobs-report-5063785"
     },
     {
-     "title": "Germany services PMI hits 3.5-year high at 55.1 in November",
-     "published": "2026-12-03 09:45:07",
-     "link": "https://www.investing.com/news/economic-indicators/germany-services-pmi-hits-35year-high-at-551-in-november-93CH-5063760"
+     "title": "Toronto home sales post steepest drop in 10 months as borrowing costs rise",
+     "published": "2026-12-03 10:06:58",
+     "link": "https://www.investing.com/news/economy-news/toronto-home-sales-post-steepest-drop-in-10-months-as-borrowing-costs-rise-5063784"
     }
    ]
   },
@@ -205,16 +205,15 @@
    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
    "items": [
     {
+     "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+     "title": "Bitcoin plunges 10% as quantum security worries grow",
+     "published": "Thu, 03 Dec 2026 10:23:56 GMT"
+    },
+    {
      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
      "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
      "summary": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang.",
      "published": "Thu, 03 Dec 2026 03:51:36 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
-     "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
-     "summary": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
-     "published": "Thu, 03 Dec 2026 05:43:28 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
@@ -223,16 +222,22 @@
      "published": "Thu, 03 Dec 2026 05:47:02 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-     "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
-     "published": "Thu, 03 Dec 2026 09:16:06 GMT"
+     "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+     "title": "'Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+     "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
+     "published": "Thu, 03 Dec 2026 10:00:54 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-     "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
-     "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-     "published": "Thu, 03 Dec 2026 02:44:30 GMT"
+     "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+     "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+     "summary": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+     "published": "Thu, 03 Dec 2026 05:43:28 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+     "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+     "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+     "published": "Thu, 03 Dec 2026 00:39:07 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
@@ -241,16 +246,10 @@
      "published": "Wed, 02 Dec 2026 23:16:08 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
-     "title": "Inside India newsletter: Why frontier AI won\u2019t break India\u2019s IT industry",
-     "summary": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies.",
-     "published": "Thu, 03 Dec 2026 00:34:53 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
-     "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
-     "summary": "Sports superstars LeBron James, Alex Rodriguez and Billie Jean King pay tribute to Warren Buffett for advice he gave them about money, life beyond athletics.",
-     "published": "Wed, 02 Dec 2026 20:02:19 GMT"
+     "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+     "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+     "published": "Thu, 03 Dec 2026 09:16:06 GMT"
     }
    ]
   },
@@ -270,16 +269,10 @@
      "published": "Thu, 03 Dec 2026 09:38:03 GMT"
     },
     {
-     "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-     "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-     "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-     "published": "Thu, 03 Dec 2026 09:48:56 GMT"
-    },
-    {
-     "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-     "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-     "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-     "published": "Thu, 03 Dec 2026 00:31:07 GMT"
+     "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+     "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+     "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 10:18:30 GMT"
     },
     {
      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
@@ -288,22 +281,28 @@
      "published": "Thu, 03 Dec 2026 00:01:33 GMT"
     },
     {
+     "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+     "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+     "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 09:48:56 GMT"
+    },
+    {
      "title": "'It used to be against my morals': The young defence entrepreneurs",
      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
      "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
      "published": "Thu, 03 Dec 2026 00:08:05 GMT"
     },
     {
+     "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+     "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+     "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 00:31:07 GMT"
+    },
+    {
      "title": "'Christmas arrives' for Alstom with \u00a31.7bn rail deal",
      "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
      "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
      "published": "Thu, 03 Dec 2026 09:50:12 GMT"
-    },
-    {
-     "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-     "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
-     "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-     "published": "Thu, 03 Dec 2026 00:52:38 GMT"
     }
    ]
   },
