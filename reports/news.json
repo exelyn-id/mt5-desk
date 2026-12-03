@@ -1,15 +1,7 @@
 {
- "fetched_at": "2026-12-02T17:01:53+00:00",
+ "fetched_at": "2026-12-03T07:02:32+00:00",
  "calendar": {
   "upcoming_high_impact": [
-   {
-    "title": "CPI m/m",
-    "country": "CHF",
-    "date": "2026-12-02T02:30:00-05:00",
-    "impact": "High",
-    "forecast": "-0.2%",
-    "previous": "0.2%"
-   },
    {
     "title": "Employment Change",
     "country": "CAD",
@@ -115,6 +107,36 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "investingLive Asia-Pacific session wrap: Yen intervention risks mount as markets turn to US jobs data",
+     "published": "Thu, 03 Dec 2026 05:28:51 GMT",
+     "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-yen-intervention-risks-mount-as-markets-turn-to-us-jobs-data/",
+     "summary": "Headlines: Just one more hurdle before markets face the US jobs report USD/JPY on intervention watch as Katayama and Bessent set for talks today Asia stock market open: Stocks hold up as Wall Street's tech trade wobbles again PBOC sets yuan fixing at 6.7052, strongest since July 2022 Gold's December seasonality offers "
+    },
+    {
+     "title": "Just one more hurdle before markets face the US jobs report",
+     "published": "Thu, 03 Dec 2026 02:45:07 GMT",
+     "link": "https://investinglive.com/news/just-one-more-hurdle-before-markets-face-the-us-jobs-report/",
+     "summary": "It's a case of so far, so good for dollar bulls this week. We've made it past another US labour market data hurdle and there's little in the numbers to really spoil their appetite ahead of the non-farm payrolls tomorrow. The ADP employment report yesterday showed that the US private sector added 76,000 jobs in November"
+    },
+    {
+     "title": "Japan services PMI hits six-month low as business confidence takes another hit",
+     "published": "Thu, 03 Dec 2026 00:40:12 GMT",
+     "link": "https://investinglive.com/news/japan-services-pmi-hits-six-month-low-as-business-confidence-takes-another-hit/",
+     "summary": "Japan November final services PMI 50.9 vs 50.5 prelim Prior 51.7 The final estimate confirms that Japan's services sector growth slips to a six-month low, even with the better revision. Of note, new order growth softened while business optimism regarding the one-year outlook slipped to a fresh post-pandemic low. The sl"
+    },
+    {
+     "title": "USD/JPY on intervention watch as Katayama and Bessent set for talks today",
+     "published": "Thu, 03 Dec 2026 00:32:02 GMT",
+     "link": "https://investinglive.com/news/usd-jpy-on-intervention-watch-as-katayama-and-bessent-set-for-talks-today/",
+     "summary": "According to Reuters, Japan finance minister Katayama and US Treasury secretary Bessent are reportedly set to hold an online meeting at around 1400 GMT today. There's surely one main thing on the agenda, that being the yen's recent weakness. For now, Katayama is keeping her cards close to her chest in declining to comm"
+    },
+    {
+     "title": "investingLive Americas FX news wrap 2 Dec: It\u2019s a Wrap | Dow rises for a seventh day as Nasdaq slips",
+     "published": "Wed, 02 Dec 2026 21:19:17 GMT",
+     "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-2-dec-it-s-a-wrap-dow-rises-for-a-seventh-day-as-nasdaq-slips/",
+     "summary": "Warren Buffet is making good on his last promise Gold shows signs of life as the seasonal tailwind picks up WTI crude oil settles at $86.99 as traders eye the 100- and 200-day moving averages ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage European stocks rally as the DAX and IBEX rec"
+    },
+    {
      "title": "US November ADP employment +76K vs +80K expected",
      "published": "Wed, 02 Dec 2026 13:15:06 GMT",
      "link": "https://investinglive.com/news/us-november-adp-employment-76k-vs-80k-expected/",
@@ -131,36 +153,6 @@
      "published": "Wed, 02 Dec 2026 10:14:33 GMT",
      "link": "https://investinglive.com/news/eurozone-unemployment-rate-rises-to-6-6-in-october-amid-gradual-labour-market-cooling/",
      "summary": "The eurozone labour market showed further signs of softening in October, with the unemployment rate rising to 6.6% from 6.5% in September. The reading also marked an increase from 6.3% recorded in October 2025, pointing to a gradual deterioration in labour market conditions over the past year. Across the European Union"
-    },
-    {
-     "title": "Switzerland November CPI +1.4% vs +1.4% y/y expected",
-     "published": "Wed, 02 Dec 2026 07:30:06 GMT",
-     "link": "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/",
-     "summary": "Prior 1.5% CPI M/M -0.3% vs -0.2% expected Prior +0.2% Core CPI Y/Y +0.6% vs +0.5% prior The monthly CPI fell by 0.3% in November, while the annual inflation rate eased to 1.4%. The monthly decline was driven by lower prices for hotels, petrol and international package holidays. Prices also decreased for fruiting veget"
-    },
-    {
-     "title": "What are the main events for today?",
-     "published": "Wed, 02 Dec 2026 07:15:36 GMT",
-     "link": "https://investinglive.com/news/what-are-the-main-events-for-today-98/",
-     "summary": "EUROPEAN SESSION In the European session, the only highlight is the Swiss CPI report which is expected to show an easing in headline annual inflation to 1.4% vs 1.5% in the prior month. Like for everyone else, the largest contributor will be of course lower energy prices in November, so it won't be a surprise. Core inf"
-    },
-    {
-     "title": "investingLive Asia-Pacific session wrap: Rising yields put Wall Street's recovery to the test",
-     "published": "Wed, 02 Dec 2026 05:23:33 GMT",
-     "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-rising-yields-put-wall-street-s-recovery-to-the-test/",
-     "summary": "Headlines: Strong US labour data gets dollar bulls dreaming of a payrolls beat Intervention risks gather for USD/JPY as dollar bulls tempt fate again PBOC sets yuan fixing at 6.7079 today but Beijing's message remains the same Japan is ready to take decisive action on forex if needed, finance minister says Japan may be"
-    },
-    {
-     "title": "Japan may be ready to turn the page on deflation, government adviser suggests",
-     "published": "Wed, 02 Dec 2026 05:02:04 GMT",
-     "link": "https://investinglive.com/news/japan-may-be-ready-to-turn-the-page-on-deflation-government-adviser-suggests/",
-     "summary": "Its not the first time we're hearing this and it won't be the last surely. Japan's government economic adviser, Toshihiro Nagahama, is out with some interesting remarks to Reuters today: The possibility of Japan reverting to deflation is quite low There is scope to revise the joint policy statement between the governme"
-    },
-    {
-     "title": "PBOC sets yuan fixing at 6.7079 today but Beijing's message remains the same",
-     "published": "Wed, 02 Dec 2026 01:24:43 GMT",
-     "link": "https://investinglive.com/news/pboc-sets-yuan-fixing-at-6-7079-today-but-beijing-s-message-remains-the-same/",
-     "summary": "After setting the strongest yuan fixing since July 2022 yesterday, the PBOC is taking a small breather today by setting the mid-point rate at 6.7079 against the dollar. That's a touch higher than 6.7069 fix yesterday but I wouldn't read too much into that. That especially after the dollar strengthened across the board "
     }
    ]
   },
@@ -168,44 +160,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT",
-     "published": "2026-12-02 16:44:39",
-     "link": "https://www.investing.com/news/stock-market-news/former-google-chief-scientist-jeff-dean-raises-12-billion-for-ai-startup--ft-5062143"
+     "title": "Russia services sector contracts in November, PMI falls to 49.2",
+     "published": "2026-12-03 06:49:04",
+     "link": "https://www.investing.com/news/economic-indicators/russia-services-sector-contracts-in-november-pmi-falls-to-492-93CH-5063414"
     },
     {
-     "title": "Trump to sign energy permitting bill on Thursday, White House official says",
-     "published": "2026-12-02 16:43:10",
-     "link": "https://www.investing.com/news/commodities-news/trump-to-sign-energy-permitting-bill-on-thursday-white-house-official-says-5062011"
+     "title": "Comfort Systems USA officer sells $221,592 in stock",
+     "published": "2026-12-03 06:46:00",
+     "link": "https://www.investing.com/news/insider-trading-news/comfort-systems-usa-officer-sells-221592-in-stock-93CH-5063413"
     },
     {
-     "title": "L3Harris refuses to turn over logs from November ground stop issue, US says",
-     "published": "2026-12-02 16:42:38",
-     "link": "https://www.investing.com/news/stock-market-news/l3harris-refuses-to-turn-over-logs-from-november-ground-stop-issue-us-says-5062142"
+     "title": "Analysis-How Warren Buffett made philanthropy the billionaire endgame",
+     "published": "2026-12-03 06:42:55",
+     "link": "https://www.investing.com/news/stock-market-news/analysishow-warren-buffett-made-philanthropy-the-billionaire-endgame-5063267"
     },
     {
-     "title": "Analysis-Buffett\u2019s long-term investing style more relevant now than ever",
-     "published": "2026-12-02 16:42:22",
-     "link": "https://www.investing.com/news/stock-market-news/analysisbuffetts-longterm-investing-style-more-relevant-now-than-ever-5060827"
+     "title": "Japan\u2019s Rapidus delays production start for some cutting-edge chips",
+     "published": "2026-12-03 06:42:41",
+     "link": "https://www.investing.com/news/stock-market-news/japans-rapidus-delays-production-start-for-some-cuttingedge-chips-5063404"
     },
     {
-     "title": "Electrify Collective to buy C$4.3M stake in Illumisoft Lighting",
-     "published": "2026-12-02 16:40:33",
-     "link": "https://www.investing.com/news/company-news/electrify-collective-to-buy-c43m-stake-in-illumisoft-lighting-93CH-5062140"
+     "title": "Denmark and France sign nuclear deterrence declaration",
+     "published": "2026-12-03 06:41:05",
+     "link": "https://www.investing.com/news/economy-news/denmark-and-france-sign-nuclear-deterrence-declaration-93CH-5063403"
     },
     {
-     "title": "CSX at UBS conference: productivity push, pricing gains ahead",
-     "published": "2026-12-02 16:40:32",
-     "link": "https://www.investing.com/news/transcripts/csx-at-ubs-conference-productivity-push-pricing-gains-ahead-93CH-5062139"
+     "title": "Asian stocks advance as chipmakers rebound, Nvidia scrutiny keeps AI trade on edge",
+     "published": "2026-12-03 06:38:36",
+     "link": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-korea-taiwan-rally-nvidia-probe-clouds-ai-trade-5063189"
     },
     {
-     "title": "Upwork at 30th Annual UBS Global Technology and AI Conference: growth shifts",
-     "published": "2026-12-02 16:40:08",
-     "link": "https://www.investing.com/news/transcripts/upwork-at-30th-annual-ubs-global-technology-and-ai-conference-growth-shifts-93CH-5062136"
+     "title": "Dollar rallies on US growth, interest rate bets",
+     "published": "2026-12-03 06:36:17",
+     "link": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977"
     },
     {
-     "title": "Anaptys Bio at 9th Annual Evercore ISI HealthCONx Conference: split pays off",
-     "published": "2026-12-02 16:40:06",
-     "link": "https://www.investing.com/news/transcripts/anaptys-bio-at-9th-annual-evercore-isi-healthconx-conference-split-pays-off-93CH-5062135"
+     "title": "Safran to buy night-vision maker Theon in \u20ac3.65 billion deal at 62% premium",
+     "published": "2026-12-03 06:35:28",
+     "link": "https://www.investing.com/news/stock-market-news/safran-to-buy-nightvision-maker-theon-in-365-billion-deal-at-62-premium-5063402"
     }
    ]
   },
@@ -213,51 +205,52 @@
    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
    "items": [
     {
-     "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-     "title": "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
-     "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
-     "published": "Wed, 02 Dec 2026 16:58:12 GMT"
+     "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+     "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+     "summary": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang.",
+     "published": "Thu, 03 Dec 2026 03:51:36 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+     "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+     "summary": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+     "published": "Thu, 03 Dec 2026 05:43:28 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+     "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+     "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
+     "published": "Thu, 03 Dec 2026 05:47:02 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+     "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+     "published": "Wed, 02 Dec 2026 23:09:21 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+     "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+     "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+     "published": "Thu, 03 Dec 2026 02:44:30 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-     "title": "Commerce Sec. Lutnick will sit for \u2018transcribed interview\u2019 before Senate banking on Dec. 17",
-     "published": "Wed, 02 Dec 2026 16:53:20 GMT"
+     "title": "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
+     "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+     "published": "Wed, 02 Dec 2026 23:16:08 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-     "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-     "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
-     "published": "Wed, 02 Dec 2026 16:56:56 GMT"
+     "link": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
+     "title": "Inside India newsletter: Why frontier AI won\u2019t break India\u2019s IT industry",
+     "summary": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies.",
+     "published": "Thu, 03 Dec 2026 00:34:53 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-     "title": "Private companies added 76,000 jobs in November, close to expectations",
-     "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
-     "published": "Wed, 02 Dec 2026 15:25:52 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html",
-     "title": "BlackRock unveils hybrid ETFs to expand access to private markets",
-     "summary": "The firm is gearing up to launch three investing strategies on a new fund chassis, known as an exchange-traded interval fund.",
-     "published": "Wed, 02 Dec 2026 15:07:06 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html",
-     "title": "Here's why apartment rents heated up during the slowest month of the year",
-     "summary": "November is traditionally the slowest month for apartment rentals, but rents are gaining, now positive annually for the second month in a row.",
-     "published": "Wed, 02 Dec 2026 16:31:52 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-     "title": "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
-     "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
-     "published": "Wed, 02 Dec 2026 14:40:14 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-market-warning-before-death.html",
-     "title": "Buffett warned the stock market was turning into a 'casino' in his final interviews",
-     "summary": "In his final interviews with CNBC, Warren Buffett, who passed away Tuesday at the age of 96, warned that the stock market was akin to a casino.",
-     "published": "Wed, 02 Dec 2026 01:02:50 GMT"
+     "link": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
+     "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+     "summary": "Sports superstars LeBron James, Alex Rodriguez and Billie Jean King pay tribute to Warren Buffett for advice he gave them about money, life beyond athletics.",
+     "published": "Wed, 02 Dec 2026 20:02:19 GMT"
     }
    ]
   },
@@ -265,52 +258,52 @@
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "items": [
     {
+     "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+     "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+     "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 00:01:15 GMT"
+    },
+    {
+     "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+     "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+     "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 05:14:35 GMT"
+    },
+    {
+     "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+     "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+     "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 00:31:07 GMT"
+    },
+    {
+     "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+     "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+     "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 00:01:33 GMT"
+    },
+    {
      "title": "Decision on Rosebank oil field likely to be pushed into next year",
      "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
      "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-     "published": "Wed, 02 Dec 2026 16:36:45 GMT"
+     "published": "Wed, 02 Dec 2026 22:37:03 GMT"
+    },
+    {
+     "title": "'It used to be against my morals': The young defence entrepreneurs",
+     "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 00:08:05 GMT"
+    },
+    {
+     "title": "Government confirm 'historic' \u00a31.7bn rail fleet deal",
+     "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+     "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 22:00:36 GMT"
     },
     {
      "title": "Open second bank account in case of cyber shutdown, Britons told",
      "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
      "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
      "published": "Wed, 02 Dec 2026 14:48:03 GMT"
-    },
-    {
-     "title": "Where will Warren Buffett's billions go?",
-     "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
-     "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-     "published": "Wed, 02 Dec 2026 13:11:25 GMT"
-    },
-    {
-     "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-     "summary": "Buffett was the world's seventh-richest man, according to Forbes \u2013 and was well known for promising to give most of it away.",
-     "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-     "published": "Wed, 02 Dec 2026 09:37:40 GMT"
-    },
-    {
-     "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-     "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
-     "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-     "published": "Wed, 02 Dec 2026 00:09:36 GMT"
-    },
-    {
-     "title": "Could hackers take control of your car?",
-     "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-     "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-     "published": "Wed, 02 Dec 2026 00:49:42 GMT"
-    },
-    {
-     "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
-     "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-     "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-     "published": "Wed, 02 Dec 2026 15:15:51 GMT"
-    },
-    {
-     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-     "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-     "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-     "published": "Wed, 02 Dec 2026 16:12:07 GMT"
     }
    ]
   },
@@ -318,51 +311,51 @@
    "url": "https://cointelegraph.com/rss",
    "items": [
     {
-     "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-     "published": "Wed, 02 Dec 2026 13:08:30 +0000",
-     "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
-    },
-    {
      "title": "Here\u2019s what happened in crypto today",
-     "published": "Wed, 02 Dec 2026 14:08:38 +0000",
+     "published": "Thu, 03 Dec 2026 06:07:45 +0000",
      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Bitcoin just touched the price level to go long again: Kaizen\u2019s Brian Jung",
-     "published": "Tue, 01 Dec 2026 22:19:10 +0000",
-     "link": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+     "published": "Thu, 03 Dec 2026 05:55:19 +0000",
+     "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
-     "published": "Wed, 02 Dec 2026 15:46:05 +0000",
-     "link": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "California becomes 14th state to sue Kalshi over sports contracts",
+     "published": "Thu, 03 Dec 2026 05:09:58 +0000",
+     "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Dutch cop jailed for stealing crypto using police records",
-     "published": "Wed, 02 Dec 2026 13:26:10 +0000",
-     "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+     "published": "Thu, 03 Dec 2026 05:20:26 +0000",
+     "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
-     "published": "Wed, 02 Dec 2026 11:18:31 +0000",
-     "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Bitcoin may stay in $60K\u2013$90K range until inflation eases: CoinShares",
+     "published": "Thu, 03 Dec 2026 06:17:11 +0000",
+     "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
-     "published": "Wed, 02 Dec 2026 13:53:22 +0000",
-     "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+     "published": "Thu, 03 Dec 2026 05:38:39 +0000",
+     "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
-     "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-     "published": "Wed, 02 Dec 2026 13:33:45 +0000",
-     "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+     "published": "Thu, 03 Dec 2026 05:32:57 +0000",
+     "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
+     "title": "Why Coinbase took its stablecoin rewards case to the Fed",
+     "published": "Wed, 02 Dec 2026 20:26:17 +0000",
+     "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     }
    ]
@@ -371,52 +364,52 @@
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
     {
-     "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang\u2019s evasiveness. Now they\u2019re grilling Nvidia\u2019s top lawyer.",
+     "title": "Should I move up my wedding just to get on my fianc\u00e9\u2019s health insurance, or will that make it less special?",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 16:46:00 GMT"
+     "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 05:01:00 GMT"
     },
     {
-     "title": "Why Warren Buffett thought Berkshire Hathaway\u2019s stock would rise when he died",
+     "title": "Thanks to Warren Buffett, I found three \u2018magic beans\u2019 for my financial independence",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 16:31:00 GMT"
-    },
-    {
-     "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 16:15:00 GMT"
-    },
-    {
-     "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 16:00:00 GMT"
-    },
-    {
-     "title": "Is it rude to ask people to give me cash \u2014 and only cash \u2014 this Christmas?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 15:30:00 GMT"
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 04:36:00 GMT"
     },
     {
      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
      "summary": "",
      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 15:15:00 GMT"
+     "published": "Thu, 03 Dec 2026 03:45:00 GMT"
     },
     {
-     "title": "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life",
+     "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 14:43:00 GMT"
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 03:30:00 GMT"
     },
     {
-     "title": "\u2018The casino has gotten very attractive to people\u2019: Warren Buffett has died at a pivotal moment for the stock market",
+     "title": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
-     "published": "Wed, 02 Dec 2026 13:40:00 GMT"
+     "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 01:06:00 GMT"
+    },
+    {
+     "title": "Salesforce\u2019s stock sinks as earnings stoke Wall Street\u2019s fears about AI growth",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 01:05:00 GMT"
+    },
+    {
+     "title": "What Warren Buffett can teach families about estate planning",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 00:24:00 GMT"
+    },
+    {
+     "title": "Why Warren Buffett thought Berkshire Hathaway\u2019s stock would rise when he died",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+     "published": "Wed, 02 Dec 2026 23:03:00 GMT"
     }
    ]
   }
