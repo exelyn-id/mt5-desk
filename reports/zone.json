@@ -1,14 +1,14 @@
 {
- "stage": "blocked: rsi 73.7 > 70 (chasing)",
- "symbol": "GBPNZDm",
- "side": "BUY",
- "bid": 2.40294,
- "ask": 2.40318,
+ "stage": "blocked: rsi 28.7 < 30 (chasing)",
+ "symbol": "EURJPYm",
+ "side": "SELL",
+ "bid": 173.461,
+ "ask": 173.477,
  "equity": 821.82,
- "atr_m15": 0.001328,
- "atr_m5": 0.000829,
- "cost_atr": 0.181,
- "rsi_m15": 73.7,
- "h1": 0.85,
- "dist_ema20_atr": 0.65
+ "atr_m15": 0.120714,
+ "atr_m5": 0.065643,
+ "cost_atr": 0.133,
+ "rsi_m15": 28.7,
+ "h1": -0.7,
+ "dist_ema20_atr": -2.16
 }
