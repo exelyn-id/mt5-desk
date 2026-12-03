@@ -1,28 +1,62 @@
 {
- "stage": "blocked: R:R 1.04 to structural target < 2.20",
- "symbol": "EURJPYm",
- "side": "SELL",
- "bid": 173.834,
- "ask": 173.85,
+ "stage": "dry run: plan complete, no order sent",
+ "symbol": "XAUUSDm",
+ "side": "BUY",
+ "bid": 3750.616,
+ "ask": 3750.816,
  "equity": 780.72,
- "atr_m15": 0.1245,
- "atr_m5": 0.083786,
- "cost_atr": 0.129,
- "rsi_m15": 58.4,
- "h1": -0.85,
- "dist_ema20_atr": 1.03,
- "zones_found": 41,
- "zones_active_near": 1,
+ "atr_m15": 16.9045,
+ "atr_m5": 8.987643,
+ "cost_atr": 0.012,
+ "rsi_m15": 48.5,
+ "h1": 0.85,
+ "dist_ema20_atr": 0.17,
+ "zones_found": 48,
+ "zones_active_near": 2,
  "zone": {
-  "kind": "ob",
-  "top": 174.09,
-  "bottom": 173.917,
+  "kind": "fvg",
+  "top": 3745.515,
+  "bottom": 3740.835,
   "fresh": false,
   "touched": 2,
-  "note": "last up candle before BOS down"
+  "note": "3-candle bullish imbalance"
  },
- "stop": 174.110946,
- "stop_atr15": 1.56,
- "target": 173.715,
- "rr": 1.04
+ "stop": 3738.588089,
+ "stop_atr15": 0.41,
+ "target": 3772.17,
+ "rr": 3.85,
+ "m5_shift": {
+  "ok": false,
+  "level": 3768.437
+ },
+ "in_zone": false,
+ "lqs": {
+  "total": 80.0,
+  "pass": true,
+  "parts": {
+   "zone_active": 30,
+   "h1_aligned": 25,
+   "rsi_mid": 15,
+   "cheap_spread": 10
+  }
+ },
+ "events": {
+  "currencies": [
+   "USD"
+  ],
+  "blocked": false,
+  "reason": "ok"
+ },
+ "daily": {
+  "loss_streak": 1,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "heat_by_factor": {},
+  "heat_total_pct": 0.0,
+  "equity": 780.72
+ },
+ "volume": 0.06,
+ "risk_usd_planned": 41.56,
+ "entry_mode": "limit_at_zone",
+ "limit_price": 3745.515
 }
