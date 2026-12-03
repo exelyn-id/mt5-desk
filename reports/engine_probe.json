@@ -4,7 +4,7 @@
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 745.62,
+    "equity": 772.62,
     "balance": 765.42,
     "currency": "USD",
     "leverage": 2000,
@@ -12,12 +12,12 @@
   },
   "state": {
     "day": "2026-12-03",
-    "day_start_equity": 745.62,
+    "day_start_equity": 772.62,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
   "positions": [
-    "TradePosition(ticket=5557523562, time=1796283061, time_msc=1796283061285, time_update=1796283061, time_update_msc=1796283061285, type=1, magic=20261127, identifier=5557523562, reason=3, volume=0.6, price_open=1.29771, sl=1.29834, tp=1.29608, price_current=1.29804, swap=0.0, profit=-19.8, symbol='GBPUSDm', comment='hermes-zone', external_id='')"
+    "TradePosition(ticket=5557523562, time=1796283061, time_msc=1796283061285, time_update=1796283061, time_update_msc=1796283061285, type=1, magic=20261127, identifier=5557523562, reason=3, volume=0.6, price_open=1.29771, sl=1.29834, tp=1.29608, price_current=1.29759, swap=0.0, profit=7.2, symbol='GBPUSDm', comment='hermes-zone', external_id='')"
   ],
   "orders": [],
   "exit_actions": [],
@@ -175,9 +175,9 @@
     "open_positions": 1,
     "pending_orders": 0,
     "balance": 765.42,
-    "equity": 745.62,
+    "equity": 776.82,
     "day_start_balance_est": 765.42,
-    "last_entry_age_min": 12.9,
+    "last_entry_age_min": 20.3,
     "open_risks": [
       {
         "symbol": "GBPUSDm",
@@ -190,7 +190,7 @@
     "heat_by_factor": {
       "long_usd": 37.8
     },
-    "heat_total_pct": 5.07
+    "heat_total_pct": 4.87
   },
   "calendar_probe": {
     "blocked": false,
@@ -198,10 +198,10 @@
     "checked": 107,
     "error": null
   },
-  "day_drawdown": 0.0259,
+  "day_drawdown": -0.0094,
   "day_baseline": {
     "used": 765.42,
-    "from_state": 745.62,
+    "from_state": 772.62,
     "source": "balance minus realised today"
   },
   "exits_only": true
