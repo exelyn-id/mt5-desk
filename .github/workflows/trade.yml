@@ -14,7 +14,7 @@ on:
       mode:
         description: "analyze = market read only, trade = risk engine"
         type: choice
-        options: [analyze, arm, detail, manual, pending, picks, retune, scan, session, trade, universe, zone]
+        options: [analyze, arm, cancel, detail, manual, pending, picks, retune, scan, session, trade, universe, zone]
         default: trade
       symbols:
         description: "comma separated, used by detail mode"
@@ -72,6 +72,10 @@ on:
         description: "arm mode: stop distance in M15 ATR"
         type: string
         default: "1.5"
+      ticket:
+        description: "cancel mode: pending order ticket to delete"
+        type: string
+        default: "0"
   push:
     branches: [main]
     paths:
@@ -259,7 +263,9 @@ jobs:
           if [ "${{ inputs.mode }}" = "arm" ]; then SCRIPT=arm.py; OUT=reports/arm.json; fi
           if [ "${{ inputs.mode }}" = "universe" ]; then SCRIPT=universe.py; OUT=reports/universe.json; fi
           if [ "${{ inputs.mode }}" = "zone" ]; then SCRIPT=zone_entry.py; OUT=reports/zone.json; fi
+          if [ "${{ inputs.mode }}" = "cancel" ]; then SCRIPT=cancel.py; OUT=reports/cancel.json; fi
           if [ "${{ inputs.mode }}" = "session" ]; then SCRIPT=trader.py; OUT=reports/engine_probe.json; export EXITS_ONLY=1; fi
+          export TICKET="${{ inputs.ticket }}"
           export SYMBOLS="${{ inputs.symbols }}"
           export SYMBOL="${{ inputs.symbol }}" SIDE="${{ inputs.side }}" SL="${{ inputs.sl }}" TP="${{ inputs.tp }}" VOLUME="${{ inputs.volume }}"
           export KEEP="${{ inputs.keep }}"
