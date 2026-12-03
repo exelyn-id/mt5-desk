@@ -1,28 +1,63 @@
 {
- "stage": "blocked: R:R 0.53 to structural target < 2.20",
- "symbol": "AUDUSDm",
+ "stage": "dry run: plan complete, no order sent",
+ "symbol": "BTCUSDm",
  "side": "SELL",
- "bid": 0.66162,
- "ask": 0.66171,
+ "bid": 52362.28,
+ "ask": 52368.68,
  "equity": 780.72,
- "atr_m15": 0.000641,
- "atr_m5": 0.000352,
- "cost_atr": 0.14,
- "rsi_m15": 37.5,
- "h1": -0.85,
- "dist_ema20_atr": -0.13,
- "zones_found": 42,
+ "atr_m15": 888.479286,
+ "atr_m5": 548.411429,
+ "cost_atr": 0.007,
+ "rsi_m15": 45.7,
+ "h1": -0.7,
+ "dist_ema20_atr": -0.58,
+ "zones_found": 43,
  "zones_active_near": 1,
  "zone": {
   "kind": "fvg",
-  "top": 0.66278,
-  "bottom": 0.66194,
+  "top": 53392.61,
+  "bottom": 53198.13,
   "fresh": false,
-  "touched": 1,
+  "touched": 3,
   "note": "3-candle bearish imbalance"
  },
- "stop": 0.662868,
- "stop_atr15": 1.45,
- "target": 0.66145,
- "rr": 0.53
+ "stop": 53529.712857,
+ "stop_atr15": 0.37,
+ "target": 52004.89,
+ "rr": 3.6,
+ "m5_shift": {
+  "ok": true,
+  "level": 52644.62
+ },
+ "in_zone": false,
+ "lqs": {
+  "total": 100.0,
+  "pass": true,
+  "parts": {
+   "zone_active": 30,
+   "h1_aligned": 25,
+   "m5_structure_shift": 20,
+   "rsi_mid": 15,
+   "cheap_spread": 10
+  }
+ },
+ "events": {
+  "currencies": [
+   "USD"
+  ],
+  "blocked": false,
+  "reason": "ok"
+ },
+ "daily": {
+  "loss_streak": 1,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "heat_by_factor": {},
+  "heat_total_pct": 0.0,
+  "equity": 780.72
+ },
+ "volume": 0.12,
+ "risk_usd_planned": 39.79,
+ "entry_mode": "limit_at_zone",
+ "limit_price": 53198.13
 }
