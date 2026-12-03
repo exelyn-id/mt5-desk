@@ -1,14 +1,28 @@
 {
- "stage": "blocked: rsi 74.6 > 70 (chasing)",
- "symbol": "XAGAUDm",
+ "stage": "blocked: R:R 0.82 to structural target < 2.20",
+ "symbol": "EURNZDm",
  "side": "BUY",
- "bid": 69.58,
- "ask": 69.615,
+ "bid": 2.00506,
+ "ask": 2.00528,
  "equity": 821.82,
- "atr_m15": 0.387643,
- "atr_m5": 0.215429,
- "cost_atr": 0.09,
- "rsi_m15": 74.6,
- "h1": 0.85,
- "dist_ema20_atr": 0.58
+ "atr_m15": 0.001231,
+ "atr_m5": 0.000844,
+ "cost_atr": 0.179,
+ "rsi_m15": 54.2,
+ "h1": 0.7,
+ "dist_ema20_atr": 0.87,
+ "zones_found": 35,
+ "zones_active_near": 2,
+ "zone": {
+  "kind": "fvg",
+  "top": 2.00493,
+  "bottom": 2.0048,
+  "fresh": false,
+  "touched": 2,
+  "note": "3-candle bullish imbalance"
+ },
+ "stop": 2.004589,
+ "stop_atr15": 0.28,
+ "target": 2.00521,
+ "rr": 0.82
 }
