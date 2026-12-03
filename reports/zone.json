@@ -1,28 +1,76 @@
 {
- "stage": "blocked: R:R 0.90 to structural target < 2.20",
- "symbol": "XAGUSDm",
- "side": "BUY",
- "bid": 46.081,
- "ask": 46.098,
+ "stage": "limit placed",
+ "symbol": "ETHUSDm",
+ "side": "SELL",
+ "bid": 1545.87,
+ "ask": 1546.87,
  "equity": 821.82,
- "atr_m15": 0.332357,
- "atr_m5": 0.244143,
- "cost_atr": 0.051,
- "rsi_m15": 43.9,
- "h1": 0.85,
- "dist_ema20_atr": -0.07,
- "zones_found": 42,
- "zones_active_near": 1,
+ "atr_m15": 18.731429,
+ "atr_m5": 11.595,
+ "cost_atr": 0.053,
+ "rsi_m15": 56.6,
+ "h1": -0.85,
+ "dist_ema20_atr": 0.59,
+ "zones_found": 40,
+ "zones_active_near": 2,
  "zone": {
   "kind": "fvg",
-  "top": 45.867,
-  "bottom": 45.504,
+  "top": 1550.37,
+  "bottom": 1547.49,
   "fresh": false,
-  "touched": 3,
-  "note": "3-candle bullish imbalance"
+  "touched": 1,
+  "note": "3-candle bearish imbalance"
  },
- "stop": 45.442964,
- "stop_atr15": 1.28,
- "target": 46.247,
- "rr": 0.9
+ "stop": 1553.26875,
+ "stop_atr15": 0.31,
+ "target": 1510.93,
+ "rr": 6.33,
+ "m5_shift": {
+  "ok": false,
+  "level": 1523.66
+ },
+ "in_zone": false,
+ "lqs": {
+  "total": 80.0,
+  "pass": true,
+  "parts": {
+   "zone_active": 30,
+   "h1_aligned": 25,
+   "rsi_mid": 15,
+   "cheap_spread": 10
+  }
+ },
+ "events": {
+  "currencies": [
+   "USD"
+  ],
+  "blocked": false,
+  "reason": "ok"
+ },
+ "daily": {
+  "loss_streak": 0,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "heat_by_factor": {},
+  "heat_total_pct": 0.0,
+  "equity": 821.82
+ },
+ "volume": 7.11,
+ "risk_usd_planned": 41.09,
+ "entry_mode": "limit_at_zone",
+ "limit_price": 1547.49,
+ "attempts": [
+  {
+   "filling": 2,
+   "retcode": 10009,
+   "comment": "ok"
+  }
+ ],
+ "result": {
+  "retcode": 10009,
+  "order": 5561699798,
+  "deal": 0,
+  "price": 0.0
+ },
+ "meta_recorded": true
 }

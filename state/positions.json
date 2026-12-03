@@ -1,1 +1,37 @@
-{}
+{
+  "5561699798": {
+    "symbol": "ETHUSDm",
+    "side": "SELL",
+    "entry": 1547.49,
+    "r_distance": 5.778749999999945,
+    "opened_at": 1796306253.8225057,
+    "sl0": 1553.26875,
+    "tp0": 1510.93,
+    "max_r": 0.0,
+    "source": "zone_v3",
+    "method": {
+      "rule_version": "v3",
+      "lqs": 80.0,
+      "lqs_parts": {
+        "zone_active": 30,
+        "h1_aligned": 25,
+        "rsi_mid": 15,
+        "cheap_spread": 10
+      },
+      "zone": {
+        "kind": "fvg",
+        "top": 1550.37,
+        "bottom": 1547.49,
+        "fresh": false,
+        "touched": 1,
+        "note": "3-candle bearish imbalance"
+      },
+      "m5_shift": {
+        "ok": false,
+        "level": 1523.66
+      },
+      "rr": 6.33,
+      "factor": "netral"
+    }
+  }
+}
