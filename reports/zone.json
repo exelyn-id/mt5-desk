@@ -1,26 +1,14 @@
 {
- "stage": "blocked: stop inside the noise (0.32 ATR M5)",
- "symbol": "GBPNZDm",
- "side": "BUY",
- "bid": 2.39979,
- "ask": 2.40003,
+ "stage": "blocked: H1 bias -0.55 not aligned (need |h1| >= 0.70)",
+ "symbol": "CHFJPYm",
+ "side": "SELL",
+ "bid": 188.988,
+ "ask": 189.009,
  "equity": 821.82,
- "atr_m15": 0.001407,
- "atr_m5": 0.000954,
- "cost_atr": 0.171,
- "rsi_m15": 45.1,
- "h1": 0.85,
- "dist_ema20_atr": -0.92,
- "zones_found": 40,
- "zones_active_near": 5,
- "zone": {
-  "kind": "fvg",
-  "top": 2.39889,
-  "bottom": 2.39882,
-  "fresh": false,
-  "touched": 1,
-  "note": "3-candle bullish imbalance"
- },
- "stop": 2.398581,
- "stop_atr15": 0.22
+ "atr_m15": 0.167,
+ "atr_m5": 0.088143,
+ "cost_atr": 0.126,
+ "rsi_m15": 49.7,
+ "h1": -0.55,
+ "dist_ema20_atr": 0.24
 }
