@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T08:01:58+00:00",
+ "fetched_at": "2026-12-03T08:32:11+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -107,6 +107,12 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "What are the main events for today?",
+     "published": "Thu, 03 Dec 2026 07:08:13 GMT",
+     "link": "https://investinglive.com/news/what-are-the-main-events-for-today-99/",
+     "summary": "EUROPEAN SESSION In the European session, we will get the final services PMIs for the major Eurozone economies and the UK. The final data is rarely market-moving because the market focuses more on preliminary reports, so the reaction will likely be muted. We also have the Eurozone PPI which is expected at 12.6% vs 11.1"
+    },
+    {
      "title": "investingLive Asia-Pacific session wrap: Yen intervention risks mount as markets turn to US jobs data",
      "published": "Thu, 03 Dec 2026 05:28:51 GMT",
      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-yen-intervention-risks-mount-as-markets-turn-to-us-jobs-data/",
@@ -147,12 +153,6 @@
      "published": "Wed, 02 Dec 2026 12:34:59 GMT",
      "link": "https://investinglive.com/news/investinglive-european-news-wrap-swiss-cpi-matches-expectations-eurozone-unemployment-rises/",
      "summary": "Articles: Zcash remains rangebound amid lack of fresh catalysts as macro headwinds continue to dominate Crude oil extends gains amid prolonged Middle East tensions as Trump rules out a deal with Iran Eurozone unemployment rate rises to 6.6% in October amid gradual labour market cooling Bitcoin remains under pressure ne"
-    },
-    {
-     "title": "Eurozone unemployment rate rises to 6.6% in October amid gradual labour market cooling",
-     "published": "Wed, 02 Dec 2026 10:14:33 GMT",
-     "link": "https://investinglive.com/news/eurozone-unemployment-rate-rises-to-6-6-in-october-amid-gradual-labour-market-cooling/",
-     "summary": "The eurozone labour market showed further signs of softening in October, with the unemployment rate rising to 6.6% from 6.5% in September. The reading also marked an increase from 6.3% recorded in October 2025, pointing to a gradual deterioration in labour market conditions over the past year. Across the European Union"
     }
    ]
   },
@@ -160,44 +160,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Baker Bros. Advisors buys $293,440 in vTv Therapeutics shares",
-     "published": "2026-12-03 07:51:11",
-     "link": "https://www.investing.com/news/insider-trading-news/baker-bros-advisors-buys-293440-in-vtv-therapeutics-shares-93CH-5063504"
+     "title": "Deutsche Bank initiates Buy on Admiral, Hold on Sabre amid UK motor market outlook",
+     "published": "2026-12-03 08:13:31",
+     "link": "https://www.investing.com/news/stock-market-news/deutsche-bank-initiates-buy-on-admiral-hold-on-sabre-amid-uk-motor-market-outlook-5063566"
     },
     {
-     "title": "NWPX infrastructure director Richard Roman sells $360,674 in stock",
-     "published": "2026-12-03 07:51:04",
-     "link": "https://www.investing.com/news/insider-trading-news/nwpx-infrastructure-director-richard-roman-sells-360674-in-stock-93CH-5063503"
+     "title": "AJ Bell FY 2026 slides: profit up 18%, record 152k customers added",
+     "published": "2026-12-03 08:09:58",
+     "link": "https://www.investing.com/news/company-news/aj-bell-fy-2026-slides-profit-up-18-record-152k-customers-added-93CH-5063563"
     },
     {
-     "title": "IES Holdings director John Louis Fouts buys $485,475 in stock",
-     "published": "2026-12-03 07:46:33",
-     "link": "https://www.investing.com/news/insider-trading-news/ies-holdings-director-john-louis-fouts-buys-485475-in-stock-93CH-5063489"
+     "title": "European shares pause after five-day streak on tech fatigue",
+     "published": "2026-12-03 08:07:23",
+     "link": "https://www.investing.com/news/stock-market-news/european-shares-pause-after-fiveday-streak-on-tech-fatigue-5063440"
     },
     {
-     "title": "Xeris Biopharma CFO sells $91,623 in company stock",
-     "published": "2026-12-03 07:46:24",
-     "link": "https://www.investing.com/news/insider-trading-news/xeris-biopharma-cfo-sells-91623-in-company-stock-93CH-5063488"
+     "title": "Missed Black Friday and Cyber Monday? You can still get 55% off InvestingPro",
+     "published": "2026-12-03 08:03:40",
+     "link": "https://www.investing.com/news/stock-market-news/missed-black-friday-and-cyber-monday-you-can-still-get-55-off-investingpro-5063560"
     },
     {
-     "title": "Xeris Biopharma officer Beth Hecht sells $458,027 in common stock",
-     "published": "2026-12-03 07:46:23",
-     "link": "https://www.investing.com/news/insider-trading-news/xeris-biopharma-officer-beth-hecht-sells-458027-in-common-stock-93CH-5063486"
+     "title": "Bread Financial CEO Ralph J. Andretta sells $6.84M in stock",
+     "published": "2026-12-03 08:01:16",
+     "link": "https://www.investing.com/news/insider-trading-news/bread-financial-ceo-ralph-j-andretta-sells-684m-in-stock-93CH-5063559"
     },
     {
-     "title": "Xeris Biopharma COO sells $274,791 in company stock",
-     "published": "2026-12-03 07:46:23",
-     "link": "https://www.investing.com/news/insider-trading-news/xeris-biopharma-coo-sells-274791-in-company-stock-93CH-5063487"
+     "title": "UnitedHealth stock rating upgraded to Strong Buy by Raymond James on entry point",
+     "published": "2026-12-03 08:01:10",
+     "link": "https://www.investing.com/news/analyst-ratings/unitedhealth-stock-rating-upgraded-to-strong-buy-by-raymond-james-on-entry-point-93CH-5063558"
     },
     {
-     "title": "STMicroelectronics to acquire Portugal\u2019s PICadvanced",
-     "published": "2026-12-03 07:45:55",
-     "link": "https://www.investing.com/news/stock-market-news/stmicroelectronics-to-acquire-portugals-picadvanced-93CH-5063485"
+     "title": "Raymond James upgrades Humana stock to Strong Buy on sell-off entry point",
+     "published": "2026-12-03 08:01:05",
+     "link": "https://www.investing.com/news/analyst-ratings/raymond-james-upgrades-humana-stock-to-strong-buy-on-selloff-entry-point-93CH-5063557"
     },
     {
-     "title": "UBS upgrades Valeo to Buy, raises price target on inflation and AI opportunities",
-     "published": "2026-12-03 07:45:38",
-     "link": "https://www.investing.com/news/stock-market-news/ubs-upgrades-valeo-to-buy-raises-price-target-on-inflation-and-ai-opportunities-5063484"
+     "title": "Why is BSE stock rallying today?",
+     "published": "2026-12-03 07:59:42",
+     "link": "https://www.investing.com/news/stock-market-news/why-is-bse-stock-rallying-today-93CH-5063549"
     }
    ]
   },
@@ -264,6 +264,12 @@
      "published": "Thu, 03 Dec 2026 07:12:58 GMT"
     },
     {
+     "title": "Tech companies issue urgent call for advanced security over AI threat",
+     "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+     "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 08:15:21 GMT"
+    },
+    {
      "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
@@ -280,12 +286,6 @@
      "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
      "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
      "published": "Thu, 03 Dec 2026 00:01:33 GMT"
-    },
-    {
-     "title": "Decision on Rosebank oil field likely to be pushed into next year",
-     "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-     "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-     "published": "Wed, 02 Dec 2026 22:37:03 GMT"
     },
     {
      "title": "'It used to be against my morals': The young defence entrepreneurs",
