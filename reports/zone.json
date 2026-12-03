@@ -1,16 +1,16 @@
 {
- "stage": "blocked: R:R 1.04 to structural target < 2.20",
+ "stage": "blocked: R:R 1.06 to structural target < 2.20",
  "symbol": "EURJPYm",
  "side": "SELL",
- "bid": 173.819,
- "ask": 173.835,
+ "bid": 173.768,
+ "ask": 173.784,
  "equity": 821.82,
- "atr_m15": 0.137857,
- "atr_m5": 0.083429,
- "cost_atr": 0.116,
- "rsi_m15": 31.6,
+ "atr_m15": 0.137,
+ "atr_m5": 0.070143,
+ "cost_atr": 0.117,
+ "rsi_m15": 35.6,
  "h1": -0.85,
- "dist_ema20_atr": -0.69,
+ "dist_ema20_atr": -0.89,
  "zones_found": 47,
  "zones_active_near": 1,
  "zone": {
@@ -21,8 +21,8 @@
   "touched": 1,
   "note": "last up candle before BOS down"
  },
- "stop": 174.110857,
- "stop_atr15": 1.41,
+ "stop": 174.107536,
+ "stop_atr15": 1.39,
  "target": 173.715,
- "rr": 1.04
+ "rr": 1.06
 }
