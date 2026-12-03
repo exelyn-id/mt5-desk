@@ -1,28 +1,14 @@
 {
- "stage": "blocked: R:R 1.06 to structural target < 2.20",
- "symbol": "EURJPYm",
+ "stage": "blocked: H1 bias -0.55 not aligned (need |h1| >= 0.70)",
+ "symbol": "GBPAUDm",
  "side": "SELL",
- "bid": 173.768,
- "ask": 173.784,
+ "bid": 1.9585,
+ "ask": 1.95871,
  "equity": 821.82,
- "atr_m15": 0.137,
- "atr_m5": 0.070143,
- "cost_atr": 0.117,
- "rsi_m15": 35.6,
- "h1": -0.85,
- "dist_ema20_atr": -0.89,
- "zones_found": 47,
- "zones_active_near": 1,
- "zone": {
-  "kind": "ob",
-  "top": 174.09,
-  "bottom": 173.917,
-  "fresh": false,
-  "touched": 1,
-  "note": "last up candle before BOS down"
- },
- "stop": 174.107536,
- "stop_atr15": 1.39,
- "target": 173.715,
- "rr": 1.06
+ "atr_m15": 0.001294,
+ "atr_m5": 0.000724,
+ "cost_atr": 0.162,
+ "rsi_m15": 55.3,
+ "h1": -0.55,
+ "dist_ema20_atr": 1.07
 }
