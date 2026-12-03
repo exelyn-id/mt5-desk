@@ -1,14 +1,26 @@
 {
- "stage": "blocked: rsi 80.1 > 70 (chasing)",
- "symbol": "ETHBTCm",
+ "stage": "blocked: stop inside the noise (0.32 ATR M5)",
+ "symbol": "GBPNZDm",
  "side": "BUY",
- "bid": 0.028503,
- "ask": 0.028521,
+ "bid": 2.39979,
+ "ask": 2.40003,
  "equity": 821.82,
- "atr_m15": 0.000128,
- "atr_m5": 0.000106,
- "cost_atr": 0.14,
- "rsi_m15": 80.1,
+ "atr_m15": 0.001407,
+ "atr_m5": 0.000954,
+ "cost_atr": 0.171,
+ "rsi_m15": 45.1,
  "h1": 0.85,
- "dist_ema20_atr": 2.83
+ "dist_ema20_atr": -0.92,
+ "zones_found": 40,
+ "zones_active_near": 5,
+ "zone": {
+  "kind": "fvg",
+  "top": 2.39889,
+  "bottom": 2.39882,
+  "fresh": false,
+  "touched": 1,
+  "note": "3-candle bullish imbalance"
+ },
+ "stop": 2.398581,
+ "stop_atr15": 0.22
 }
