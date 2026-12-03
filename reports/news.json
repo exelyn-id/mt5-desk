@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T10:32:18+00:00",
+ "fetched_at": "2026-12-03T11:03:41+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -43,7 +43,7 @@
     "previous": "4.1%"
    }
   ],
-  "total": 107
+  "total": 106
  },
  "feeds": {
   "dailyfx": {
@@ -110,7 +110,7 @@
      "title": "Eurozone October PPI +1.7% vs +1.5% m/m expected",
      "published": "Thu, 03 Dec 2026 10:00:19 GMT",
      "link": "https://investinglive.com/news/eurozone-october-ppi-1-7-vs-1-5-m-m-expected/",
-     "summary": "Prior 2.5% PPI Y/Y +13.1% vs +12.6% expected Prior +11.1% This article was written by Giuseppe Dellamotta at investinglive.com."
+     "summary": "Prior 2.5% PPI Y/Y +13.1% vs +12.6% expected Prior +11.1% Full report here Eurozone industrial producer prices increased by 1.7% m/m in October, slowing from the 2.6% increase recorded in September. Despite the moderation in monthly price growth, producer prices remained significantly higher than a year earlier. Energy"
     },
     {
      "title": "What are the main events for today?",
@@ -160,44 +160,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Bitcoin crashes 10% as AI cryptography warnings rattle crypto market",
-     "published": "2026-12-03 10:15:04",
-     "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388"
+     "title": "Stellantis falls 5% as UBS flags prolonged cash burn, weak U.S. recovery",
+     "published": "2026-12-03 10:55:17",
+     "link": "https://www.investing.com/news/stock-market-news/stellantis-falls-5-as-ubs-flags-prolonged-cash-burn-weak-us-recovery-5063841"
     },
     {
-     "title": "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows",
-     "published": "2026-12-03 10:12:57",
-     "link": "https://www.investing.com/news/stock-market-news/stablecoin-demand-bolsters-dollar-lowers-treasury-yields-bis-study-shows-5063781"
+     "title": "Why is Strategy stock sliding today?",
+     "published": "2026-12-03 10:54:27",
+     "link": "https://www.investing.com/news/company-news/why-is-strategy-stock-sliding-today-93CH-5063828"
     },
     {
-     "title": "Ford to end car production in Germany after nearly a century",
-     "published": "2026-12-03 10:12:40",
-     "link": "https://www.investing.com/news/stock-market-news/ford-to-end-car-production-in-germany-after-nearly-a-century-5061935"
+     "title": "Why is Coinbase stock tumbling today?",
+     "published": "2026-12-03 10:53:40",
+     "link": "https://www.investing.com/news/stock-market-news/why-is-coinbase-stock-tumbling-today-93CH-5063817"
     },
     {
-     "title": "Audi, Volkswagen to hold board meetings on US plant next week, source says",
-     "published": "2026-12-03 10:12:24",
-     "link": "https://www.investing.com/news/stock-market-news/audi-volkswagen-to-hold-board-meetings-on-us-plant-next-week-source-says-5063788"
+     "title": "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
+     "published": "2026-12-03 10:50:59",
+     "link": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
     },
     {
-     "title": "Stellantis eyes Chinese automaker partner for Opel plant in Germany - report",
-     "published": "2026-12-03 10:10:40",
-     "link": "https://www.investing.com/news/stock-market-news/stellantis-eyes-chinese-automaker-partner-for-opel-plant-in-germany--report-93CH-5063787"
+     "title": "Micron stock rating upgraded by Goldman Sachs on DRAM supply dynamics",
+     "published": "2026-12-03 10:49:09",
+     "link": "https://www.investing.com/news/analyst-ratings/micron-stock-rating-upgraded-by-goldman-sachs-on-dram-supply-dynamics-93CH-5063835"
     },
     {
-     "title": "Earnings call transcript: Future PLC shares fall after H2 2026 revenue decline",
-     "published": "2026-12-03 10:09:45",
-     "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-future-plc-shares-fall-after-h2-2026-revenue-decline-93CH-5063786"
+     "title": "Earnings call transcript: Baltic Classifieds lifts H1 2027 revenue outlook",
+     "published": "2026-12-03 10:48:31",
+     "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-baltic-classifieds-lifts-h1-2027-revenue-outlook-93CH-5063831"
     },
     {
-     "title": "Gold extends gains as markets brace for key US jobs report",
-     "published": "2026-12-03 10:07:13",
-     "link": "https://www.investing.com/news/economy-news/gold-extends-gains-as-markets-brace-for-key-us-jobs-report-5063785"
+     "title": "Gucci owner Kering enters Chinese pure gold jewellery market",
+     "published": "2026-12-03 10:48:20",
+     "link": "https://www.investing.com/news/stock-market-news/gucci-owner-kering-enters-chinese-pure-gold-jewellery-market-5063830"
     },
     {
-     "title": "Toronto home sales post steepest drop in 10 months as borrowing costs rise",
-     "published": "2026-12-03 10:06:58",
-     "link": "https://www.investing.com/news/economy-news/toronto-home-sales-post-steepest-drop-in-10-months-as-borrowing-costs-rise-5063784"
+     "title": "Why is Riot Platforms stock sliding today?",
+     "published": "2026-12-03 10:47:25",
+     "link": "https://www.investing.com/news/stock-market-news/why-is-riot-platforms-stock-sliding-today-93CH-5063829"
     }
    ]
   },
@@ -206,8 +206,21 @@
    "items": [
     {
      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-     "title": "Bitcoin plunges 10% as quantum security worries grow",
-     "published": "Thu, 03 Dec 2026 10:23:56 GMT"
+     "title": "Bitcoin plunges 11% as quantum security worries grow",
+     "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+     "published": "Thu, 03 Dec 2026 11:00:20 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+     "title": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
+     "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+     "published": "Thu, 03 Dec 2026 11:00:01 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+     "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+     "summary": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air-defense support.",
+     "published": "Thu, 03 Dec 2026 10:37:35 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
@@ -216,40 +229,28 @@
      "published": "Thu, 03 Dec 2026 03:51:36 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-     "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-     "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
-     "published": "Thu, 03 Dec 2026 05:47:02 GMT"
-    },
-    {
      "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
      "title": "'Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
      "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
      "published": "Thu, 03 Dec 2026 10:00:54 GMT"
     },
     {
+     "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+     "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+     "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
+     "published": "Thu, 03 Dec 2026 05:47:02 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
+     "title": "Modi\u2019s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
+     "summary": "Modi says delimitation bills will ensure \"greater say for women in the decision-making process\" and \"ensure a greater canvas for fulfilling the aspirations of a rising India.\"",
+     "published": "Thu, 03 Dec 2026 10:51:31 GMT"
+    },
+    {
      "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
      "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
      "summary": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
      "published": "Thu, 03 Dec 2026 05:43:28 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-     "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-     "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
-     "published": "Thu, 03 Dec 2026 00:39:07 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-     "title": "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
-     "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
-     "published": "Wed, 02 Dec 2026 23:16:08 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-     "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
-     "published": "Thu, 03 Dec 2026 09:16:06 GMT"
     }
    ]
   },
@@ -266,7 +267,7 @@
      "title": "Tech companies issue urgent call for advanced security over AI threat",
      "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-     "published": "Thu, 03 Dec 2026 09:38:03 GMT"
+     "published": "Thu, 03 Dec 2026 10:52:23 GMT"
     },
     {
      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
@@ -363,16 +364,22 @@
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
     {
+     "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 10:48:00 GMT"
+    },
+    {
+     "title": "Why Salesforce\u2019s stock is falling hard in the wake of earnings",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+     "published": "Thu, 03 Dec 2026 10:38:00 GMT"
+    },
+    {
      "title": "\u2018The Hunting Wives\u2019 star Malin Akerman on the private disco in her new Connecticut home",
      "summary": "",
      "link": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
      "published": "Thu, 03 Dec 2026 10:01:00 GMT"
-    },
-    {
-     "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-     "published": "Thu, 03 Dec 2026 09:31:00 GMT"
     },
     {
      "title": "Should I move up my wedding just to get on my fianc\u00e9\u2019s health insurance, or will that make it less special?",
@@ -403,12 +410,6 @@
      "summary": "",
      "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
      "published": "Thu, 03 Dec 2026 01:06:00 GMT"
-    },
-    {
-     "title": "Salesforce\u2019s stock sinks as earnings stoke Wall Street\u2019s fears about AI growth",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-     "published": "Thu, 03 Dec 2026 01:05:00 GMT"
     }
    ]
   }
