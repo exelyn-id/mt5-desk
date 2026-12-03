@@ -1,42 +1,28 @@
 {
- "stage": "blocked: lqs 65 < 70",
- "symbol": "BTCUSDm",
+ "stage": "blocked: R:R 1.04 to structural target < 2.20",
+ "symbol": "EURJPYm",
  "side": "SELL",
- "bid": 53882.05,
- "ask": 53888.45,
+ "bid": 173.834,
+ "ask": 173.85,
  "equity": 780.72,
- "atr_m15": 908.268571,
- "atr_m5": 608.624286,
- "cost_atr": 0.007,
- "rsi_m15": 76.4,
- "h1": -0.7,
- "dist_ema20_atr": 0.87,
+ "atr_m15": 0.1245,
+ "atr_m5": 0.083786,
+ "cost_atr": 0.129,
+ "rsi_m15": 58.4,
+ "h1": -0.85,
+ "dist_ema20_atr": 1.03,
  "zones_found": 41,
  "zones_active_near": 1,
  "zone": {
-  "kind": "fvg",
-  "top": 55010.1,
-  "bottom": 54278.78,
+  "kind": "ob",
+  "top": 174.09,
+  "bottom": 173.917,
   "fresh": false,
-  "touched": 1,
-  "note": "3-candle bearish imbalance"
+  "touched": 2,
+  "note": "last up candle before BOS down"
  },
- "stop": 55162.256071,
- "stop_atr15": 0.97,
- "target": 52121.05,
- "rr": 2.44,
- "m5_shift": {
-  "ok": false,
-  "level": 52121.05
- },
- "in_zone": false,
- "lqs": {
-  "total": 65.0,
-  "pass": false,
-  "parts": {
-   "zone_active": 30,
-   "h1_aligned": 25,
-   "cheap_spread": 10
-  }
- }
+ "stop": 174.110946,
+ "stop_atr15": 1.56,
+ "target": 173.715,
+ "rr": 1.04
 }
