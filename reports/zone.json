@@ -1,16 +1,16 @@
 {
- "stage": "dry run: plan complete, no order sent",
+ "stage": "limit placed",
  "symbol": "EURCADm",
  "side": "SELL",
- "bid": 1.5389599999999999,
- "ask": 1.53911,
+ "bid": 1.53881,
+ "ask": 1.5389599999999999,
  "equity": 741.63,
- "atr_m15": 0.00112,
- "atr_m5": 0.000426,
- "cost_atr": 0.134,
- "rsi_m15": 54.1,
+ "atr_m15": 0.001022,
+ "atr_m5": 0.000394,
+ "cost_atr": 0.147,
+ "rsi_m15": 58.6,
  "h1": -0.85,
- "dist_ema20_atr": -0.82,
+ "dist_ema20_atr": -0.94,
  "zones_found": 41,
  "zones_active_near": 2,
  "zone": {
@@ -21,10 +21,10 @@
   "touched": 0,
   "note": "3-candle bearish imbalance"
  },
- "stop": 1.539836,
- "stop_atr15": 0.48,
+ "stop": 1.539829,
+ "stop_atr15": 0.52,
  "target": 1.53695,
- "rr": 4.38,
+ "rr": 4.45,
  "m5_shift": {
   "ok": true,
   "level": 1.53972
@@ -58,8 +58,22 @@
   "heat_total_pct": 0.0,
   "equity": 741.63
  },
- "volume": 0.98,
- "risk_usd_planned": 37.02,
+ "volume": 1.0,
+ "risk_usd_planned": 37.22,
  "entry_mode": "limit_at_zone",
- "limit_price": 1.5393
+ "limit_price": 1.5393,
+ "attempts": [
+  {
+   "filling": 2,
+   "retcode": 10009,
+   "comment": "ok"
+  }
+ ],
+ "result": {
+  "retcode": 10009,
+  "order": 5574480264,
+  "deal": 0,
+  "price": 0.0
+ },
+ "meta_recorded": true
 }
