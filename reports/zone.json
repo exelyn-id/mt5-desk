@@ -1,28 +1,41 @@
 {
- "stage": "blocked: R:R 0.41 to structural target < 2.20",
- "symbol": "AMZNm",
- "side": "SELL",
- "bid": 253.79,
- "ask": 253.95,
+ "stage": "blocked: lqs 55 < 70",
+ "symbol": "GBPCHFm",
+ "side": "BUY",
+ "bid": 1.1068500000000001,
+ "ask": 1.107,
  "equity": 741.63,
- "atr_m15": 1.950714,
- "atr_m5": 0.638571,
- "cost_atr": 0.082,
- "rsi_m15": 34.5,
- "h1": -0.85,
- "dist_ema20_atr": -0.67,
- "zones_found": 24,
+ "atr_m15": 0.000834,
+ "atr_m5": 0.000289,
+ "cost_atr": 0.18,
+ "rsi_m15": 70.0,
+ "h1": 0.85,
+ "dist_ema20_atr": 1.08,
+ "zones_found": 31,
  "zones_active_near": 2,
  "zone": {
-  "kind": "ob",
-  "top": 259.15,
-  "bottom": 254.94,
+  "kind": "fvg",
+  "top": 1.10641,
+  "bottom": 1.10632,
   "fresh": false,
   "touched": 1,
-  "note": "last up candle before BOS down"
+  "note": "3-candle bullish imbalance"
  },
- "stop": 259.309643,
- "stop_atr15": 2.24,
- "target": 253.15,
- "rr": 0.41
+ "stop": 1.106248,
+ "stop_atr15": 0.19,
+ "target": 1.10699,
+ "rr": 3.57,
+ "m5_shift": {
+  "ok": false,
+  "level": 1.10699
+ },
+ "in_zone": false,
+ "lqs": {
+  "total": 55.0,
+  "pass": false,
+  "parts": {
+   "zone_active": 30,
+   "h1_aligned": 25
+  }
+ }
 }
