@@ -1,14 +1,14 @@
 {
- "stage": "blocked: 1.20 ATR above EMA20 (chasing)",
- "symbol": "GBPNZDm",
- "side": "BUY",
- "bid": 2.40945,
- "ask": 2.40969,
+ "stage": "blocked: H1 bias -0.55 not aligned (need |h1| >= 0.70)",
+ "symbol": "EURUSDm",
+ "side": "SELL",
+ "bid": 1.08067,
+ "ask": 1.08073,
  "equity": 741.63,
- "atr_m15": 0.001279,
- "atr_m5": 0.000614,
- "cost_atr": 0.188,
- "rsi_m15": 61.2,
- "h1": 0.85,
- "dist_ema20_atr": 1.2
+ "atr_m15": 0.000742,
+ "atr_m5": 0.000376,
+ "cost_atr": 0.081,
+ "rsi_m15": 44.8,
+ "h1": -0.55,
+ "dist_ema20_atr": 0.5
 }
