@@ -1,14 +1,28 @@
 {
- "stage": "blocked: 1.24 ATR above EMA20 (chasing)",
- "symbol": "UK100m",
+ "stage": "blocked: R:R 0.89 to structural target < 2.20",
+ "symbol": "DE30m",
  "side": "BUY",
- "bid": 11037.5,
- "ask": 11038.48,
+ "bid": 25952.5,
+ "ask": 25953.2,
  "equity": 741.63,
- "atr_m15": 14.996429,
- "atr_m5": 12.032857,
- "cost_atr": 0.065,
- "rsi_m15": 66.7,
- "h1": 0.7,
- "dist_ema20_atr": 1.24
+ "atr_m15": 46.714286,
+ "atr_m5": 33.214286,
+ "cost_atr": 0.015,
+ "rsi_m15": 54.9,
+ "h1": 0.85,
+ "dist_ema20_atr": -0.01,
+ "zones_found": 46,
+ "zones_active_near": 6,
+ "zone": {
+  "kind": "fvg",
+  "top": 25941.5,
+  "bottom": 25930.5,
+  "fresh": false,
+  "touched": 1,
+  "note": "3-candle bullish imbalance"
+ },
+ "stop": 25922.196429,
+ "stop_atr15": 0.41,
+ "target": 25958.7,
+ "rr": 0.89
 }
