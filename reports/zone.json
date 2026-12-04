@@ -1,28 +1,62 @@
 {
- "stage": "blocked: R:R 1.86 to structural target < 2.20",
- "symbol": "CADJPYm",
+ "stage": "dry run: plan complete, no order sent",
+ "symbol": "GBPCHFm",
  "side": "BUY",
- "bid": 112.975,
- "ask": 112.986,
+ "bid": 1.10621,
+ "ask": 1.10636,
  "equity": 741.63,
- "atr_m15": 0.147071,
- "atr_m5": 0.066429,
- "cost_atr": 0.075,
- "rsi_m15": 57.6,
+ "atr_m15": 0.000999,
+ "atr_m5": 0.000474,
+ "cost_atr": 0.15,
+ "rsi_m15": 53.0,
  "h1": 0.85,
- "dist_ema20_atr": 0.14,
- "zones_found": 35,
- "zones_active_near": 5,
+ "dist_ema20_atr": 0.61,
+ "zones_found": 31,
+ "zones_active_near": 1,
  "zone": {
   "kind": "ob",
-  "top": 112.828,
-  "bottom": 112.749,
+  "top": 1.10504,
+  "bottom": 1.10459,
   "fresh": false,
-  "touched": 2,
+  "touched": 6,
   "note": "last down candle before BOS up"
  },
- "stop": 112.732393,
- "stop_atr15": 0.65,
- "target": 113.006,
- "rr": 1.86
+ "stop": 1.104471,
+ "stop_atr15": 0.57,
+ "target": 1.10634,
+ "rr": 2.29,
+ "m5_shift": {
+  "ok": false,
+  "level": 1.10696
+ },
+ "in_zone": false,
+ "lqs": {
+  "total": 70.0,
+  "pass": true,
+  "parts": {
+   "zone_active": 30,
+   "h1_aligned": 25,
+   "rsi_mid": 15
+  }
+ },
+ "events": {
+  "currencies": [
+   "GBP",
+   "CHF"
+  ],
+  "blocked": false,
+  "reason": "ok"
+ },
+ "daily": {
+  "loss_streak": 1,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "heat_by_factor": {},
+  "heat_total_pct": 0.0,
+  "equity": 741.63
+ },
+ "volume": 0.56,
+ "risk_usd_planned": 37.41,
+ "entry_mode": "limit_at_zone",
+ "limit_price": 1.10504
 }
