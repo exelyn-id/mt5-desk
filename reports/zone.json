@@ -1,76 +1,14 @@
 {
- "stage": "limit placed",
- "symbol": "ETHUSDm",
+ "stage": "blocked: -1.30 ATR below EMA20 (chasing)",
+ "symbol": "EURUSDm",
  "side": "SELL",
- "bid": 1546.4,
- "ask": 1547.4,
- "equity": 780.72,
- "atr_m15": 14.669286,
- "atr_m5": 7.303571,
- "cost_atr": 0.068,
- "rsi_m15": 44.8,
+ "bid": 1.07939,
+ "ask": 1.07945,
+ "equity": 741.63,
+ "atr_m15": 0.000807,
+ "atr_m5": 0.000454,
+ "cost_atr": 0.074,
+ "rsi_m15": 43.9,
  "h1": -0.85,
- "dist_ema20_atr": -0.55,
- "zones_found": 45,
- "zones_active_near": 2,
- "zone": {
-  "kind": "ob",
-  "top": 1576.53,
-  "bottom": 1567.62,
-  "fresh": false,
-  "touched": 3,
-  "note": "last up candle before BOS down"
- },
- "stop": 1578.355893,
- "stop_atr15": 0.73,
- "target": 1542.34,
- "rr": 2.35,
- "m5_shift": {
-  "ok": false,
-  "level": 1539.15
- },
- "in_zone": false,
- "lqs": {
-  "total": 80.0,
-  "pass": true,
-  "parts": {
-   "zone_active": 30,
-   "h1_aligned": 25,
-   "rsi_mid": 15,
-   "cheap_spread": 10
-  }
- },
- "events": {
-  "currencies": [
-   "USD"
-  ],
-  "blocked": false,
-  "reason": "ok"
- },
- "daily": {
-  "loss_streak": 0,
-  "open_positions": 0,
-  "pending_orders": 0,
-  "heat_by_factor": {},
-  "heat_total_pct": 0.0,
-  "equity": 780.72
- },
- "volume": 3.64,
- "risk_usd_planned": 39.08,
- "entry_mode": "limit_at_zone",
- "limit_price": 1567.62,
- "attempts": [
-  {
-   "filling": 2,
-   "retcode": 10009,
-   "comment": "ok"
-  }
- ],
- "result": {
-  "retcode": 10009,
-  "order": 5569803092,
-  "deal": 0,
-  "price": 0.0
- },
- "meta_recorded": true
+ "dist_ema20_atr": -1.3
 }
