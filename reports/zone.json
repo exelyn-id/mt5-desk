@@ -1,64 +1,28 @@
 {
- "stage": "dry run: plan complete, no order sent",
- "symbol": "EURUSDm",
+ "stage": "blocked: R:R 1.80 to structural target < 2.20",
+ "symbol": "GBPUSDm",
  "side": "SELL",
- "bid": 1.0794,
- "ask": 1.07946,
+ "bid": 1.29318,
+ "ask": 1.29326,
  "equity": 741.63,
- "atr_m15": 0.000772,
- "atr_m5": 0.000396,
- "cost_atr": 0.078,
- "rsi_m15": 42.2,
+ "atr_m15": 0.000922,
+ "atr_m5": 0.000458,
+ "cost_atr": 0.087,
+ "rsi_m15": 46.1,
  "h1": -0.7,
- "dist_ema20_atr": -1.11,
- "zones_found": 46,
+ "dist_ema20_atr": -0.37,
+ "zones_found": 53,
  "zones_active_near": 2,
  "zone": {
   "kind": "fvg",
-  "top": 1.07997,
-  "bottom": 1.07983,
+  "top": 1.29451,
+  "bottom": 1.29361,
   "fresh": true,
   "touched": 0,
   "note": "3-candle bearish imbalance"
  },
- "stop": 1.080069,
- "stop_atr15": 0.31,
- "target": 1.07894,
- "rr": 3.72,
- "m5_shift": {
-  "ok": false,
-  "level": 1.07894
- },
- "in_zone": false,
- "lqs": {
-  "total": 80.0,
-  "pass": true,
-  "parts": {
-   "zone_active": 30,
-   "zone_fresh": true,
-   "h1_aligned": 25,
-   "rsi_mid": 15,
-   "cheap_spread": 10
-  }
- },
- "events": {
-  "currencies": [
-   "USD",
-   "EUR"
-  ],
-  "blocked": false,
-  "reason": "ok"
- },
- "daily": {
-  "loss_streak": 1,
-  "open_positions": 0,
-  "pending_orders": 0,
-  "heat_by_factor": {},
-  "heat_total_pct": 0.0,
-  "equity": 741.63
- },
- "volume": 1.55,
- "risk_usd_planned": 37.06,
- "entry_mode": "limit_at_zone",
- "limit_price": 1.07983
+ "stop": 1.294624,
+ "stop_atr15": 1.1,
+ "target": 1.29178,
+ "rr": 1.8
 }
