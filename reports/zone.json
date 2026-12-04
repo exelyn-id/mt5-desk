@@ -1,26 +1,14 @@
 {
- "stage": "blocked: stop inside the noise (0.25 ATR M5)",
- "symbol": "US30m",
- "side": "BUY",
- "bid": 51360.5,
- "ask": 51361.5,
+ "stage": "blocked: -1.51 ATR below EMA20 (chasing)",
+ "symbol": "GBPCADm",
+ "side": "SELL",
+ "bid": 1.84363,
+ "ask": 1.84381,
  "equity": 741.63,
- "atr_m15": 88.171429,
- "atr_m5": 85.985714,
- "cost_atr": 0.011,
- "rsi_m15": 56.3,
- "h1": 0.85,
- "dist_ema20_atr": 0.82,
- "zones_found": 36,
- "zones_active_near": 3,
- "zone": {
-  "kind": "fvg",
-  "top": 51298.4,
-  "bottom": 51298.3,
-  "fresh": false,
-  "touched": 1,
-  "note": "3-candle bullish imbalance"
- },
- "stop": 51276.803571,
- "stop_atr15": 0.24
+ "atr_m15": 0.001744,
+ "atr_m5": 0.000989,
+ "cost_atr": 0.103,
+ "rsi_m15": 33.2,
+ "h1": -0.7,
+ "dist_ema20_atr": -1.51
 }
