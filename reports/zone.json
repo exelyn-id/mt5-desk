@@ -1,14 +1,28 @@
 {
- "stage": "blocked: H1 bias -0.55 not aligned (need |h1| >= 0.70)",
- "symbol": "EURUSDm",
+ "stage": "blocked: R:R 1.49 to structural target < 2.20",
+ "symbol": "NZDJPYm",
  "side": "SELL",
- "bid": 1.0805,
- "ask": 1.08056,
+ "bid": 86.553,
+ "ask": 86.567,
  "equity": 780.72,
- "atr_m15": 0.00053,
- "atr_m5": 0.000373,
- "cost_atr": 0.113,
- "rsi_m15": 40.6,
- "h1": -0.55,
- "dist_ema20_atr": -0.51
+ "atr_m15": 0.086929,
+ "atr_m5": 0.043357,
+ "cost_atr": 0.161,
+ "rsi_m15": 38.9,
+ "h1": -0.85,
+ "dist_ema20_atr": -0.19,
+ "zones_found": 49,
+ "zones_active_near": 4,
+ "zone": {
+  "kind": "fvg",
+  "top": 86.627,
+  "bottom": 86.599,
+  "fresh": false,
+  "touched": 2,
+  "note": "3-candle bearish imbalance"
+ },
+ "stop": 86.637839,
+ "stop_atr15": 0.45,
+ "target": 86.541,
+ "rr": 1.49
 }
