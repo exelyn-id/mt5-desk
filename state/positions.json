@@ -1,1 +1,37 @@
-{}
+{
+  "5569803092": {
+    "symbol": "ETHUSDm",
+    "side": "SELL",
+    "entry": 1567.62,
+    "r_distance": 10.735892857142971,
+    "opened_at": 1796377499.4939427,
+    "sl0": 1578.3558928571429,
+    "tp0": 1542.34,
+    "max_r": 0.0,
+    "source": "zone_v3",
+    "method": {
+      "rule_version": "v3",
+      "lqs": 80.0,
+      "lqs_parts": {
+        "zone_active": 30,
+        "h1_aligned": 25,
+        "rsi_mid": 15,
+        "cheap_spread": 10
+      },
+      "zone": {
+        "kind": "ob",
+        "top": 1576.53,
+        "bottom": 1567.62,
+        "fresh": false,
+        "touched": 3,
+        "note": "last up candle before BOS down"
+      },
+      "m5_shift": {
+        "ok": false,
+        "level": 1539.15
+      },
+      "rr": 2.35,
+      "factor": "netral"
+    }
+  }
+}

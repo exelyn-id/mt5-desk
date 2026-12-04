@@ -1,16 +1,16 @@
 {
- "stage": "dry run: plan complete, no order sent",
+ "stage": "limit placed",
  "symbol": "ETHUSDm",
  "side": "SELL",
- "bid": 1547.83,
- "ask": 1548.83,
+ "bid": 1546.4,
+ "ask": 1547.4,
  "equity": 780.72,
- "atr_m15": 14.535714,
- "atr_m5": 9.017857,
- "cost_atr": 0.069,
- "rsi_m15": 45.6,
+ "atr_m15": 14.669286,
+ "atr_m5": 7.303571,
+ "cost_atr": 0.068,
+ "rsi_m15": 44.8,
  "h1": -0.85,
- "dist_ema20_atr": -0.47,
+ "dist_ema20_atr": -0.55,
  "zones_found": 45,
  "zones_active_near": 2,
  "zone": {
@@ -21,10 +21,10 @@
   "touched": 3,
   "note": "last up candle before BOS down"
  },
- "stop": 1578.784464,
- "stop_atr15": 0.77,
+ "stop": 1578.355893,
+ "stop_atr15": 0.73,
  "target": 1542.34,
- "rr": 2.26,
+ "rr": 2.35,
  "m5_shift": {
   "ok": false,
   "level": 1539.15
@@ -55,8 +55,22 @@
   "heat_total_pct": 0.0,
   "equity": 780.72
  },
- "volume": 3.5,
+ "volume": 3.64,
  "risk_usd_planned": 39.08,
  "entry_mode": "limit_at_zone",
- "limit_price": 1567.62
+ "limit_price": 1567.62,
+ "attempts": [
+  {
+   "filling": 2,
+   "retcode": 10009,
+   "comment": "ok"
+  }
+ ],
+ "result": {
+  "retcode": 10009,
+  "order": 5569803092,
+  "deal": 0,
+  "price": 0.0
+ },
+ "meta_recorded": true
 }
