@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T09:01:49+00:00",
+ "fetched_at": "2026-12-04T10:31:24+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -160,44 +160,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Why is D\u2019Ieteren stock sliding today?",
-     "published": "2026-12-04 08:53:34",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-dieteren-stock-sliding-today-93CH-5066520"
+     "title": "Meta Platforms stock price target held at $880 by Barclays on AI revenue outlook",
+     "published": "2026-12-04 10:13:00",
+     "link": "https://www.investing.com/news/analyst-ratings/meta-platforms-stock-price-target-held-at-880-by-barclays-on-ai-revenue-outlook-93CH-5066727"
     },
     {
-     "title": "Why is Derichebourg stock surging today?",
-     "published": "2026-12-04 08:53:12",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-derichebourg-stock-surging-today-93CH-5066519"
+     "title": "Jefferies downgrades Fastenal stock rating to Hold on valuation",
+     "published": "2026-12-04 10:12:57",
+     "link": "https://www.investing.com/news/analyst-ratings/jefferies-downgrades-fastenal-stock-rating-to-hold-on-valuation-93CH-5066725"
     },
     {
-     "title": "Why is M Winkworth stock surging today?",
-     "published": "2026-12-04 08:51:44",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-m-winkworth-stock-surging-today-93CH-5066517"
+     "title": "Jefferies cuts WAB stock rating to Hold on valuation concerns",
+     "published": "2026-12-04 10:12:57",
+     "link": "https://www.investing.com/news/analyst-ratings/jefferies-cuts-wab-stock-rating-to-hold-on-valuation-concerns-93CH-5066726"
     },
     {
-     "title": "Hamborner REIT shares fall 5% as 2027 FFO outlook cut by a third",
-     "published": "2026-12-04 08:51:21",
-     "link": "https://www.investing.com/news/stock-market-news/hamborner-reit-shares-fall-5-as-2027-ffo-outlook-cut-by-a-third-93CH-5066516"
+     "title": "Madison Air Solutions stock rating upgraded by Jefferies on valuation, ebm-papst deal upside",
+     "published": "2026-12-04 10:12:56",
+     "link": "https://www.investing.com/news/analyst-ratings/madison-air-solutions-stock-rating-upgraded-by-jefferies-on-valuation-ebmpapst-deal-upside-93CH-5066724"
     },
     {
-     "title": "York Space Systems at Goldman Sachs conference: scale, cost edge",
-     "published": "2026-12-04 08:51:15",
-     "link": "https://www.investing.com/news/transcripts/york-space-systems-at-goldman-sachs-conference-scale-cost-edge-93CH-5066515"
+     "title": "WW Grainger stock rating upgraded by Jefferies on broadening demand, share gains",
+     "published": "2026-12-04 10:12:55",
+     "link": "https://www.investing.com/news/analyst-ratings/ww-grainger-stock-rating-upgraded-by-jefferies-on-broadening-demand-share-gains-93CH-5066723"
     },
     {
-     "title": "Jack Henry at UBS tech conference: cloud, AI and growth push",
-     "published": "2026-12-04 08:50:37",
-     "link": "https://www.investing.com/news/transcripts/jack-henry-at-ubs-tech-conference-cloud-ai-and-growth-push-93CH-5066514"
+     "title": "PACCAR stock rating upgraded to Buy by Jefferies on EPA2027 outlook",
+     "published": "2026-12-04 10:12:53",
+     "link": "https://www.investing.com/news/analyst-ratings/paccar-stock-rating-upgraded-to-buy-by-jefferies-on-epa2027-outlook-93CH-5066721"
     },
     {
-     "title": "OpenAI reportedly trails internal targets; Bitcoin slumps - what\u2019s moving markets",
-     "published": "2026-12-04 08:50:14",
-     "link": "https://www.investing.com/news/economy-news/openai-reportedly-trails-internal-targets-bitcoin-slumps--whats-moving-markets-5066513"
+     "title": "Exclusive-Chinese AI firms halt IPO plans after Shanghai party chief\u2019s downfall, sources say",
+     "published": "2026-12-04 10:12:40",
+     "link": "https://www.investing.com/news/stock-market-news/exclusivechinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-5066705"
     },
     {
-     "title": "Halozyme Therapeutics CEO Helen Torley sells $4.75M in common stock",
-     "published": "2026-12-04 08:46:08",
-     "link": "https://www.investing.com/news/insider-trading-news/halozyme-therapeutics-ceo-helen-torley-sells-475m-in-common-stock-93CH-5066512"
+     "title": "OECD raises its growth forecasts for the UK economy",
+     "published": "2026-12-04 10:12:22",
+     "link": "https://www.investing.com/news/economy-news/oecd-raises-its-growth-forecasts-for-the-uk-economy-5066720"
     }
    ]
   },
@@ -205,34 +205,16 @@
    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
    "items": [
     {
+     "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+     "title": "The big November jobs report will be released Friday. Here's what to expect",
+     "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+     "published": "Thu, 03 Dec 2026 21:28:10 GMT"
+    },
+    {
      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
      "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
      "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
      "published": "Thu, 03 Dec 2026 22:08:09 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-     "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-     "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
-     "published": "Fri, 04 Dec 2026 06:57:20 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-     "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-     "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-     "published": "Fri, 04 Dec 2026 05:17:33 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-     "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-     "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
-     "published": "Fri, 04 Dec 2026 06:19:31 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-     "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-     "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-     "published": "Fri, 04 Dec 2026 06:03:37 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
@@ -241,16 +223,34 @@
      "published": "Thu, 03 Dec 2026 22:50:01 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
-     "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-     "summary": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
-     "published": "Fri, 04 Dec 2026 04:57:36 GMT"
+     "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+     "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+     "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+     "published": "Thu, 03 Dec 2026 21:37:14 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
-     "title": "Modi\u2019s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
-     "summary": "Modi says delimitation bills will ensure \"greater say for women in the decision-making process\" and \"ensure a greater canvas for fulfilling the aspirations of a rising India.\"",
-     "published": "Thu, 03 Dec 2026 10:51:31 GMT"
+     "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+     "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+     "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
+     "published": "Fri, 04 Dec 2026 06:57:20 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
+     "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+     "summary": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
+     "published": "Fri, 04 Dec 2026 02:48:30 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+     "title": "AI, quantum computing and encryption security explained",
+     "summary": "Cryptography, encryption, post-quantum cryptography \u2014 these are all terms you may have come across. Let's break down what's happened and what it all means.",
+     "published": "Fri, 04 Dec 2026 07:19:31 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+     "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+     "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
+     "published": "Fri, 04 Dec 2026 06:50:38 GMT"
     }
    ]
   },
@@ -258,10 +258,10 @@
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "items": [
     {
-     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "published": "Fri, 04 Dec 2026 07:16:32 GMT"
+     "title": "Upgrade to UK growth outlook but inflation risks remain",
+     "summary": "The OECD says higher energy costs and weather volatility could undermine growth next year.",
+     "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 10:18:39 GMT"
     },
     {
      "title": "The biggest revelations of Jensen Huang's week in Washington",
@@ -273,16 +273,16 @@
      "title": "Bitcoin hits two-year low over AI encryption fears",
      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-     "published": "Fri, 04 Dec 2026 08:48:49 GMT"
+     "published": "Fri, 04 Dec 2026 10:09:32 GMT"
     },
     {
-     "title": "Number of billionaires hits record high, banking giant says",
-     "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-     "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-     "published": "Fri, 04 Dec 2026 01:51:56 GMT"
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 07:16:32 GMT"
     },
     {
-     "title": "'Don't make it too personal': What's the secret to a good Secret Santa present?",
+     "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
      "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
      "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
      "published": "Fri, 04 Dec 2026 00:09:49 GMT"
@@ -294,16 +294,16 @@
      "published": "Fri, 04 Dec 2026 00:14:54 GMT"
     },
     {
+     "title": "Number of billionaires hits record high, banking giant says",
+     "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+     "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 01:51:56 GMT"
+    },
+    {
      "title": "Who are the winners and losers from the Scottish Budget?",
      "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
      "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
      "published": "Fri, 04 Dec 2026 06:26:00 GMT"
-    },
-    {
-     "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-     "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-     "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-     "published": "Thu, 03 Dec 2026 17:49:22 GMT"
     }
    ]
   },
@@ -311,8 +311,14 @@
    "url": "https://cointelegraph.com/rss",
    "items": [
     {
+     "title": "Hardware wallet implants may share a source, Mark Karpel\u00e8s says",
+     "published": "Fri, 04 Dec 2026 09:40:30 +0000",
+     "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-     "published": "Fri, 04 Dec 2026 08:07:01 +0000",
+     "published": "Fri, 04 Dec 2026 09:23:18 +0000",
      "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
@@ -330,7 +336,7 @@
     },
     {
      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
-     "published": "Fri, 04 Dec 2026 06:22:35 +0000",
+     "published": "Fri, 04 Dec 2026 09:58:57 +0000",
      "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
@@ -351,18 +357,18 @@
      "published": "Fri, 04 Dec 2026 02:53:44 +0000",
      "link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
-    },
-    {
-     "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-     "published": "Thu, 03 Dec 2026 22:11:15 +0000",
-     "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
     }
    ]
   },
   "marketwatch": {
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
+    {
+     "title": "Escaping mold, humidity and toxic metals: 6 celebrities talk about moving to save their health",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
+     "published": "Fri, 04 Dec 2026 09:58:00 GMT"
+    },
     {
      "title": "Nvidia\u2019s stock is \u2018attractive,\u2019 and SK Hynix isn\u2019t headed for the collapse markets are pricing in, says early AI investor",
      "summary": "",
@@ -404,12 +410,6 @@
      "summary": "",
      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
      "published": "Thu, 03 Dec 2026 23:15:00 GMT"
-    },
-    {
-     "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-     "published": "Thu, 03 Dec 2026 23:00:00 GMT"
     }
    ]
   }
