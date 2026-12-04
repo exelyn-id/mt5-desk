@@ -17,7 +17,9 @@
     "day_baseline_source": "run_start"
   },
   "positions": [],
-  "orders": [],
+  "orders": [
+    "TradeOrder(ticket=5574480264, time_setup=1796405521, time_setup_msc=1796405521774, time_done=0, time_done_msc=0, time_expiration=1796416320, type=3, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=1.0, volume_current=1.0, price_open=1.5393, sl=1.53983, tp=1.53695, price_current=1.53906, price_stoplimit=0.0, symbol='EURCADm', comment='hermes-zone', external_id='')"
+  ],
   "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
@@ -173,14 +175,24 @@
     "losses": 1,
     "net_today": -39.09,
     "open_positions": 0,
-    "pending_orders": 0,
+    "pending_orders": 1,
     "balance": 741.63,
     "equity": 741.63,
     "day_start_balance_est": 780.72,
-    "last_entry_age_min": 404.7,
-    "open_risks": [],
-    "heat_by_factor": {},
-    "heat_total_pct": 0.0
+    "last_entry_age_min": 435.9,
+    "open_risks": [
+      {
+        "symbol": "EURCADm",
+        "side": "SELL",
+        "risk": 37.31,
+        "factor": "netral",
+        "kind": "pending"
+      }
+    ],
+    "heat_by_factor": {
+      "netral": 37.31
+    },
+    "heat_total_pct": 5.03
   },
   "calendar_probe": {
     "blocked": false,
