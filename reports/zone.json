@@ -1,14 +1,14 @@
 {
- "stage": "blocked: 1.90 ATR above EMA20 (chasing)",
- "symbol": "EURNZDm",
- "side": "BUY",
- "bid": 2.00915,
- "ask": 2.00937,
+ "stage": "blocked: rsi 26.6 < 30 (chasing)",
+ "symbol": "GBPUSDm",
+ "side": "SELL",
+ "bid": 1.29369,
+ "ask": 1.2937699999999999,
  "equity": 780.72,
- "atr_m15": 0.00112,
- "atr_m5": 0.000706,
- "cost_atr": 0.196,
- "rsi_m15": 68.9,
- "h1": 0.85,
- "dist_ema20_atr": 1.9
+ "atr_m15": 0.000664,
+ "atr_m5": 0.0004,
+ "cost_atr": 0.121,
+ "rsi_m15": 26.6,
+ "h1": -0.7,
+ "dist_ema20_atr": -1.83
 }
