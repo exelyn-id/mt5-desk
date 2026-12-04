@@ -1,41 +1,65 @@
 {
- "stage": "blocked: lqs 55 < 70",
- "symbol": "GBPCHFm",
- "side": "BUY",
- "bid": 1.1068500000000001,
- "ask": 1.107,
+ "stage": "dry run: plan complete, no order sent",
+ "symbol": "EURCADm",
+ "side": "SELL",
+ "bid": 1.5389599999999999,
+ "ask": 1.53911,
  "equity": 741.63,
- "atr_m15": 0.000834,
- "atr_m5": 0.000289,
- "cost_atr": 0.18,
- "rsi_m15": 70.0,
- "h1": 0.85,
- "dist_ema20_atr": 1.08,
- "zones_found": 31,
+ "atr_m15": 0.00112,
+ "atr_m5": 0.000426,
+ "cost_atr": 0.134,
+ "rsi_m15": 54.1,
+ "h1": -0.85,
+ "dist_ema20_atr": -0.82,
+ "zones_found": 41,
  "zones_active_near": 2,
  "zone": {
   "kind": "fvg",
-  "top": 1.10641,
-  "bottom": 1.10632,
-  "fresh": false,
-  "touched": 1,
-  "note": "3-candle bullish imbalance"
+  "top": 1.53973,
+  "bottom": 1.5393,
+  "fresh": true,
+  "touched": 0,
+  "note": "3-candle bearish imbalance"
  },
- "stop": 1.106248,
- "stop_atr15": 0.19,
- "target": 1.10699,
- "rr": 3.57,
+ "stop": 1.539836,
+ "stop_atr15": 0.48,
+ "target": 1.53695,
+ "rr": 4.38,
  "m5_shift": {
-  "ok": false,
-  "level": 1.10699
+  "ok": true,
+  "level": 1.53972
  },
  "in_zone": false,
  "lqs": {
-  "total": 55.0,
-  "pass": false,
+  "total": 100.0,
+  "pass": true,
   "parts": {
    "zone_active": 30,
-   "h1_aligned": 25
+   "zone_fresh": true,
+   "h1_aligned": 25,
+   "m5_structure_shift": 20,
+   "rsi_mid": 15,
+   "cheap_spread": 10
   }
- }
+ },
+ "events": {
+  "currencies": [
+   "EUR",
+   "CAD"
+  ],
+  "blocked": false,
+  "reason": "ok"
+ },
+ "daily": {
+  "loss_streak": 1,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "heat_by_factor": {},
+  "heat_total_pct": 0.0,
+  "equity": 741.63
+ },
+ "volume": 0.98,
+ "risk_usd_planned": 37.02,
+ "entry_mode": "limit_at_zone",
+ "limit_price": 1.5393
 }
