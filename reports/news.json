@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T11:32:53+00:00",
+ "fetched_at": "2026-12-04T12:02:37+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -107,6 +107,12 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "What is the distribution of forecasts for the US NFP?",
+     "published": "Fri, 04 Dec 2026 11:31:09 GMT",
+     "link": "https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/",
+     "summary": "The ranges of estimates are important in terms of market reaction because when the actual data deviates from the expectations, it creates a surprise effect. Another important input in market's reaction is the distribution of forecasts. In fact, although we can have a range of estimates, most forecasts might be clustere"
+    },
+    {
      "title": "What are the main events for today?",
      "published": "Fri, 04 Dec 2026 07:16:40 GMT",
      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-100/",
@@ -147,12 +153,6 @@
      "published": "Thu, 03 Dec 2026 18:02:54 GMT",
      "link": "https://investinglive.com/news/rubio-told-nato-russia-isn-t-serious-about-ukraine-peace-talks-wsj-reports/",
      "summary": "The WSJ is reporting, U.S. Secretary of State Marco Rubio questioned Moscow\u2019s willingness to negotiate at a closed-door meeting of NATO foreign ministers in Brussels on Wednesday. Rubio said the U.S. would keep pursuing a negotiated settlement and continue to test what Russia was willing to agree to. He called Russia\u2019s"
-    },
-    {
-     "title": "US factory orders for the month of October rise by a greater 1.0% versus 0.4% estimate",
-     "published": "Thu, 03 Dec 2026 15:00:23 GMT",
-     "link": "https://investinglive.com/news/us-factory-orders-for-the-month-of-october-rise-by-a-greater-1-0-versus-0-4-estimate/",
-     "summary": "Factory orders for the month of October show: Factory orders: +1.0% MoM vs +0.4% expected. Prior +1.8% revised to 2.0%. Factory orders excluding transportation: +1.3% MoM. Prior +1.3% revised up to 1.4%. Durable goods orders: +0.2% MoM. Prior +2.0%. Durable goods orders excluding transportation: +0.5% MoM. Prior +0.5%."
     }
    ]
   },
@@ -160,44 +160,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "ULTA Beauty stock price target raised to $730 by DA Davidson on growth",
-     "published": "2026-12-04 11:15:06",
-     "link": "https://www.investing.com/news/analyst-ratings/ulta-beauty-stock-price-target-raised-to-730-by-da-davidson-on-growth-93CH-5066929"
+     "title": "TFI International stock rating cut by BofA on U.S. LTL network challenges",
+     "published": "2026-12-04 11:53:07",
+     "link": "https://www.investing.com/news/analyst-ratings/tfi-international-stock-rating-cut-by-bofa-on-us-ltl-network-challenges-93CH-5067028"
     },
     {
-     "title": "Morgan Stanley upgrades Ford stock rating, raises price target to $15",
-     "published": "2026-12-04 11:14:59",
-     "link": "https://www.investing.com/news/analyst-ratings/morgan-stanley-upgrades-ford-stock-rating-raises-price-target-to-15-93CH-5066928"
+     "title": "Kodiak Sciences stock price target raised to $130 by H.C. Wainwright ahead of trial data",
+     "published": "2026-12-04 11:52:54",
+     "link": "https://www.investing.com/news/analyst-ratings/kodiak-sciences-stock-price-target-raised-to-130-by-hc-wainwright-ahead-of-trial-data-93CH-5067027"
     },
     {
-     "title": "Visteon stock rating upgraded by Morgan Stanley on growth outlook",
-     "published": "2026-12-04 11:14:55",
-     "link": "https://www.investing.com/news/analyst-ratings/visteon-stock-rating-upgraded-by-morgan-stanley-on-growth-outlook-93CH-5066927"
+     "title": "MeiraGTx stock holds Buy rating at H.C. Wainwright after EU filing for gene therapy",
+     "published": "2026-12-04 11:52:52",
+     "link": "https://www.investing.com/news/analyst-ratings/meiragtx-stock-holds-buy-rating-at-hc-wainwright-after-eu-filing-for-gene-therapy-93CH-5067024"
     },
     {
-     "title": "Needham reiterates Ciena stock Buy rating ahead of F4Q earnings",
-     "published": "2026-12-04 11:14:53",
-     "link": "https://www.investing.com/news/analyst-ratings/needham-reiterates-ciena-stock-buy-rating-ahead-of-f4q-earnings-93CH-5066926"
+     "title": "Tyra Biosciences stock Buy rating reiterated by H.C. Wainwright on FGFRi data",
+     "published": "2026-12-04 11:52:52",
+     "link": "https://www.investing.com/news/analyst-ratings/tyra-biosciences-stock-buy-rating-reiterated-by-hc-wainwright-on-fgfri-data-93CH-5067025"
     },
     {
-     "title": "Freedom Broker upgrades Globus Medical stock rating to Buy on valuation",
-     "published": "2026-12-04 11:14:52",
-     "link": "https://www.investing.com/news/analyst-ratings/freedom-broker-upgrades-globus-medical-stock-rating-to-buy-on-valuation-93CH-5066925"
+     "title": "Helus Pharma stock rating reiterated by H.C. Wainwright after Phase 3 trial readout",
+     "published": "2026-12-04 11:52:52",
+     "link": "https://www.investing.com/news/analyst-ratings/helus-pharma-stock-rating-reiterated-by-hc-wainwright-after-phase-3-trial-readout-93CH-5067026"
     },
     {
-     "title": "Powerfleet amends credit agreement and repays prior facilities totaling $228.1 million",
-     "published": "2026-12-04 11:12:48",
-     "link": "https://www.investing.com/news/sec-filings/powerfleet-amends-credit-agreement-and-repays-prior-facilities-totaling-2281-million-93CH-5066921"
+     "title": "Arrowhead Pharma stock Buy rating reiterated by H.C. Wainwright on obesity data",
+     "published": "2026-12-04 11:52:48",
+     "link": "https://www.investing.com/news/analyst-ratings/arrowhead-pharma-stock-buy-rating-reiterated-by-hc-wainwright-on-obesity-data-93CH-5067023"
     },
     {
-     "title": "OECD lifts global growth forecasts as economy weathers energy shock",
-     "published": "2026-12-04 11:12:41",
-     "link": "https://www.investing.com/news/economic-indicators/oecd-lifts-global-growth-forecasts-as-economy-weathers-energy-shock-5066702"
+     "title": "H.C. Wainwright reiterates Buy on Citius Pharmaceuticals stock amid LYMPHIR sales surge",
+     "published": "2026-12-04 11:52:47",
+     "link": "https://www.investing.com/news/analyst-ratings/hc-wainwright-reiterates-buy-on-citius-pharmaceuticals-stock-amid-lymphir-sales-surge-93CH-5067022"
     },
     {
-     "title": "OECD raises global growth forecast, citing resilience despite energy shock",
-     "published": "2026-12-04 11:12:09",
-     "link": "https://www.investing.com/news/economy-news/oecd-raises-global-growth-forecast-citing-resilience-despite-energy-shock-5066920"
+     "title": "Alpha Tau Medical stock Buy rating reiterated by H.C. Wainwright on facility buy",
+     "published": "2026-12-04 11:52:45",
+     "link": "https://www.investing.com/news/analyst-ratings/alpha-tau-medical-stock-buy-rating-reiterated-by-hc-wainwright-on-facility-buy-93CH-5067021"
     }
    ]
   },
@@ -211,6 +211,12 @@
      "published": "Thu, 03 Dec 2026 21:28:10 GMT"
     },
     {
+     "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+     "title": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
+     "summary": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
+     "published": "Fri, 04 Dec 2026 11:52:59 GMT"
+    },
+    {
      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
      "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
      "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
@@ -220,19 +226,13 @@
      "link": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
      "title": "CNBC\u2019s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
      "summary": "CNBC\u2019s 2026 Formula 1 team valuations rank Ferrari first at $10 billion, with the sport\u2019s 11 teams averaging $5.4 billion.",
-     "published": "Fri, 04 Dec 2026 11:00:01 GMT"
+     "published": "Fri, 04 Dec 2026 11:57:37 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
-     "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
-     "summary": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
-     "published": "Fri, 04 Dec 2026 11:03:42 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-     "summary": "Trump said the pair discussed the economy and the labor market.",
-     "published": "Thu, 03 Dec 2026 22:50:01 GMT"
+     "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+     "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+     "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+     "published": "Fri, 04 Dec 2026 10:35:14 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
@@ -241,16 +241,16 @@
      "published": "Fri, 04 Dec 2026 00:38:44 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-     "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-     "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
-     "published": "Fri, 04 Dec 2026 06:57:20 GMT"
+     "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+     "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+     "summary": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
+     "published": "Fri, 04 Dec 2026 11:45:30 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
-     "title": "AI, quantum computing and encryption security explained",
-     "summary": "Cryptography, encryption, post-quantum cryptography \u2014 these are all terms you may have come across. Let's break down what's happened and what it all means.",
-     "published": "Fri, 04 Dec 2026 07:19:31 GMT"
+     "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+     "summary": "Trump said the pair discussed the economy and the labor market.",
+     "published": "Thu, 03 Dec 2026 22:50:01 GMT"
     }
    ]
   },
@@ -261,7 +261,7 @@
      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
      "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
      "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-     "published": "Fri, 04 Dec 2026 10:51:22 GMT"
+     "published": "Fri, 04 Dec 2026 11:50:09 GMT"
     },
     {
      "title": "The biggest revelations of Jensen Huang's week in Washington",
@@ -282,7 +282,7 @@
      "published": "Fri, 04 Dec 2026 07:16:32 GMT"
     },
     {
-     "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+     "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
      "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
      "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
      "published": "Fri, 04 Dec 2026 00:09:49 GMT"
@@ -364,7 +364,13 @@
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
     {
-     "title": "Cybersecurity stock rallied on encryption warnings \u2014 but these analysts warn the revenue boost won\u2019t follow",
+     "title": "Fortune 500 companies aren\u2019t driving the AI boom, JPMorgan warns. Who\u2019s actually buying is a red flag.",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d?mod=mw_rss_topstories",
+     "published": "Fri, 04 Dec 2026 11:32:00 GMT"
+    },
+    {
+     "title": "Cybersecurity stocks rallied on encryption warnings \u2014 but these analysts warn the revenue boost won\u2019t follow",
      "summary": "",
      "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
      "published": "Fri, 04 Dec 2026 11:26:00 GMT"
@@ -404,12 +410,6 @@
      "summary": "",
      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
      "published": "Fri, 04 Dec 2026 00:17:00 GMT"
-    },
-    {
-     "title": "Tesla\u2019s annual meeting covers everything under the sun \u2014 except what investors care about most",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-     "published": "Thu, 03 Dec 2026 23:23:00 GMT"
     }
    ]
   }
