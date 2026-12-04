@@ -177,15 +177,15 @@
     "balance": 741.63,
     "equity": 741.63,
     "day_start_balance_est": 780.72,
-    "last_entry_age_min": 165.5,
+    "last_entry_age_min": 198.8,
     "open_risks": [],
     "heat_by_factor": {},
     "heat_total_pct": 0.0
   },
   "calendar_probe": {
-    "blocked": true,
-    "reason": "high-impact USD Average Hourly Earnings m/m in 23 min",
-    "checked": null,
+    "blocked": false,
+    "reason": "ok",
+    "checked": 106,
     "error": null
   },
   "day_drawdown": 0.0501,
