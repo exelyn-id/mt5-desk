@@ -4,49 +4,29 @@
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 780.72,
-    "balance": 780.72,
+    "equity": 741.63,
+    "balance": 741.63,
     "currency": "USD",
     "leverage": 2000,
     "trade_allowed": true
   },
   "state": {
     "day": "2026-12-04",
-    "day_start_equity": 780.72,
+    "day_start_equity": 741.63,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
   "positions": [],
-  "orders": [
-    "TradeOrder(ticket=5569803092, time_setup=1796377499, time_setup_msc=1796377499103, time_done=0, time_done_msc=0, time_expiration=1796388240, type=3, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=3.64, volume_current=3.64, price_open=1567.62, sl=1578.36, tp=1542.34, price_current=1542.79, price_stoplimit=0.0, symbol='ETHUSDm', comment='hermes-zone', external_id='')"
-  ],
+  "orders": [],
   "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
     "history_probe": {
-      "wide": 72,
-      "today": 0
+      "wide": 74,
+      "today": 2
     },
     "server_offset_h": 0.0,
     "recent_deals": [
-      {
-        "t": "12-01 14:58",
-        "sym": "USTECm",
-        "entry": 0,
-        "dir": "buy",
-        "vol": 0.62,
-        "profit": 0.0,
-        "cmt": "hermes-break"
-      },
-      {
-        "t": "12-01 15:00",
-        "sym": "USTECm",
-        "entry": 1,
-        "dir": "sell",
-        "vol": 0.62,
-        "profit": -55.57,
-        "cmt": "[sl 27323.98]"
-      },
       {
         "t": "12-01 15:14",
         "sym": "EURAUDm",
@@ -163,34 +143,44 @@
         "vol": 7.11,
         "profit": -41.1,
         "cmt": "[sl 1553.27]"
-      }
-    ],
-    "entries_today": 0,
-    "closed_today": 0,
-    "results_today": [],
-    "loss_streak": 0,
-    "wins": 0,
-    "losses": 0,
-    "net_today": 0,
-    "open_positions": 0,
-    "pending_orders": 1,
-    "balance": 780.72,
-    "equity": 780.72,
-    "day_start_balance_est": 780.72,
-    "last_entry_age_min": null,
-    "open_risks": [
+      },
       {
-        "symbol": "ETHUSDm",
-        "side": "SELL",
-        "risk": 39.09,
-        "factor": "netral",
-        "kind": "pending"
+        "t": "12-04 10:21",
+        "sym": "ETHUSDm",
+        "entry": 0,
+        "dir": "sell",
+        "vol": 3.64,
+        "profit": 0.0,
+        "cmt": "hermes-zone"
+      },
+      {
+        "t": "12-04 10:26",
+        "sym": "ETHUSDm",
+        "entry": 1,
+        "dir": "buy",
+        "vol": 3.64,
+        "profit": -39.09,
+        "cmt": "[sl 1578.36]"
       }
     ],
-    "heat_by_factor": {
-      "netral": 39.09
-    },
-    "heat_total_pct": 5.01
+    "entries_today": 1,
+    "closed_today": 1,
+    "results_today": [
+      -39.09
+    ],
+    "loss_streak": 1,
+    "wins": 0,
+    "losses": 1,
+    "net_today": -39.09,
+    "open_positions": 0,
+    "pending_orders": 0,
+    "balance": 741.63,
+    "equity": 741.63,
+    "day_start_balance_est": 780.72,
+    "last_entry_age_min": 15.1,
+    "open_risks": [],
+    "heat_by_factor": {},
+    "heat_total_pct": 0.0
   },
   "calendar_probe": {
     "blocked": false,
@@ -198,10 +188,10 @@
     "checked": 106,
     "error": null
   },
-  "day_drawdown": 0.0,
+  "day_drawdown": 0.0501,
   "day_baseline": {
     "used": 780.72,
-    "from_state": 780.72,
+    "from_state": 741.63,
     "source": "balance minus realised today"
   },
   "exits_only": true
