@@ -1,14 +1,14 @@
 {
- "stage": "blocked: rsi 26.6 < 30 (chasing)",
- "symbol": "GBPUSDm",
+ "stage": "blocked: H1 bias -0.55 not aligned (need |h1| >= 0.70)",
+ "symbol": "EURUSDm",
  "side": "SELL",
- "bid": 1.29369,
- "ask": 1.2937699999999999,
+ "bid": 1.0805,
+ "ask": 1.08056,
  "equity": 780.72,
- "atr_m15": 0.000664,
- "atr_m5": 0.0004,
- "cost_atr": 0.121,
- "rsi_m15": 26.6,
- "h1": -0.7,
- "dist_ema20_atr": -1.83
+ "atr_m15": 0.00053,
+ "atr_m5": 0.000373,
+ "cost_atr": 0.113,
+ "rsi_m15": 40.6,
+ "h1": -0.55,
+ "dist_ema20_atr": -0.51
 }
