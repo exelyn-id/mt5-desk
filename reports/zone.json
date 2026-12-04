@@ -1,28 +1,14 @@
 {
- "stage": "blocked: R:R 1.89 to structural target < 2.20",
- "symbol": "CADCHFm",
+ "stage": "blocked: 1.24 ATR above EMA20 (chasing)",
+ "symbol": "UK100m",
  "side": "BUY",
- "bid": 0.59863,
- "ask": 0.59871,
+ "bid": 11037.5,
+ "ask": 11038.48,
  "equity": 741.63,
- "atr_m15": 0.000731,
- "atr_m5": 0.000461,
- "cost_atr": 0.109,
- "rsi_m15": 61.2,
- "h1": 0.85,
- "dist_ema20_atr": 0.12,
- "zones_found": 45,
- "zones_active_near": 6,
- "zone": {
-  "kind": "ob",
-  "top": 0.59862,
-  "bottom": 0.59818,
-  "fresh": false,
-  "touched": 3,
-  "note": "last down candle before BOS up"
- },
- "stop": 0.598065,
- "stop_atr15": 0.76,
- "target": 0.59967,
- "rr": 1.89
+ "atr_m15": 14.996429,
+ "atr_m5": 12.032857,
+ "cost_atr": 0.065,
+ "rsi_m15": 66.7,
+ "h1": 0.7,
+ "dist_ema20_atr": 1.24
 }
