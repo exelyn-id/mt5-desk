@@ -1,26 +1,14 @@
 {
- "stage": "blocked: structural stop 2.60 ATR too wide",
- "symbol": "EBAYm",
- "side": "SELL",
- "bid": 106.01,
- "ask": 106.11,
+ "stage": "blocked: 1.90 ATR above EMA20 (chasing)",
+ "symbol": "EURNZDm",
+ "side": "BUY",
+ "bid": 2.00915,
+ "ask": 2.00937,
  "equity": 780.72,
- "atr_m15": 0.805714,
- "atr_m5": 0.23,
- "cost_atr": 0.124,
- "rsi_m15": 32.0,
- "h1": -0.85,
- "dist_ema20_atr": -0.58,
- "zones_found": 52,
- "zones_active_near": 1,
- "zone": {
-  "kind": "fvg",
-  "top": 108.34,
-  "bottom": 106.3,
-  "fresh": false,
-  "touched": 2,
-  "note": "3-candle bearish imbalance"
- },
- "stop": 108.3975,
- "stop_atr15": 2.6
+ "atr_m15": 0.00112,
+ "atr_m5": 0.000706,
+ "cost_atr": 0.196,
+ "rsi_m15": 68.9,
+ "h1": 0.85,
+ "dist_ema20_atr": 1.9
 }
