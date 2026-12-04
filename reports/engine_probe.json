@@ -17,7 +17,9 @@
     "day_baseline_source": "run_start"
   },
   "positions": [],
-  "orders": [],
+  "orders": [
+    "TradeOrder(ticket=5569803092, time_setup=1796377499, time_setup_msc=1796377499103, time_done=0, time_done_msc=0, time_expiration=1796388240, type=3, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=3.64, volume_current=3.64, price_open=1567.62, sl=1578.36, tp=1542.34, price_current=1542.79, price_stoplimit=0.0, symbol='ETHUSDm', comment='hermes-zone', external_id='')"
+  ],
   "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
@@ -171,14 +173,24 @@
     "losses": 0,
     "net_today": 0,
     "open_positions": 0,
-    "pending_orders": 0,
+    "pending_orders": 1,
     "balance": 780.72,
     "equity": 780.72,
     "day_start_balance_est": 780.72,
     "last_entry_age_min": null,
-    "open_risks": [],
-    "heat_by_factor": {},
-    "heat_total_pct": 0.0
+    "open_risks": [
+      {
+        "symbol": "ETHUSDm",
+        "side": "SELL",
+        "risk": 39.09,
+        "factor": "netral",
+        "kind": "pending"
+      }
+    ],
+    "heat_by_factor": {
+      "netral": 39.09
+    },
+    "heat_total_pct": 5.01
   },
   "calendar_probe": {
     "blocked": false,
