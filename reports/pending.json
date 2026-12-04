@@ -1,37 +1,8 @@
 {
- "stage": "pending rejected",
- "symbol": "EURUSDm",
- "side": "SELL",
- "trigger": 1.0946,
- "sl": 1.0955,
- "tp": 1.0925,
- "bid": 1.0946,
- "ask": 1.09468,
- "equity": 961.26,
- "order_type": "sell_limit",
- "atr_m15": 0.000617,
- "stop_in_atr": 1.46,
- "volume": 0.53,
- "risk_usd_planned": 47.7,
- "attempts": [
-  {
-   "filling": 2,
-   "retcode": 10006,
-   "comment": "bad stops"
-  },
-  {
-   "filling": 1,
-   "retcode": 10006,
-   "comment": "bad stops"
-  },
-  {
-   "filling": 0,
-   "retcode": 10015,
-   "comment": "Invalid price"
-  }
- ],
- "last_error": [
-  1,
-  "Success"
- ]
+ "stage": "bad input",
+ "symbol": "USTECm",
+ "side": "BUY",
+ "trigger": 0.0,
+ "sl": 0.0,
+ "tp": 0.0
 }
