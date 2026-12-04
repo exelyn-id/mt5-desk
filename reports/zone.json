@@ -1,14 +1,14 @@
 {
- "stage": "blocked: 1.63 ATR above EMA20 (chasing)",
- "symbol": "GBPNZDm",
+ "stage": "blocked: 1.41 ATR above EMA20 (chasing)",
+ "symbol": "FR40m",
  "side": "BUY",
- "bid": 2.41089,
- "ask": 2.41113,
+ "bid": 8389.5,
+ "ask": 8390.48,
  "equity": 741.63,
- "atr_m15": 0.001491,
- "atr_m5": 0.000798,
- "cost_atr": 0.161,
- "rsi_m15": 66.7,
+ "atr_m15": 6.89,
+ "atr_m5": 3.836429,
+ "cost_atr": 0.142,
+ "rsi_m15": 67.1,
  "h1": 0.85,
- "dist_ema20_atr": 1.63
+ "dist_ema20_atr": 1.41
 }
