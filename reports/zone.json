@@ -1,14 +1,28 @@
 {
- "stage": "blocked: -1.30 ATR below EMA20 (chasing)",
- "symbol": "EURUSDm",
+ "stage": "blocked: R:R 1.79 to structural target < 2.20",
+ "symbol": "GBPUSDm",
  "side": "SELL",
- "bid": 1.07939,
- "ask": 1.07945,
+ "bid": 1.29277,
+ "ask": 1.29285,
  "equity": 741.63,
- "atr_m15": 0.000807,
- "atr_m5": 0.000454,
- "cost_atr": 0.074,
- "rsi_m15": 43.9,
- "h1": -0.85,
- "dist_ema20_atr": -1.3
+ "atr_m15": 0.000953,
+ "atr_m5": 0.000499,
+ "cost_atr": 0.084,
+ "rsi_m15": 44.4,
+ "h1": -0.7,
+ "dist_ema20_atr": -0.78,
+ "zones_found": 53,
+ "zones_active_near": 2,
+ "zone": {
+  "kind": "fvg",
+  "top": 1.29451,
+  "bottom": 1.29361,
+  "fresh": true,
+  "touched": 0,
+  "note": "3-candle bearish imbalance"
+ },
+ "stop": 1.294635,
+ "stop_atr15": 1.08,
+ "target": 1.29178,
+ "rr": 1.79
 }
