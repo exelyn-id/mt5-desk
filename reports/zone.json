@@ -1,63 +1,14 @@
 {
- "stage": "dry run: plan complete, no order sent",
- "symbol": "EURNZDm",
+ "stage": "blocked: 1.63 ATR above EMA20 (chasing)",
+ "symbol": "GBPNZDm",
  "side": "BUY",
- "bid": 2.01184,
- "ask": 2.01206,
+ "bid": 2.41089,
+ "ask": 2.41113,
  "equity": 741.63,
- "atr_m15": 0.001242,
- "atr_m5": 0.000562,
- "cost_atr": 0.177,
- "rsi_m15": 62.1,
+ "atr_m15": 0.001491,
+ "atr_m5": 0.000798,
+ "cost_atr": 0.161,
+ "rsi_m15": 66.7,
  "h1": 0.85,
- "dist_ema20_atr": 0.69,
- "zones_found": 59,
- "zones_active_near": 5,
- "zone": {
-  "kind": "fvg",
-  "top": 2.0117,
-  "bottom": 2.01141,
-  "fresh": true,
-  "touched": 0,
-  "note": "3-candle bullish imbalance"
- },
- "stop": 2.011269,
- "stop_atr15": 0.35,
- "target": 2.01462,
- "rr": 6.78,
- "m5_shift": {
-  "ok": false,
-  "level": 2.01237
- },
- "in_zone": false,
- "lqs": {
-  "total": 70.0,
-  "pass": true,
-  "parts": {
-   "zone_active": 30,
-   "zone_fresh": true,
-   "h1_aligned": 25,
-   "rsi_mid": 15
-  }
- },
- "events": {
-  "currencies": [
-   "EUR",
-   "NZD"
-  ],
-  "blocked": false,
-  "reason": "ok"
- },
- "daily": {
-  "loss_streak": 1,
-  "open_positions": 0,
-  "pending_orders": 0,
-  "heat_by_factor": {},
-  "heat_total_pct": 0.0,
-  "equity": 741.63
- },
- "volume": 1.6,
- "risk_usd_planned": 37.0,
- "entry_mode": "limit_at_zone",
- "limit_price": 2.0117
+ "dist_ema20_atr": 1.63
 }
