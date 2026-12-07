@@ -18,7 +18,7 @@
   },
   "positions": [],
   "orders": [
-    "TradeOrder(ticket=5590650919, time_setup=1796662532, time_setup_msc=1796662532771, time_done=0, time_done_msc=0, time_expiration=1796673300, type=3, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.15, volume_current=0.15, price_open=343.93, sl=346.09, tp=336.38, price_current=342.24, price_stoplimit=0.0, symbol='TSMm', comment='hermes-zone', external_id='')"
+    "TradeOrder(ticket=5590650919, time_setup=1796662532, time_setup_msc=1796662532771, time_done=0, time_done_msc=0, time_expiration=1796673300, type=3, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=0.15, volume_current=0.15, price_open=343.93, sl=346.09, tp=336.38, price_current=340.53, price_stoplimit=0.0, symbol='TSMm', comment='hermes-zone', external_id='')"
   ],
   "exit_actions": [],
   "daily": {
@@ -179,7 +179,7 @@
     "balance": 668.05,
     "equity": 668.05,
     "day_start_balance_est": 704.35,
-    "last_entry_age_min": 73.9,
+    "last_entry_age_min": 109.2,
     "open_risks": [
       {
         "symbol": "TSMm",
