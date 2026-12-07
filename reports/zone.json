@@ -1,28 +1,14 @@
 {
- "stage": "blocked: R:R 0.45 to structural target < 2.20",
- "symbol": "USDZARm",
+ "stage": "blocked: H1 bias -0.55 not aligned (need |h1| >= 0.70)",
+ "symbol": "CHFJPYm",
  "side": "SELL",
- "bid": 17.34657,
- "ask": 17.35047,
+ "bid": 188.436,
+ "ask": 188.457,
  "equity": 704.35,
- "atr_m15": 0.025179,
- "atr_m5": 0.015467,
- "cost_atr": 0.155,
- "rsi_m15": 44.6,
- "h1": -0.85,
- "dist_ema20_atr": -0.78,
- "zones_found": 25,
- "zones_active_near": 2,
- "zone": {
-  "kind": "ob",
-  "top": 17.37719,
-  "bottom": 17.35471,
-  "fresh": false,
-  "touched": 11,
-  "note": "last up candle before BOS down"
- },
- "stop": 17.381057,
- "stop_atr15": 1.05,
- "target": 17.34282,
- "rr": 0.45
+ "atr_m15": 0.122857,
+ "atr_m5": 0.053857,
+ "cost_atr": 0.171,
+ "rsi_m15": 40.5,
+ "h1": -0.55,
+ "dist_ema20_atr": 0.26
 }
