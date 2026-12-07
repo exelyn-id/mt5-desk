@@ -1,1 +1,37 @@
-{}
+{
+  "5590650919": {
+    "symbol": "TSMm",
+    "side": "SELL",
+    "entry": 343.93,
+    "r_distance": 2.1639285714285847,
+    "opened_at": 1796662532.8814027,
+    "sl0": 346.0939285714286,
+    "tp0": 336.38,
+    "max_r": 0.0,
+    "source": "zone_v3",
+    "method": {
+      "rule_version": "v3",
+      "lqs": 80.0,
+      "lqs_parts": {
+        "zone_active": 30,
+        "h1_aligned": 25,
+        "rsi_mid": 15,
+        "cheap_spread": 10
+      },
+      "zone": {
+        "kind": "ob",
+        "top": 345.86,
+        "bottom": 343.93,
+        "fresh": false,
+        "touched": 3,
+        "note": "last up candle before BOS down"
+      },
+      "m5_shift": {
+        "ok": false,
+        "level": 340.96
+      },
+      "rr": 3.49,
+      "factor": "netral"
+    }
+  }
+}

@@ -1,18 +1,18 @@
 {
- "stage": "dry run: plan complete, no order sent",
+ "stage": "limit placed",
  "symbol": "TSMm",
  "side": "SELL",
- "bid": 341.35,
- "ask": 341.63,
+ "bid": 342.37,
+ "ask": 342.65,
  "equity": 668.05,
- "atr_m15": 2.497143,
- "atr_m5": 0.910714,
- "cost_atr": 0.112,
- "rsi_m15": 40.1,
+ "atr_m15": 2.566429,
+ "atr_m5": 0.935714,
+ "cost_atr": 0.109,
+ "rsi_m15": 43.5,
  "h1": -0.7,
- "dist_ema20_atr": -0.64,
+ "dist_ema20_atr": -0.26,
  "zones_found": 57,
- "zones_active_near": 2,
+ "zones_active_near": 3,
  "zone": {
   "kind": "ob",
   "top": 345.86,
@@ -21,10 +21,10 @@
   "touched": 3,
   "note": "last up candle before BOS down"
  },
- "stop": 346.087679,
- "stop_atr15": 0.86,
+ "stop": 346.093929,
+ "stop_atr15": 0.84,
  "target": 336.38,
- "rr": 3.5,
+ "rr": 3.49,
  "m5_shift": {
   "ok": false,
   "level": 340.96
@@ -56,7 +56,21 @@
   "equity": 668.05
  },
  "volume": 0.15,
- "risk_usd_planned": 32.37,
+ "risk_usd_planned": 32.46,
  "entry_mode": "limit_at_zone",
- "limit_price": 343.93
+ "limit_price": 343.93,
+ "attempts": [
+  {
+   "filling": 2,
+   "retcode": 10009,
+   "comment": "ok"
+  }
+ ],
+ "result": {
+  "retcode": 10009,
+  "order": 5590650919,
+  "deal": 0,
+  "price": 0.0
+ },
+ "meta_recorded": true
 }
