@@ -1,206 +1,21 @@
 {
- "stage": "blocked: USDJPY short blocked at 86.616: below 152.00",
- "symbol": "NZDJPYm",
+ "stage": "too expensive: spread is 0.75 ATR",
+ "symbol": "USDZARm",
  "side": "SELL",
- "bid": 86.61,
- "ask": 86.624,
- "atr_m15": 0.090714,
- "cost_atr": 0.154,
- "equity": 780.72,
+ "bid": 17.37681,
+ "ask": 17.39625,
+ "atr_m15": 0.025969,
+ "cost_atr": 0.749,
+ "equity": 704.35,
  "dc": {
-  "high": 86.754,
-  "low": 86.418
+  "high": 17.40832,
+  "low": 17.32815
  },
- "rsi": 43.2,
- "h1_score": -0.55,
+ "rsi": 46.4,
+ "h1_score": -0.85,
  "chase_ok": {
   "ok": true,
   "reason": "ok"
  },
- "tick_age_min": -0.0,
- "trigger": 86.407,
- "sl": 86.543,
- "tp": 86.108,
- "stop_distance": 0.136,
- "target_distance": 0.299,
- "bqs": {
-  "total": 60.0,
-  "pass": true,
-  "touches": 0,
-  "parts": {
-   "touches": 0,
-   "fresh_level": 25,
-   "expansion_bar": 20,
-   "day_extreme": 15
-  }
- },
- "events": {
-  "currencies": [
-   "JPY",
-   "NZD"
-  ],
-  "blocked": false,
-  "reason": "ok"
- },
- "daily": {
-  "history_window": "epoch filter over 12 days",
-  "history_probe": {
-   "wide": 72,
-   "today": 0
-  },
-  "server_offset_h": -0.0,
-  "recent_deals": [
-   {
-    "t": "12-01 14:58",
-    "sym": "USTECm",
-    "entry": 0,
-    "dir": "buy",
-    "vol": 0.62,
-    "profit": 0.0,
-    "cmt": "hermes-break"
-   },
-   {
-    "t": "12-01 15:00",
-    "sym": "USTECm",
-    "entry": 1,
-    "dir": "sell",
-    "vol": 0.62,
-    "profit": -55.57,
-    "cmt": "[sl 27323.98]"
-   },
-   {
-    "t": "12-01 15:14",
-    "sym": "EURAUDm",
-    "entry": 1,
-    "dir": "buy",
-    "vol": 0.46,
-    "profit": 2.44,
-    "cmt": "[sl 1.63835]"
-   },
-   {
-    "t": "12-01 16:03",
-    "sym": "TSLAm",
-    "entry": 0,
-    "dir": "buy",
-    "vol": 0.14,
-    "profit": 0.0,
-    "cmt": "hermes-break"
-   },
-   {
-    "t": "12-01 16:31",
-    "sym": "USOILm",
-    "entry": 0,
-    "dir": "buy",
-    "vol": 0.07,
-    "profit": 0.0,
-    "cmt": "hermes-break"
-   },
-   {
-    "t": "12-01 17:01",
-    "sym": "USOILm",
-    "entry": 1,
-    "dir": "sell",
-    "vol": 0.07,
-    "profit": -45.15,
-    "cmt": "[sl 85.594]"
-   },
-   {
-    "t": "12-01 19:00",
-    "sym": "USTECm",
-    "entry": 0,
-    "dir": "buy",
-    "vol": 0.26,
-    "profit": 0.0,
-    "cmt": "hermes-break"
-   },
-   {
-    "t": "12-02 02:55",
-    "sym": "USTECm",
-    "entry": 1,
-    "dir": "sell",
-    "vol": 0.26,
-    "profit": -43.6,
-    "cmt": "[sl 27333.51]"
-   },
-   {
-    "t": "12-02 11:00",
-    "sym": "TSLAm",
-    "entry": 1,
-    "dir": "sell",
-    "vol": 0.14,
-    "profit": -50.26,
-    "cmt": "[sl 419.07]"
-   },
-   {
-    "t": "12-03 07:31",
-    "sym": "GBPUSDm",
-    "entry": 0,
-    "dir": "sell",
-    "vol": 0.6,
-    "profit": 0.0,
-    "cmt": "hermes-zone"
-   },
-   {
-    "t": "12-03 08:15",
-    "sym": "XAGUSDm",
-    "entry": 0,
-    "dir": "buy",
-    "vol": 0.18,
-    "profit": 0.0,
-    "cmt": "hermes-zone"
-   },
-   {
-    "t": "12-03 08:15",
-    "sym": "XAGUSDm",
-    "entry": 1,
-    "dir": "sell",
-    "vol": 0.18,
-    "profit": -41.4,
-    "cmt": "[sl 45.656]"
-   },
-   {
-    "t": "12-03 09:02",
-    "sym": "GBPUSDm",
-    "entry": 1,
-    "dir": "buy",
-    "vol": 0.6,
-    "profit": 97.8,
-    "cmt": "[tp 1.29608]"
-   },
-   {
-    "t": "12-03 13:59",
-    "sym": "ETHUSDm",
-    "entry": 0,
-    "dir": "sell",
-    "vol": 7.11,
-    "profit": 0.0,
-    "cmt": "hermes-zone"
-   },
-   {
-    "t": "12-03 14:01",
-    "sym": "ETHUSDm",
-    "entry": 1,
-    "dir": "buy",
-    "vol": 7.11,
-    "profit": -41.1,
-    "cmt": "[sl 1553.27]"
-   }
-  ],
-  "entries_today": 0,
-  "closed_today": 0,
-  "results_today": [],
-  "loss_streak": 0,
-  "wins": 0,
-  "losses": 0,
-  "net_today": 0,
-  "open_positions": 0,
-  "pending_orders": 0,
-  "balance": 780.72,
-  "equity": 780.72,
-  "day_start_balance_est": 780.72,
-  "last_entry_age_min": null,
-  "open_risks": [],
-  "heat_by_factor": {},
-  "heat_total_pct": 0.0
- }
+ "tick_age_min": 0.0
 }
