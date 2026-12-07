@@ -1,28 +1,14 @@
 {
- "stage": "blocked: R:R 1.06 to structural target < 2.20",
+ "stage": "blocked: H1 bias 0.55 not aligned (need |h1| >= 0.70)",
  "symbol": "XAGUSDm",
  "side": "BUY",
- "bid": 46.196,
- "ask": 46.213,
+ "bid": 46.006,
+ "ask": 46.023,
  "equity": 704.35,
- "atr_m15": 0.215714,
- "atr_m5": 0.1055,
- "cost_atr": 0.079,
- "rsi_m15": 65.1,
+ "atr_m15": 0.188214,
+ "atr_m5": 0.1015,
+ "cost_atr": 0.09,
+ "rsi_m15": 47.2,
  "h1": 0.55,
- "dist_ema20_atr": 0.97,
- "zones_found": 36,
- "zones_active_near": 2,
- "zone": {
-  "kind": "fvg",
-  "top": 46.069,
-  "bottom": 45.927,
-  "fresh": false,
-  "touched": 1,
-  "note": "3-candle bullish imbalance"
- },
- "stop": 45.900625,
- "stop_atr15": 0.78,
- "target": 46.247,
- "rr": 1.06
+ "dist_ema20_atr": -0.05
 }
