@@ -1,28 +1,42 @@
 {
- "stage": "blocked: R:R 0.96 to structural target < 2.20",
- "symbol": "EURCHFm",
- "side": "BUY",
- "bid": 0.92478,
- "ask": 0.92494,
+ "stage": "blocked: lqs 55 < 70",
+ "symbol": "USDCADm",
+ "side": "SELL",
+ "bid": 1.42148,
+ "ask": 1.42164,
  "equity": 704.35,
- "atr_m15": 0.000558,
- "atr_m5": 0.000286,
- "cost_atr": 0.287,
- "rsi_m15": 58.9,
- "h1": 0.7,
- "dist_ema20_atr": 0.43,
- "zones_found": 62,
- "zones_active_near": 2,
+ "atr_m15": 0.000658,
+ "atr_m5": 0.000349,
+ "cost_atr": 0.243,
+ "rsi_m15": 62.1,
+ "h1": -0.85,
+ "dist_ema20_atr": 0.03,
+ "zones_found": 32,
+ "zones_active_near": 3,
  "zone": {
   "kind": "ob",
-  "top": 0.92453,
-  "bottom": 0.92405,
-  "fresh": false,
-  "touched": 2,
-  "note": "last down candle before BOS up"
+  "top": 1.42281,
+  "bottom": 1.42239,
+  "fresh": true,
+  "touched": 0,
+  "note": "last up candle before BOS down"
  },
- "stop": 0.923978,
- "stop_atr15": 0.99,
- "target": 0.92506,
- "rr": 0.96
+ "stop": 1.422897,
+ "stop_atr15": 0.77,
+ "target": 1.42108,
+ "rr": 2.58,
+ "m5_shift": {
+  "ok": false,
+  "level": 1.42095
+ },
+ "in_zone": false,
+ "lqs": {
+  "total": 55.0,
+  "pass": false,
+  "parts": {
+   "zone_active": 30,
+   "zone_fresh": true,
+   "h1_aligned": 25
+  }
+ }
 }
