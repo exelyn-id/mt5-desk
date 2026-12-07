@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T08:01:37+00:00",
+ "fetched_at": "2026-12-07T08:31:38+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -251,16 +251,22 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
-     "title": "Germany October industrial orders -3.1% vs +1.0% m/m expected",
-     "published": "Mon, 07 Dec 2026 07:00:10 GMT",
-     "link": "https://investinglive.com/news/germany-october-industrial-orders-3-1-vs-1-0-m-m-expected/",
-     "summary": "Germany October industrial orders -3.1% vs +1.0% m/m expected Prior +4.4% More details to follow.. This article was written by Justin Low at investinglive.com."
+     "title": "What are the main events for today?",
+     "published": "Mon, 07 Dec 2026 07:34:12 GMT",
+     "link": "https://investinglive.com/news/what-are-the-main-events-for-today-101/",
+     "summary": "EUROPEAN SESSION In the European session, we get the final Eurozone Q3 GDP and the Sentix index. The data won't change anything for the ECB, so the market reaction will likely be muted. As a reminder, the ECB is widely expected to hike by 25 bps at its upcoming meeting on December 17, with markets pricing another rate "
     },
     {
-     "title": "UK November Lloyds house price index +0.2% vs -0.6% m/m prior",
+     "title": "German factory orders come crashing back down to earth in October",
+     "published": "Mon, 07 Dec 2026 07:00:10 GMT",
+     "link": "https://investinglive.com/news/german-factory-orders-come-crashing-back-down-to-earth-in-october/",
+     "summary": "Germany October industrial orders -3.1% vs +1.0% m/m expected Prior +4.4%; revised to +4.9% That is a bit of a rough one following the more solid bounce in September, which owed to a notable recovery in the automotive industry. At the time, new orders in the auto sector rebounded by 10.5% on the month following lower l"
+    },
+    {
+     "title": "UK house prices snap four-month losing streak in November but outlook remains subdued",
      "published": "Mon, 07 Dec 2026 06:59:51 GMT",
-     "link": "https://investinglive.com/news/uk-november-lloyds-house-price-index-0-2-vs-0-6-m-m-prior/",
-     "summary": "UK November Lloyds house price index +0.2% m/m Prior -0.6% UK November Lloyds house price index -0.7% y/y Prior -1.2% More details to follow.. This article was written by Justin Low at investinglive.com."
+     "link": "https://investinglive.com/news/uk-house-prices-snap-four-month-losing-streak-in-november-but-outlook-remains-subdued/",
+     "summary": "UK November Lloyds house price index +0.2% m/m Prior -0.6% UK November Lloyds house price index -0.7% y/y Prior -1.2%; revised to -1.1% This marks the first monthly increase in UK house prices since June and follows from the unexpected 0.6% decline in October the month before. Overall, the UK housing market remains sub"
     },
     {
      "title": "investingLive Asia-Pacific market news: Asia pares AI-led losses",
@@ -291,12 +297,6 @@
      "published": "Fri, 04 Dec 2026 13:32:16 GMT",
      "link": "https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/",
      "summary": "The Canada jobs data for the month of November Unemployment rate 6.4% vs 6.6% expected. Prior 6.7%. Employment change +24.0K vs +20.0K expected. Prior \u22124.7K. November components compared with October Full-time employment +47.2K vs \u221218.1K last month. Part-time employment \u221223.0K vs +13.4K last month. Private-sector emplo"
-    },
-    {
-     "title": "US November non-farm payrolls -6K vs +90K expected",
-     "published": "Fri, 04 Dec 2026 13:30:13 GMT",
-     "link": "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/",
-     "summary": "Prior was +165K (revised to +144K) September revised to +3K from +60K Two-month net revision -78K vs +84K prior Unemployment rate 4.0% vs 4.1% expected Prior unemployment rate 4.1% Unrounded unemployment 4.028% vs 4.141% prior Participation rate 61.8% vs 61.9% prior U6 underemployment rate 7.5% vs 7.9% prior Average ho"
     }
    ]
   },
@@ -304,44 +304,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Shell sets Q3 dividend at $0.3906 per share",
-     "published": "2026-12-07 07:46:21",
-     "link": "https://www.investing.com/news/stock-market-news/shell-sets-q3-dividend-at-03906-per-share-93CH-5070061"
+     "title": "Sunoco stock initiated at Buy by UBS on acquisition growth, $89 target",
+     "published": "2026-12-07 08:08:59",
+     "link": "https://www.investing.com/news/analyst-ratings/sunoco-stock-initiated-at-buy-by-ubs-on-acquisition-growth-89-target-93CH-5070098"
     },
     {
-     "title": "U.K. house prices rise 0.2% in November, first monthly gain since June: Lloyds",
-     "published": "2026-12-07 07:43:52",
-     "link": "https://www.investing.com/news/stock-market-news/uk-house-prices-rise-02-in-november-first-monthly-gain-since-june-lloyds-93CH-5070059"
+     "title": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
+     "published": "2026-12-07 08:07:04",
+     "link": "https://www.investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
     },
     {
-     "title": "Barclays initiates Extreme Networks stock at Equalweight, sets $31 target",
-     "published": "2026-12-07 07:43:13",
-     "link": "https://www.investing.com/news/analyst-ratings/barclays-initiates-extreme-networks-stock-at-equalweight-sets-31-target-93CH-5070058"
-    },
-    {
-     "title": "Round-the-clock trading looms, bringing headaches and opportunities",
-     "published": "2026-12-07 07:42:47",
-     "link": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738"
-    },
-    {
-     "title": "US stocks begin 23-hour trading in new era for Wall Street",
-     "published": "2026-12-07 07:42:28",
+     "title": "Wall Street\u2019s 23-hour trading era ramps up pressure on rivals",
+     "published": "2026-12-07 08:06:45",
      "link": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803"
     },
     {
-     "title": "Bytes Technology names Andrew Kelly as new CFO",
-     "published": "2026-12-07 07:37:19",
-     "link": "https://www.investing.com/news/stock-market-news/bytes-technology-names-andrew-kelly-as-new-cfo-93CH-5070051"
+     "title": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
+     "published": "2026-12-07 08:05:00",
+     "link": "https://www.investing.com/news/stock-market-news/european-shares-slip-as-nvidia-jitters-central-bank-ratehike-week-weigh-5070055"
     },
     {
-     "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
-     "published": "2026-12-07 07:36:18",
-     "link": "https://www.investing.com/news/stock-market-news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-5069843"
+     "title": "Bernstein SocGen downgrades Micron stock rating on weaker DRAM outlook",
+     "published": "2026-12-07 08:01:06",
+     "link": "https://www.investing.com/news/analyst-ratings/bernstein-socgen-downgrades-micron-stock-rating-on-weaker-dram-outlook-93CH-5070079"
     },
     {
-     "title": "CVS Group names Paul Kenward as new CEO",
-     "published": "2026-12-07 07:35:11",
-     "link": "https://www.investing.com/news/stock-market-news/cvs-group-names-paul-kenward-as-new-ceo-93CH-5070049"
+     "title": "China vows to push industrial upgrading as exports carry its economy",
+     "published": "2026-12-07 08:00:22",
+     "link": "https://www.investing.com/news/economy-news/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy-5070078"
+    },
+    {
+     "title": "Truist Securities downgrades Motorola Solutions stock rating on valuation",
+     "published": "2026-12-07 07:54:55",
+     "link": "https://www.investing.com/news/analyst-ratings/truist-securities-downgrades-motorola-solutions-stock-rating-on-valuation-93CH-5070072"
+    },
+    {
+     "title": "HEICO stock initiated at Outperform by BMO Capital with $420 price target",
+     "published": "2026-12-07 07:54:52",
+     "link": "https://www.investing.com/news/analyst-ratings/heico-stock-initiated-at-outperform-by-bmo-capital-with-420-price-target-93CH-5070071"
     }
    ]
   },
