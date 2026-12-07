@@ -1,14 +1,14 @@
 {
- "stage": "blocked: H1 bias 0.55 not aligned (need |h1| >= 0.70)",
- "symbol": "XAUUSDm",
- "side": "BUY",
- "bid": 3766.096,
- "ask": 3766.296,
+ "stage": "blocked: H1 bias -0.55 not aligned (need |h1| >= 0.70)",
+ "symbol": "CHFJPYm",
+ "side": "SELL",
+ "bid": 188.511,
+ "ask": 188.532,
  "equity": 704.35,
- "atr_m15": 8.023071,
- "atr_m5": 4.332429,
- "cost_atr": 0.025,
- "rsi_m15": 49.7,
- "h1": 0.55,
- "dist_ema20_atr": -0.21
+ "atr_m15": 0.093571,
+ "atr_m5": 0.075571,
+ "cost_atr": 0.224,
+ "rsi_m15": 49.6,
+ "h1": -0.55,
+ "dist_ema20_atr": 0.86
 }
