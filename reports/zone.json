@@ -1,59 +1,28 @@
 {
- "stage": "blocked: last entry 17 min ago (need 20)",
- "symbol": "UK100m",
- "side": "BUY",
- "bid": 11007.11,
- "ask": 11008.09,
+ "stage": "blocked: R:R 0.78 to structural target < 2.20",
+ "symbol": "NVDAm",
+ "side": "SELL",
+ "bid": 130.84,
+ "ask": 130.9,
  "equity": 668.05,
- "atr_m15": 13.283571,
- "atr_m5": 7.642857,
- "cost_atr": 0.074,
- "rsi_m15": 55.9,
- "h1": 0.85,
- "dist_ema20_atr": -0.13,
- "zones_found": 41,
+ "atr_m15": 1.437857,
+ "atr_m5": 0.766429,
+ "cost_atr": 0.042,
+ "rsi_m15": 50.9,
+ "h1": -0.85,
+ "dist_ema20_atr": -0.24,
+ "zones_found": 61,
  "zones_active_near": 5,
  "zone": {
   "kind": "fvg",
-  "top": 11001.11,
-  "bottom": 10999.61,
+  "top": 131.52,
+  "bottom": 130.92,
   "fresh": true,
   "touched": 0,
-  "note": "3-candle bullish imbalance"
+  "note": "3-candle bearish imbalance"
  },
- "stop": 10997.699286,
- "stop_atr15": 0.26,
- "target": 11016.11,
- "rr": 4.4,
- "m5_shift": {
-  "ok": false,
-  "level": 11035.61
- },
- "in_zone": false,
- "lqs": {
-  "total": 80.0,
-  "pass": true,
-  "parts": {
-   "zone_active": 30,
-   "zone_fresh": true,
-   "h1_aligned": 25,
-   "rsi_mid": 15,
-   "cheap_spread": 10
-  }
- },
- "events": {
-  "currencies": [
-   "USD"
-  ],
-  "blocked": false,
-  "reason": "ok"
- },
- "daily": {
-  "loss_streak": 1,
-  "open_positions": 0,
-  "pending_orders": 0,
-  "heat_by_factor": {},
-  "heat_total_pct": 0.0,
-  "equity": 668.05
- }
+ "stop": 131.711607,
+ "stop_atr15": 0.55,
+ "target": 130.3,
+ "rr": 0.78
 }
