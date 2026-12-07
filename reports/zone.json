@@ -1,16 +1,16 @@
 {
- "stage": "blocked: R:R 1.96 to structural target < 2.20",
+ "stage": "blocked: R:R 1.95 to structural target < 2.20",
  "symbol": "UK100m",
  "side": "BUY",
- "bid": 10985.61,
- "ask": 10986.59,
+ "bid": 10984.11,
+ "ask": 10985.09,
  "equity": 704.35,
- "atr_m15": 9.212857,
- "atr_m5": 5.391429,
+ "atr_m15": 9.284286,
+ "atr_m5": 5.498571,
  "cost_atr": 0.106,
- "rsi_m15": 32.0,
+ "rsi_m15": 30.5,
  "h1": 0.85,
- "dist_ema20_atr": -1.15,
+ "dist_ema20_atr": -1.13,
  "zones_found": 39,
  "zones_active_near": 5,
  "zone": {
@@ -21,8 +21,8 @@
   "touched": 2,
   "note": "3-candle bullish imbalance"
  },
- "stop": 10969.242143,
- "stop_atr15": 0.8,
+ "stop": 10969.215357,
+ "stop_atr15": 0.79,
  "target": 10991.0,
- "rr": 1.96
+ "rr": 1.95
 }
