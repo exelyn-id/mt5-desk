@@ -17,9 +17,7 @@
     "day_baseline_source": "run_start"
   },
   "positions": [],
-  "orders": [
-    "TradeOrder(ticket=5588258409, time_setup=1796646753, time_setup_msc=1796646753369, time_done=0, time_done_msc=0, time_expiration=1796657520, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=1.9100000000000001, volume_current=1.9100000000000001, price_open=11017.25, sl=11003.05, tp=11048.47, price_current=10985.59, price_stoplimit=0.0, symbol='UK100m', comment='hermes-break', external_id='')"
-  ],
+  "orders": [],
   "exit_actions": [],
   "daily": {
     "history_window": "epoch filter over 12 days",
@@ -27,7 +25,7 @@
       "wide": 76,
       "today": 0
     },
-    "server_offset_h": -0.0,
+    "server_offset_h": 0.0,
     "recent_deals": [
       {
         "t": "12-01 16:31",
@@ -173,24 +171,14 @@
     "losses": 0,
     "net_today": 0,
     "open_positions": 0,
-    "pending_orders": 1,
+    "pending_orders": 0,
     "balance": 704.35,
     "equity": 704.35,
     "day_start_balance_est": 704.35,
     "last_entry_age_min": null,
-    "open_risks": [
-      {
-        "symbol": "UK100m",
-        "side": "BUY",
-        "risk": 35.21,
-        "factor": "netral",
-        "kind": "pending"
-      }
-    ],
-    "heat_by_factor": {
-      "netral": 35.21
-    },
-    "heat_total_pct": 5.0
+    "open_risks": [],
+    "heat_by_factor": {},
+    "heat_total_pct": 0.0
   },
   "calendar_probe": {
     "blocked": false,
