@@ -1,17 +1,17 @@
 {
- "stage": "too expensive: spread is 0.75 ATR",
+ "stage": "too expensive: spread is 0.78 ATR",
  "symbol": "USDZARm",
  "side": "SELL",
- "bid": 17.37681,
- "ask": 17.39625,
- "atr_m15": 0.025969,
- "cost_atr": 0.749,
+ "bid": 17.35346,
+ "ask": 17.3729,
+ "atr_m15": 0.024952,
+ "cost_atr": 0.779,
  "equity": 704.35,
  "dc": {
-  "high": 17.40832,
+  "high": 17.40461,
   "low": 17.32815
  },
- "rsi": 46.4,
+ "rsi": 55.8,
  "h1_score": -0.85,
  "chase_ok": {
   "ok": true,
