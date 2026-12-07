@@ -4,15 +4,15 @@
   "decisions": [],
   "account": {
     "login": 414594378,
-    "equity": 704.35,
-    "balance": 704.35,
+    "equity": 668.05,
+    "balance": 668.05,
     "currency": "USD",
     "leverage": 2000,
     "trade_allowed": true
   },
   "state": {
     "day": "2026-12-07",
-    "day_start_equity": 704.35,
+    "day_start_equity": 668.05,
     "trades_today": 0,
     "day_baseline_source": "run_start"
   },
@@ -22,29 +22,11 @@
   "daily": {
     "history_window": "epoch filter over 12 days",
     "history_probe": {
-      "wide": 76,
-      "today": 0
+      "wide": 78,
+      "today": 2
     },
     "server_offset_h": 0.0,
     "recent_deals": [
-      {
-        "t": "12-01 16:31",
-        "sym": "USOILm",
-        "entry": 0,
-        "dir": "buy",
-        "vol": 0.07,
-        "profit": 0.0,
-        "cmt": "hermes-break"
-      },
-      {
-        "t": "12-01 17:01",
-        "sym": "USOILm",
-        "entry": 1,
-        "dir": "sell",
-        "vol": 0.07,
-        "profit": -45.15,
-        "cmt": "[sl 85.594]"
-      },
       {
         "t": "12-01 19:00",
         "sym": "USTECm",
@@ -161,21 +143,41 @@
         "vol": 1.0,
         "profit": -37.28,
         "cmt": "[sl 1.53983]"
+      },
+      {
+        "t": "12-07 15:54",
+        "sym": "AMDm",
+        "entry": 0,
+        "dir": "sell",
+        "vol": 0.22,
+        "profit": 0.0,
+        "cmt": "hermes-zone"
+      },
+      {
+        "t": "12-07 15:57",
+        "sym": "AMDm",
+        "entry": 1,
+        "dir": "buy",
+        "vol": 0.22,
+        "profit": -36.3,
+        "cmt": "[sl 430.25]"
       }
     ],
-    "entries_today": 0,
-    "closed_today": 0,
-    "results_today": [],
-    "loss_streak": 0,
+    "entries_today": 1,
+    "closed_today": 1,
+    "results_today": [
+      -36.3
+    ],
+    "loss_streak": 1,
     "wins": 0,
-    "losses": 0,
-    "net_today": 0,
+    "losses": 1,
+    "net_today": -36.3,
     "open_positions": 0,
     "pending_orders": 0,
-    "balance": 704.35,
-    "equity": 704.35,
+    "balance": 668.05,
+    "equity": 668.05,
     "day_start_balance_est": 704.35,
-    "last_entry_age_min": null,
+    "last_entry_age_min": 9.0,
     "open_risks": [],
     "heat_by_factor": {},
     "heat_total_pct": 0.0
@@ -186,10 +188,10 @@
     "checked": 103,
     "error": null
   },
-  "day_drawdown": 0.0,
+  "day_drawdown": 0.0515,
   "day_baseline": {
     "used": 704.35,
-    "from_state": 704.35,
+    "from_state": 668.05,
     "source": "balance minus realised today"
   },
   "exits_only": true
