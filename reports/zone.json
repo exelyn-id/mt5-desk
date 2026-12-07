@@ -1,42 +1,28 @@
 {
- "stage": "blocked: lqs 55 < 70",
- "symbol": "USDCADm",
+ "stage": "blocked: R:R 0.55 to structural target < 2.20",
+ "symbol": "CHFJPYm",
  "side": "SELL",
- "bid": 1.42148,
- "ask": 1.42164,
+ "bid": 188.232,
+ "ask": 188.253,
  "equity": 704.35,
- "atr_m15": 0.000658,
- "atr_m5": 0.000349,
- "cost_atr": 0.243,
- "rsi_m15": 62.1,
+ "atr_m15": 0.120643,
+ "atr_m5": 0.077286,
+ "cost_atr": 0.174,
+ "rsi_m15": 47.0,
  "h1": -0.85,
- "dist_ema20_atr": 0.03,
- "zones_found": 32,
- "zones_active_near": 3,
+ "dist_ema20_atr": -1.2,
+ "zones_found": 43,
+ "zones_active_near": 1,
  "zone": {
-  "kind": "ob",
-  "top": 1.42281,
-  "bottom": 1.42239,
+  "kind": "fvg",
+  "top": 188.416,
+  "bottom": 188.306,
   "fresh": true,
   "touched": 0,
-  "note": "last up candle before BOS down"
+  "note": "3-candle bearish imbalance"
  },
- "stop": 1.422897,
- "stop_atr15": 0.77,
- "target": 1.42108,
- "rr": 2.58,
- "m5_shift": {
-  "ok": false,
-  "level": 1.42095
- },
- "in_zone": false,
- "lqs": {
-  "total": 55.0,
-  "pass": false,
-  "parts": {
-   "zone_active": 30,
-   "zone_fresh": true,
-   "h1_aligned": 25
-  }
- }
+ "stop": 188.435321,
+ "stop_atr15": 1.07,
+ "target": 188.235,
+ "rr": 0.55
 }
