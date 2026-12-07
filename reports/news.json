@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T09:01:32+00:00",
+ "fetched_at": "2026-12-07T09:31:03+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -304,44 +304,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Oil rises as much as $1.50 a barrel on supply concerns, tanker attacks",
-     "published": "2026-12-07 08:48:22",
+     "title": "OMV stock rating upgraded by JPMorgan on refining strength, gas growth",
+     "published": "2026-12-07 09:18:51",
+     "link": "https://www.investing.com/news/analyst-ratings/omv-stock-rating-upgraded-by-jpmorgan-on-refining-strength-gas-growth-93CH-5070246"
+    },
+    {
+     "title": "Israel\u2019s Eisenkot announces new government, set to unseat Netanyahu",
+     "published": "2026-12-07 09:18:21",
+     "link": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441"
+    },
+    {
+     "title": "OMV jumps as J.P. Morgan backs diesel exposure, strong cash generation",
+     "published": "2026-12-07 09:16:43",
+     "link": "https://www.investing.com/news/stock-market-news/omv-jumps-as-jp-morgan-backs-diesel-exposure-strong-cash-generation-5070244"
+    },
+    {
+     "title": "Deutsche Bank cuts Hermes, LVMH ratings as luxury outlook darkens",
+     "published": "2026-12-07 09:13:40",
+     "link": "https://www.investing.com/news/stock-market-news/deutsche-bank-cuts-hermes-lvmh-targets-as-luxury-outlook-darkens-5070197"
+    },
+    {
+     "title": "Nvidia falls after DOJ investigates Alice Huang over alleged foreign agent ties",
+     "published": "2026-12-07 09:12:34",
+     "link": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808"
+    },
+    {
+     "title": "Oil rises almost 2% on supply concerns, tanker attacks",
+     "published": "2026-12-07 09:12:17",
      "link": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
     },
     {
-     "title": "Phillip Securities upgrades Salesforce stock rating to Buy on AI growth",
-     "published": "2026-12-07 08:47:10",
-     "link": "https://www.investing.com/news/analyst-ratings/phillip-securities-upgrades-salesforce-stock-rating-to-buy-on-ai-growth-93CH-5070188"
+     "title": "Why is Vestas Wind stock plunging today?",
+     "published": "2026-12-07 09:10:53",
+     "link": "https://www.investing.com/news/stock-market-news/why-is-vestas-wind-stock-plunging-today-93CH-5070226"
     },
     {
-     "title": "Raymond James upgrades Evommune stock rating to Strong Buy on pipeline potential",
-     "published": "2026-12-07 08:47:09",
-     "link": "https://www.investing.com/news/analyst-ratings/raymond-james-upgrades-evommune-stock-rating-to-strong-buy-on-pipeline-potential-93CH-5070187"
-    },
-    {
-     "title": "Farmland Partners stock rating upgraded by Raymond James on strategic review",
-     "published": "2026-12-07 08:47:05",
-     "link": "https://www.investing.com/news/analyst-ratings/farmland-partners-stock-rating-upgraded-by-raymond-james-on-strategic-review-93CH-5070186"
-    },
-    {
-     "title": "Why is Standard Chartered stock sliding today?",
-     "published": "2026-12-07 08:47:00",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-standard-chartered-stock-sliding-today-93CH-5070185"
-    },
-    {
-     "title": "Why is Premier Foods stock rallying today?",
-     "published": "2026-12-07 08:45:42",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-premier-foods-stock-rallying-today-93CH-5070184"
-    },
-    {
-     "title": "Why is MicroSalt stock collapsing today?",
-     "published": "2026-12-07 08:45:13",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-microsalt-stock-collapsing-today-93CH-5070181"
-    },
-    {
-     "title": "Why is Autins stock collapsing today?",
-     "published": "2026-12-07 08:44:32",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-autins-stock-collapsing-today-93CH-5070173"
+     "title": "Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown",
+     "published": "2026-12-07 09:10:20",
+     "link": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910"
     }
    ]
   },
@@ -349,22 +349,28 @@
    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
    "items": [
     {
+     "link": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+     "title": "\u2018Unfounded rumors\u2019: Binance co-CEO dismisses imminent quantum risk as bitcoin rebounds",
+     "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around the risk posed by quantum were based on \"unfounded rumors,\" and that he's accumulating more crypto.",
+     "published": "Mon, 07 Dec 2026 09:30:20 GMT"
+    },
+    {
      "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
      "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
      "published": "Mon, 07 Dec 2026 04:36:05 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-     "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-     "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
-     "published": "Sun, 06 Dec 2026 14:19:33 GMT"
-    },
-    {
      "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
      "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
      "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
      "published": "Mon, 07 Dec 2026 07:26:07 GMT"
+    },
+    {
+     "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+     "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+     "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+     "published": "Sun, 06 Dec 2026 14:19:33 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
@@ -389,12 +395,6 @@
      "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
      "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
      "published": "Mon, 07 Dec 2026 05:49:05 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
-     "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
-     "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
-     "published": "Mon, 07 Dec 2026 03:54:38 GMT"
     }
    ]
   },
@@ -408,16 +408,16 @@
      "published": "Mon, 07 Dec 2026 04:25:00 GMT"
     },
     {
-     "title": "Will more budget airlines go bust and ticket prices go up?",
+     "title": "Warning ticket prices will rise if more budget airlines collapse",
      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
      "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 07 Dec 2026 08:56:57 GMT"
+     "published": "Mon, 07 Dec 2026 09:09:20 GMT"
     },
     {
-     "title": "Spending too much already this month? Here are 3 ways to stop",
+     "title": "Three ways to spend less this December",
      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
      "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 07 Dec 2026 08:43:14 GMT"
+     "published": "Mon, 07 Dec 2026 09:11:39 GMT"
     },
     {
      "title": "India wants to be a chip powerhouse. What's standing in its way?",
@@ -456,13 +456,13 @@
    "items": [
     {
      "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-     "published": "Mon, 07 Dec 2026 08:40:41 +0000",
+     "published": "Mon, 07 Dec 2026 09:16:32 +0000",
      "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
     {
      "title": "BN254 explained: What Ethereum\u2019s warning means for crypto",
-     "published": "Mon, 07 Dec 2026 08:56:20 +0000",
+     "published": "Mon, 07 Dec 2026 09:19:34 +0000",
      "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
     },
