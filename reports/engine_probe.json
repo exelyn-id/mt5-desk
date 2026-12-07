@@ -177,7 +177,7 @@
     "balance": 668.05,
     "equity": 668.05,
     "day_start_balance_est": 704.35,
-    "last_entry_age_min": 9.0,
+    "last_entry_age_min": 42.0,
     "open_risks": [],
     "heat_by_factor": {},
     "heat_total_pct": 0.0
