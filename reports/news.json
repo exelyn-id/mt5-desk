@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T10:01:50+00:00",
+ "fetched_at": "2026-12-07T11:01:43+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -304,44 +304,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "China pledges to modernise factories as US trade truce nears expiry",
-     "published": "2026-12-07 09:42:15",
-     "link": "https://www.investing.com/news/economy-news/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy-5070078"
+     "title": "Nvidia falls 4% after DOJ investigates Alice Huang over alleged foreign agent ties",
+     "published": "2026-12-07 10:41:51",
+     "link": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808"
     },
     {
-     "title": "Euro zone investor morale falls in December, Sentix survey shows",
-     "published": "2026-12-07 09:36:28",
-     "link": "https://www.investing.com/news/economy-news/euro-zone-investor-morale-falls-in-decembersentix-survey-shows-5070257"
+     "title": "Earnings call transcript: Fevara posts stronger FY 2026 growth, eyes Brazil expansion",
+     "published": "2026-12-07 10:41:32",
+     "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-fevara-posts-stronger-fy-2026-growth-eyes-brazil-expansion-93CH-5070320"
     },
     {
-     "title": "Meta to hide friend lists for UK teens on Facebook and Instagram",
-     "published": "2026-12-07 09:32:10",
-     "link": "https://www.investing.com/news/company-news/meta-to-hide-friend-lists-for-uk-teens-on-facebook-and-instagram-93CH-5070256"
+     "title": "Stabilus FY2026 slides: margins hold as industrial offsets auto slump",
+     "published": "2026-12-07 10:37:43",
+     "link": "https://www.investing.com/news/company-news/stabilus-fy2026-slides-margins-hold-as-industrial-offsets-auto-slump-93CH-5070317"
     },
     {
-     "title": "German industrial orders fall unexpectedly in October",
-     "published": "2026-12-07 09:30:20",
-     "link": "https://www.investing.com/news/economic-indicators/german-industrial-orders-fall-31-in-october-5070041"
+     "title": "Quantum stocks jump after OpenAI and Anthropic\u2019s 2027 encryption pivot",
+     "published": "2026-12-07 10:36:50",
+     "link": "https://www.investing.com/news/stock-market-news/quantum-stocks-jump-after-openai-and-anthropics-2027-encryption-pivot-5070316"
     },
     {
-     "title": "Indonesia stocks lower at close of trade; IDX Composite Index down 1.08%",
-     "published": "2026-12-07 09:30:03",
-     "link": "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-108-5070253"
+     "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
+     "published": "2026-12-07 10:36:20",
+     "link": "https://www.investing.com/news/stock-market-news/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation-5070315"
     },
     {
-     "title": "Why is OMV stock rallying today?",
-     "published": "2026-12-07 09:28:39",
-     "link": "https://www.investing.com/news/stock-market-news/why-is-omv-stock-rallying-today-93CH-5070252"
+     "title": "Economists lift India peak rate forecasts after RBI\u2019s jumbo hike",
+     "published": "2026-12-07 10:30:39",
+     "link": "https://www.investing.com/news/economy-news/economists-lift-india-peak-rate-forecasts-after-rbis-jumbo-hike-5069928"
     },
     {
-     "title": "Citi lowers Maersk shares price target on valuation blend shift",
-     "published": "2026-12-07 09:28:25",
-     "link": "https://www.investing.com/news/stock-market-news/citi-lowers-maersk-shares-price-target-on-valuation-blend-shift-93CH-5070251"
+     "title": "India stocks higher at close of trade; Nifty 50 up 0.57%",
+     "published": "2026-12-07 10:30:06",
+     "link": "https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-057-5070311"
     },
     {
-     "title": "Honda set to name Shikama as CEO in early board decision - report",
-     "published": "2026-12-07 09:27:29",
-     "link": "https://www.investing.com/news/company-news/honda-set-to-name-shikama-as-ceo-in-early-board-decision--report-93CH-5070250"
+     "title": "Sterling today: Pound edges up as dollar eases before Fed",
+     "published": "2026-12-07 10:30:01",
+     "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-before-fed-5070310"
     }
    ]
   },
@@ -349,16 +349,22 @@
    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
    "items": [
     {
+     "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+     "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+     "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+     "published": "Mon, 07 Dec 2026 10:30:01 GMT"
+    },
+    {
      "link": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
      "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is \u2018near the bottom\u2019",
      "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
-     "published": "Mon, 07 Dec 2026 09:54:11 GMT"
+     "published": "Mon, 07 Dec 2026 10:25:36 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
-     "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
-     "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
-     "published": "Mon, 07 Dec 2026 04:36:05 GMT"
+     "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+     "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+     "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+     "published": "Mon, 07 Dec 2026 05:49:05 GMT"
     },
     {
      "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
@@ -367,34 +373,28 @@
      "published": "Mon, 07 Dec 2026 09:54:25 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-     "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-     "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
-     "published": "Sun, 06 Dec 2026 14:19:33 GMT"
+     "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+     "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+     "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+     "published": "Sun, 06 Dec 2026 20:23:06 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
-     "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
-     "summary": "Treasury yields were little changed early Monday as investors looked ahead to the Federal Reserve's final rate decision of the year on Wednesday.",
-     "published": "Mon, 07 Dec 2026 09:54:29 GMT"
+     "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+     "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+     "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+     "published": "Mon, 07 Dec 2026 07:26:07 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-     "title": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
-     "summary": "China\u2019s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-     "published": "Mon, 07 Dec 2026 06:47:44 GMT"
+     "link": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+     "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
+     "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
+     "published": "Mon, 07 Dec 2026 03:54:38 GMT"
     },
     {
-     "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-     "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-     "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
-     "published": "Mon, 07 Dec 2026 09:36:11 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-     "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-     "summary": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
-     "published": "Mon, 07 Dec 2026 02:47:29 GMT"
+     "link": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
+     "title": "How new student loan limits could upend a growing healthcare profession",
+     "summary": "A provision in the One Big Beautiful Bill Act limits graduate student borrowing, a policy some say will deter students from pursuing careers in healthcare.",
+     "published": "Sat, 05 Dec 2026 14:30:01 GMT"
     }
    ]
   },
@@ -402,16 +402,16 @@
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "items": [
     {
-     "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-     "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-     "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 07 Dec 2026 04:25:00 GMT"
-    },
-    {
      "title": "Warning ticket prices will rise if more budget airlines collapse",
      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
      "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
      "published": "Mon, 07 Dec 2026 09:09:20 GMT"
+    },
+    {
+     "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+     "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+     "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 07 Dec 2026 04:25:00 GMT"
     },
     {
      "title": "Three ways to spend less this December",
@@ -455,6 +455,18 @@
    "url": "https://cointelegraph.com/rss",
    "items": [
     {
+     "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+     "published": "Mon, 07 Dec 2026 10:56:55 +0000",
+     "link": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
+     "title": "UK targets near-final tokenized securities framework by mid-2028",
+     "published": "Mon, 07 Dec 2026 10:29:25 +0000",
+     "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
      "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
      "published": "Mon, 07 Dec 2026 09:16:32 +0000",
      "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -489,18 +501,6 @@
      "published": "Sun, 06 Dec 2026 14:28:12 +0000",
      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
-    },
-    {
-     "title": "Payward wins conditional OCC approval for US national trust bank",
-     "published": "Mon, 07 Dec 2026 04:52:26 +0000",
-     "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
-    },
-    {
-     "title": "France\u2019s DeFi liability proposal could leave platforms paying",
-     "published": "Thu, 03 Dec 2026 09:02:04 +0000",
-     "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
     }
    ]
   },
@@ -508,16 +508,40 @@
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
     {
-     "title": "Kanye West lists posh Calabasas condo for $2.75 million amid foreclosure lawsuit",
+     "title": "Goldman Sachs says the next big AI winners won\u2019t be tech stocks. Look at these sectors instead.",
      "summary": "",
-     "link": "https://www.marketwatch.com/story/kanye-west-lists-posh-calabasas-condo-for-2-75-million-amid-foreclosure-lawsuit-3ab97691?mod=mw_rss_topstories",
-     "published": "Mon, 07 Dec 2026 09:58:00 GMT"
+     "link": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
+     "published": "Mon, 07 Dec 2026 10:38:00 GMT"
+    },
+    {
+     "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "published": "Mon, 07 Dec 2026 10:30:00 GMT"
+    },
+    {
+     "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. Were we cheated?",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+     "published": "Mon, 07 Dec 2026 10:15:00 GMT"
     },
     {
      "title": "Micron\u2019s stock set to fall as Bernstein warns its memory-chip advantage could flip",
      "summary": "",
      "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
-     "published": "Mon, 07 Dec 2026 02:37:00 GMT"
+     "published": "Mon, 07 Dec 2026 10:06:00 GMT"
+    },
+    {
+     "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million \u2014 in just 7 weeks",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/halle-berry-sells-her-longtime-hollywood-hills-mansion-for-10-5-million-in-just-7-weeks-f96fae15?mod=mw_rss_topstories",
+     "published": "Mon, 07 Dec 2026 10:02:00 GMT"
+    },
+    {
+     "title": "Kanye West lists posh Calabasas condo for $2.75 million amid foreclosure lawsuit",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/kanye-west-lists-posh-calabasas-condo-for-2-75-million-amid-foreclosure-lawsuit-3ab97691?mod=mw_rss_topstories",
+     "published": "Mon, 07 Dec 2026 09:58:00 GMT"
     },
     {
      "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
@@ -530,30 +554,6 @@
      "summary": "",
      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
      "published": "Sun, 06 Dec 2026 23:15:00 GMT"
-    },
-    {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "published": "Sun, 06 Dec 2026 23:00:00 GMT"
-    },
-    {
-     "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "published": "Sun, 06 Dec 2026 22:46:00 GMT"
-    },
-    {
-     "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-     "published": "Sun, 06 Dec 2026 18:41:00 GMT"
-    },
-    {
-     "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-     "published": "Sun, 06 Dec 2026 18:39:00 GMT"
     }
    ]
   }
