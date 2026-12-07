@@ -18,7 +18,7 @@
   },
   "positions": [],
   "orders": [
-    "TradeOrder(ticket=5588258409, time_setup=1796646753, time_setup_msc=1796646753369, time_done=0, time_done_msc=0, time_expiration=1796657520, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=1.9100000000000001, volume_current=1.9100000000000001, price_open=11017.25, sl=11003.05, tp=11048.47, price_current=10999.59, price_stoplimit=0.0, symbol='UK100m', comment='hermes-break', external_id='')"
+    "TradeOrder(ticket=5588258409, time_setup=1796646753, time_setup_msc=1796646753369, time_done=0, time_done_msc=0, time_expiration=1796657520, type=4, type_time=2, type_filling=2, state=1, magic=20261127, position_id=0, position_by_id=0, reason=3, volume_initial=1.9100000000000001, volume_current=1.9100000000000001, price_open=11017.25, sl=11003.05, tp=11048.47, price_current=10985.59, price_stoplimit=0.0, symbol='UK100m', comment='hermes-break', external_id='')"
   ],
   "exit_actions": [],
   "daily": {
@@ -182,13 +182,13 @@
       {
         "symbol": "UK100m",
         "side": "BUY",
-        "risk": 35.23,
+        "risk": 35.21,
         "factor": "netral",
         "kind": "pending"
       }
     ],
     "heat_by_factor": {
-      "netral": 35.23
+      "netral": 35.21
     },
     "heat_total_pct": 5.0
   },
