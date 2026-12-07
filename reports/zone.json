@@ -1,30 +1,30 @@
 {
- "stage": "dry run: plan complete, no order sent",
+ "stage": "limit placed",
  "symbol": "AMDm",
  "side": "SELL",
- "bid": 429.22,
- "ask": 429.59,
+ "bid": 426.89,
+ "ask": 427.26,
  "equity": 704.35,
- "atr_m15": 4.825714,
- "atr_m5": 4.277857,
- "cost_atr": 0.077,
- "rsi_m15": 39.5,
- "h1": -0.85,
- "dist_ema20_atr": -0.13,
+ "atr_m15": 4.731429,
+ "atr_m5": 3.486429,
+ "cost_atr": 0.078,
+ "rsi_m15": 38.9,
+ "h1": -0.7,
+ "dist_ema20_atr": -0.57,
  "zones_found": 41,
  "zones_active_near": 2,
  "zone": {
   "kind": "fvg",
-  "top": 431.5,
-  "bottom": 429.91,
+  "top": 429.38,
+  "bottom": 428.66,
   "fresh": false,
-  "touched": 3,
+  "touched": 5,
   "note": "3-candle bearish imbalance"
  },
- "stop": 432.569464,
- "stop_atr15": 0.55,
+ "stop": 430.251607,
+ "stop_atr15": 0.34,
  "target": 422.62,
- "rr": 2.74,
+ "rr": 3.79,
  "m5_shift": {
   "ok": false,
   "level": 420.59
@@ -55,8 +55,22 @@
   "heat_total_pct": 0.0,
   "equity": 704.35
  },
- "volume": 0.13,
- "risk_usd_planned": 34.57,
+ "volume": 0.22,
+ "risk_usd_planned": 35.02,
  "entry_mode": "limit_at_zone",
- "limit_price": 429.91
+ "limit_price": 428.66,
+ "attempts": [
+  {
+   "filling": 2,
+   "retcode": 10009,
+   "comment": "ok"
+  }
+ ],
+ "result": {
+  "retcode": 10009,
+  "order": 5590246919,
+  "deal": 0,
+  "price": 0.0
+ },
+ "meta_recorded": true
 }
