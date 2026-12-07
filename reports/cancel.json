@@ -1,6 +1,25 @@
 {
- "stage": "no pending order with that ticket",
- "ticket": 5561699798,
- "equity": 780.72,
- "pending_now": []
+ "stage": "cancelled",
+ "ticket": 5588258409,
+ "equity": 704.35,
+ "pending_now": [
+  {
+   "ticket": 5588258409,
+   "symbol": "UK100m",
+   "volume": 1.9100000000000001,
+   "price": 11017.25,
+   "magic": 20261127
+  }
+ ],
+ "cancelling": {
+  "symbol": "UK100m",
+  "type": 4,
+  "price_open": 11017.25,
+  "volume": 1.9100000000000001,
+  "sl": 11003.05,
+  "tp": 11048.47
+ },
+ "retcode": 10009,
+ "comment": "ok",
+ "pending_after": []
 }
