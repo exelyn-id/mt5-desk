@@ -1,28 +1,62 @@
 {
- "stage": "blocked: R:R 0.78 to structural target < 2.20",
- "symbol": "NVDAm",
+ "stage": "dry run: plan complete, no order sent",
+ "symbol": "TSMm",
  "side": "SELL",
- "bid": 130.84,
- "ask": 130.9,
+ "bid": 341.35,
+ "ask": 341.63,
  "equity": 668.05,
- "atr_m15": 1.437857,
- "atr_m5": 0.766429,
- "cost_atr": 0.042,
- "rsi_m15": 50.9,
- "h1": -0.85,
- "dist_ema20_atr": -0.24,
- "zones_found": 61,
- "zones_active_near": 5,
+ "atr_m15": 2.497143,
+ "atr_m5": 0.910714,
+ "cost_atr": 0.112,
+ "rsi_m15": 40.1,
+ "h1": -0.7,
+ "dist_ema20_atr": -0.64,
+ "zones_found": 57,
+ "zones_active_near": 2,
  "zone": {
-  "kind": "fvg",
-  "top": 131.52,
-  "bottom": 130.92,
-  "fresh": true,
-  "touched": 0,
-  "note": "3-candle bearish imbalance"
+  "kind": "ob",
+  "top": 345.86,
+  "bottom": 343.93,
+  "fresh": false,
+  "touched": 3,
+  "note": "last up candle before BOS down"
  },
- "stop": 131.711607,
- "stop_atr15": 0.55,
- "target": 130.3,
- "rr": 0.78
+ "stop": 346.087679,
+ "stop_atr15": 0.86,
+ "target": 336.38,
+ "rr": 3.5,
+ "m5_shift": {
+  "ok": false,
+  "level": 340.96
+ },
+ "in_zone": false,
+ "lqs": {
+  "total": 80.0,
+  "pass": true,
+  "parts": {
+   "zone_active": 30,
+   "h1_aligned": 25,
+   "rsi_mid": 15,
+   "cheap_spread": 10
+  }
+ },
+ "events": {
+  "currencies": [
+   "USD"
+  ],
+  "blocked": false,
+  "reason": "ok"
+ },
+ "daily": {
+  "loss_streak": 1,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "heat_by_factor": {},
+  "heat_total_pct": 0.0,
+  "equity": 668.05
+ },
+ "volume": 0.15,
+ "risk_usd_planned": 32.37,
+ "entry_mode": "limit_at_zone",
+ "limit_price": 343.93
 }
