@@ -1,21 +1,225 @@
 {
- "stage": "too expensive: spread is 0.78 ATR",
- "symbol": "USDZARm",
- "side": "SELL",
- "bid": 17.35346,
- "ask": 17.3729,
- "atr_m15": 0.024952,
- "cost_atr": 0.779,
+ "stage": "armed",
+ "symbol": "UK100m",
+ "side": "BUY",
+ "bid": 10997.11,
+ "ask": 10998.09,
+ "atr_m15": 9.462857,
+ "cost_atr": 0.104,
  "equity": 704.35,
  "dc": {
-  "high": 17.40461,
-  "low": 17.32815
+  "high": 11016.11,
+  "low": 10975.61
  },
- "rsi": 55.8,
- "h1_score": -0.85,
+ "rsi": 51.7,
+ "h1_score": 0.85,
  "chase_ok": {
   "ok": true,
   "reason": "ok"
  },
- "tick_age_min": 0.0
+ "tick_age_min": 0.0,
+ "trigger": 11017.25,
+ "sl": 11003.05,
+ "tp": 11048.47,
+ "stop_distance": 14.2,
+ "target_distance": 31.22,
+ "bqs": {
+  "total": 65.0,
+  "pass": true,
+  "touches": 0,
+  "parts": {
+   "touches": 0,
+   "h1_aligned_strong": 30,
+   "fresh_level": 25,
+   "cheap_spread": 10
+  }
+ },
+ "events": {
+  "currencies": [
+   "USD"
+  ],
+  "blocked": false,
+  "reason": "ok"
+ },
+ "daily": {
+  "history_window": "epoch filter over 12 days",
+  "history_probe": {
+   "wide": 76,
+   "today": 0
+  },
+  "server_offset_h": -0.0,
+  "recent_deals": [
+   {
+    "t": "12-01 16:31",
+    "sym": "USOILm",
+    "entry": 0,
+    "dir": "buy",
+    "vol": 0.07,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "12-01 17:01",
+    "sym": "USOILm",
+    "entry": 1,
+    "dir": "sell",
+    "vol": 0.07,
+    "profit": -45.15,
+    "cmt": "[sl 85.594]"
+   },
+   {
+    "t": "12-01 19:00",
+    "sym": "USTECm",
+    "entry": 0,
+    "dir": "buy",
+    "vol": 0.26,
+    "profit": 0.0,
+    "cmt": "hermes-break"
+   },
+   {
+    "t": "12-02 02:55",
+    "sym": "USTECm",
+    "entry": 1,
+    "dir": "sell",
+    "vol": 0.26,
+    "profit": -43.6,
+    "cmt": "[sl 27333.51]"
+   },
+   {
+    "t": "12-02 11:00",
+    "sym": "TSLAm",
+    "entry": 1,
+    "dir": "sell",
+    "vol": 0.14,
+    "profit": -50.26,
+    "cmt": "[sl 419.07]"
+   },
+   {
+    "t": "12-03 07:31",
+    "sym": "GBPUSDm",
+    "entry": 0,
+    "dir": "sell",
+    "vol": 0.6,
+    "profit": 0.0,
+    "cmt": "hermes-zone"
+   },
+   {
+    "t": "12-03 08:15",
+    "sym": "XAGUSDm",
+    "entry": 0,
+    "dir": "buy",
+    "vol": 0.18,
+    "profit": 0.0,
+    "cmt": "hermes-zone"
+   },
+   {
+    "t": "12-03 08:15",
+    "sym": "XAGUSDm",
+    "entry": 1,
+    "dir": "sell",
+    "vol": 0.18,
+    "profit": -41.4,
+    "cmt": "[sl 45.656]"
+   },
+   {
+    "t": "12-03 09:02",
+    "sym": "GBPUSDm",
+    "entry": 1,
+    "dir": "buy",
+    "vol": 0.6,
+    "profit": 97.8,
+    "cmt": "[tp 1.29608]"
+   },
+   {
+    "t": "12-03 13:59",
+    "sym": "ETHUSDm",
+    "entry": 0,
+    "dir": "sell",
+    "vol": 7.11,
+    "profit": 0.0,
+    "cmt": "hermes-zone"
+   },
+   {
+    "t": "12-03 14:01",
+    "sym": "ETHUSDm",
+    "entry": 1,
+    "dir": "buy",
+    "vol": 7.11,
+    "profit": -41.1,
+    "cmt": "[sl 1553.27]"
+   },
+   {
+    "t": "12-04 10:21",
+    "sym": "ETHUSDm",
+    "entry": 0,
+    "dir": "sell",
+    "vol": 3.64,
+    "profit": 0.0,
+    "cmt": "hermes-zone"
+   },
+   {
+    "t": "12-04 10:26",
+    "sym": "ETHUSDm",
+    "entry": 1,
+    "dir": "buy",
+    "vol": 3.64,
+    "profit": -39.09,
+    "cmt": "[sl 1578.36]"
+   },
+   {
+    "t": "12-04 17:55",
+    "sym": "EURCADm",
+    "entry": 0,
+    "dir": "sell",
+    "vol": 1.0,
+    "profit": 0.0,
+    "cmt": "hermes-zone"
+   },
+   {
+    "t": "12-04 18:48",
+    "sym": "EURCADm",
+    "entry": 1,
+    "dir": "buy",
+    "vol": 1.0,
+    "profit": -37.28,
+    "cmt": "[sl 1.53983]"
+   }
+  ],
+  "entries_today": 0,
+  "closed_today": 0,
+  "results_today": [],
+  "loss_streak": 0,
+  "wins": 0,
+  "losses": 0,
+  "net_today": 0,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "balance": 704.35,
+  "equity": 704.35,
+  "day_start_balance_est": 704.35,
+  "last_entry_age_min": null,
+  "open_risks": [],
+  "heat_by_factor": {},
+  "heat_total_pct": 0.0
+ },
+ "spec": {
+  "tick_size": 0.01,
+  "tick_value": 0.0129904
+ },
+ "volume": 1.91,
+ "risk_usd_planned": 35.23,
+ "attempts": [
+  {
+   "filling": 2,
+   "retcode": 10009,
+   "comment": "ok"
+  }
+ ],
+ "result": {
+  "retcode": 10009,
+  "order": 5588258409,
+  "comment": "ok"
+ },
+ "expires_in_min": 180,
+ "meta_recorded": true
 }

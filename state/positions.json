@@ -1,1 +1,26 @@
-{}
+{
+  "5588258409": {
+    "symbol": "UK100m",
+    "side": "BUY",
+    "entry": 11017.25,
+    "r_distance": 14.200000000000728,
+    "opened_at": 1796646753.4888237,
+    "sl0": 11003.05,
+    "tp0": 11048.47,
+    "source": "breakout_pending",
+    "pending_order": 5588258409,
+    "method": {
+      "rule_version": "v2",
+      "bqs": 65.0,
+      "bqs_parts": {
+        "touches": 0,
+        "h1_aligned_strong": 30,
+        "fresh_level": 25,
+        "cheap_spread": 10
+      },
+      "touches": 0,
+      "factor": "netral"
+    },
+    "max_r": 0.0
+  }
+}
