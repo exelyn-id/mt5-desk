@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T13:01:32+00:00",
+ "fetched_at": "2026-12-07T13:31:37+00:00",
  "calendar": {
   "upcoming_high_impact": [
    {
@@ -251,6 +251,12 @@
    "url": "https://www.forexlive.com/feed/news",
    "items": [
     {
+     "title": "investingLive European markets wrap: Dollar retreats but equities find little comfort",
+     "published": "Mon, 07 Dec 2026 12:33:49 GMT",
+     "link": "https://investinglive.com/news/investinglive-european-markets-wrap-dollar-retreats-but-equities-find-little-comfort/",
+     "summary": "Headlines: The central bank bonanza returns to town this week European stock market open: A tentative start as tech jitters persist Gold extends the recovery after the surprisingly soft NFP as focus shifts to the FOMC decision. What's next? China continues its relentless gold buying spree in November Crypto chart of th"
+    },
+    {
      "title": "Eurozone Q3 GDP holds up but the ECB has little to cheer about going into 2027",
      "published": "Mon, 07 Dec 2026 10:16:50 GMT",
      "link": "https://investinglive.com/news/eurozone-q3-gdp-holds-up-but-the-ecb-has-little-to-cheer-about-going-into-2027/",
@@ -291,12 +297,6 @@
      "published": "Fri, 04 Dec 2026 20:56:35 GMT",
      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/",
      "summary": "US November non-farm payrolls -6K vs +90K expected Canada Employment change for November 23.9K vs 20K estimate US December UMich prelim consumer sentiment 55.7 vs 53.0 expected China said to have hacked several US agencies - report Nvidia shares tumble on a report they will delay 10-Q filing Markets: US 10-year yields "
-    },
-    {
-     "title": "US December UMich prelim consumer sentiment 55.7 vs 53.0 expected",
-     "published": "Fri, 04 Dec 2026 15:00:25 GMT",
-     "link": "https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/",
-     "summary": "Details of the latest consumer sentiment report from the University of Michigan, for the month of December 2026: Final Oct was 51.0 Current conditions 50.8 vs 51.0 prior Expectations 58.8 vs 50.9 prior 1-year inflation 3.5% vs 4.3% prior 5-year inflation 3.2% vs 3.4% prior This is a good set of numbers with improvement"
     }
    ]
   },
@@ -304,44 +304,44 @@
    "url": "https://www.investing.com/rss/news.rss",
    "items": [
     {
-     "title": "Tesla, SpaceX call off merger talks over valuation deadlock",
-     "published": "2026-12-07 12:42:37",
-     "link": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553"
+     "title": "WhiteHorse Finance secures $150 million bridge facility with Macquarie Bank",
+     "published": "2026-12-07 13:22:58",
+     "link": "https://www.investing.com/news/sec-filings/whitehorse-finance-secures-150-million-bridge-facility-with-macquarie-bank-93CH-5070974"
     },
     {
-     "title": "Instant View: Tesla, SpaceX end merger talks",
-     "published": "2026-12-07 12:42:24",
-     "link": "https://www.investing.com/news/stock-market-news/instant-view-tesla-spacex-end-merger-talks-5070793"
+     "title": "RedHill Biopharma Takes Over Two FDA-Approved GI Drugs With $37.5 Million in 2025 Sales (NASDAQ: RDHL)",
+     "published": "2026-12-07 13:20:49",
+     "link": "https://www.investing.com/news/company-news/redhill-biopharma-takes-over-two-fdaapproved-gi-drugs-with-375-million-in-2025-sales-nasdaq-rdhl-5070972"
     },
     {
-     "title": "Cerro de Pasco raises C$11.5M from warrant exercises",
-     "published": "2026-12-07 12:40:31",
-     "link": "https://www.investing.com/news/company-news/cerro-de-pasco-raises-c115m-from-warrant-exercises-93CH-5070790"
+     "title": "RenX wins $325K land clearing subcontract in Sarasota County",
+     "published": "2026-12-07 13:20:36",
+     "link": "https://www.investing.com/news/company-news/renx-wins-325k-land-clearing-subcontract-in-sarasota-county-93CH-5070970"
     },
     {
-     "title": "Accenture fires Americas CEO over undisclosed employee relationship",
-     "published": "2026-12-07 12:36:53",
-     "link": "https://www.investing.com/news/stock-market-news/accenture-fires-americas-ceo-over-undisclosed-employee-relationship-5070786"
+     "title": "Altimmune adds Kardigan CMO Jay Edelberg to its board",
+     "published": "2026-12-07 13:20:34",
+     "link": "https://www.investing.com/news/company-news/altimmune-adds-kardigan-cmo-jay-edelberg-to-its-board-93CH-5070968"
     },
     {
-     "title": "S&P, Dow futures drift as investors reassess AI trade before Fed meet",
-     "published": "2026-12-07 12:36:39",
-     "link": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
+     "title": "Hepion unit gets FDA feedback on liver disease drug GV104",
+     "published": "2026-12-07 13:20:34",
+     "link": "https://www.investing.com/news/company-news/hepion-unit-gets-fda-feedback-on-liver-disease-drug-gv104-93CH-5070969"
     },
     {
-     "title": "Atlas Lithium completes engineering for Brazil lithium project",
-     "published": "2026-12-07 12:36:31",
-     "link": "https://www.investing.com/news/company-news/atlas-lithium-completes-engineering-for-brazil-lithium-project-93CH-5070784"
+     "title": "SES AI schedules Battery World 2026 event and shareholder meeting",
+     "published": "2026-12-07 13:20:33",
+     "link": "https://www.investing.com/news/company-news/ses-ai-schedules-battery-world-2026-event-and-shareholder-meeting-93CH-5070966"
     },
     {
-     "title": "Magma Silver names new GM and VP of exploration in Peru",
-     "published": "2026-12-07 12:36:31",
-     "link": "https://www.investing.com/news/company-news/magma-silver-names-new-gm-and-vp-of-exploration-in-peru-93CH-5070785"
+     "title": "Tiny Ltd. sells Letterboxd to New York Times for $330M",
+     "published": "2026-12-07 13:20:33",
+     "link": "https://www.investing.com/news/company-news/tiny-ltd-sells-letterboxd-to-new-york-times-for-330m-93CH-5070967"
     },
     {
-     "title": "Ramp Metals plans $4.4M flow-through private placement",
-     "published": "2026-12-07 12:36:24",
-     "link": "https://www.investing.com/news/company-news/ramp-metals-plans-44m-flowthrough-private-placement-93CH-5070783"
+     "title": "Lakewood-Amedex completes 1-for-17.5 reverse stock split",
+     "published": "2026-12-07 13:20:30",
+     "link": "https://www.investing.com/news/company-news/lakewoodamedex-completes-1for175-reverse-stock-split-93CH-5070965"
     }
    ]
   },
@@ -367,6 +367,12 @@
      "published": "Mon, 07 Dec 2026 11:30:01 GMT"
     },
     {
+     "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+     "summary": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker\u2019s German factories open.",
+     "published": "Mon, 07 Dec 2026 13:21:32 GMT"
+    },
+    {
      "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
      "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
      "summary": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
@@ -388,13 +394,7 @@
      "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
      "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
      "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
-     "published": "Mon, 07 Dec 2026 09:54:25 GMT"
-    },
-    {
-     "link": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-     "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is \u2018near the bottom\u2019",
-     "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
-     "published": "Mon, 07 Dec 2026 10:25:36 GMT"
+     "published": "Mon, 07 Dec 2026 13:20:35 GMT"
     }
    ]
   },
@@ -405,7 +405,7 @@
      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-     "published": "Mon, 07 Dec 2026 13:00:48 GMT"
+     "published": "Mon, 07 Dec 2026 13:04:24 GMT"
     },
     {
      "title": "Warning ticket prices will rise if more budget airlines collapse",
@@ -455,6 +455,18 @@
    "url": "https://cointelegraph.com/rss",
    "items": [
     {
+     "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+     "published": "Mon, 07 Dec 2026 13:30:03 +0000",
+     "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
+     "title": "Bitcoin\u2019s AI security risks are harder to predict than quantum threats",
+     "published": "Mon, 07 Dec 2026 13:26:49 +0000",
+     "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "summary": ""
+    },
+    {
      "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
      "published": "Mon, 07 Dec 2026 11:54:26 +0000",
      "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -489,24 +501,24 @@
      "published": "Mon, 07 Dec 2026 04:46:52 +0000",
      "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "summary": ""
-    },
-    {
-     "title": "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says",
-     "published": "Mon, 07 Dec 2026 05:17:39 +0000",
-     "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
-    },
-    {
-     "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest",
-     "published": "Mon, 07 Dec 2026 06:01:45 +0000",
-     "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "summary": ""
     }
    ]
   },
   "marketwatch": {
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "items": [
+    {
+     "title": "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+     "published": "Mon, 07 Dec 2026 13:28:00 GMT"
+    },
+    {
+     "title": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
+     "summary": "",
+     "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+     "published": "Mon, 07 Dec 2026 13:26:00 GMT"
+    },
     {
      "title": "Goldman Sachs says the next big AI winners won\u2019t be tech stocks. Look at these sectors instead.",
      "summary": "",
@@ -542,18 +554,6 @@
      "summary": "",
      "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
      "published": "Mon, 07 Dec 2026 12:00:00 GMT"
-    },
-    {
-     "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "published": "Mon, 07 Dec 2026 10:30:00 GMT"
-    },
-    {
-     "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. Were we cheated?",
-     "summary": "",
-     "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-     "published": "Mon, 07 Dec 2026 10:15:00 GMT"
     }
    ]
   }
